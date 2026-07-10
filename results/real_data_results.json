@@ -1,0 +1,942 @@
+{
+  "xlmr": {
+    "model": "xlmr",
+    "overall_accuracy": 0.675,
+    "by_style": {
+      "F": {
+        "accuracy": 0.7714,
+        "correct": 54,
+        "total": 70
+      },
+      "I": {
+        "accuracy": 0.7,
+        "correct": 49,
+        "total": 70
+      },
+      "C": {
+        "accuracy": 0.5333,
+        "correct": 32,
+        "total": 60
+      }
+    },
+    "by_department": {
+      "General Medicine": {
+        "accuracy": 0.7,
+        "correct": 14,
+        "total": 20
+      },
+      "Cardiology": {
+        "accuracy": 0.55,
+        "correct": 11,
+        "total": 20
+      },
+      "Orthopedics": {
+        "accuracy": 0.95,
+        "correct": 19,
+        "total": 20
+      },
+      "ENT": {
+        "accuracy": 1.0,
+        "correct": 20,
+        "total": 20
+      },
+      "Dermatology": {
+        "accuracy": 0.35,
+        "correct": 7,
+        "total": 20
+      },
+      "Gastroenterology": {
+        "accuracy": 0.55,
+        "correct": 11,
+        "total": 20
+      },
+      "Pediatrics": {
+        "accuracy": 0.85,
+        "correct": 17,
+        "total": 20
+      },
+      "Gynecology": {
+        "accuracy": 0.6,
+        "correct": 12,
+        "total": 20
+      },
+      "Neurology": {
+        "accuracy": 0.3,
+        "correct": 6,
+        "total": 20
+      },
+      "Ophthalmology": {
+        "accuracy": 0.9,
+        "correct": 18,
+        "total": 20
+      }
+    },
+    "failure_examples": [
+      {
+        "text": "காலை எழுந்திருக்கும்போது உடல் முழுவதும் தசை வலி உணர்கிறேன்",
+        "true": "General Medicine",
+        "pred": "Orthopedics",
+        "conf": 0.7275,
+        "style": "F",
+        "notes": "morning symptom"
+      },
+      {
+        "text": "தலை கனமாக இருக்கிறது மற்றும் மூக்கு அடைத்துக்கொண்டது",
+        "true": "General Medicine",
+        "pred": "ENT",
+        "conf": 0.9577,
+        "style": "F",
+        "notes": "cold symptoms"
+      },
+      {
+        "text": "ஜுரம் வருதுல்ல ஆனா மருந்து சாப்பிட்டாலும் குறையல",
+        "true": "General Medicine",
+        "pred": "ENT",
+        "conf": 0.4811,
+        "style": "I",
+        "notes": "fever not responding to medicine"
+      },
+      {
+        "text": "கண்ணு எரியுது ஜுரம் மாதிரி feel ஆகுது",
+        "true": "General Medicine",
+        "pred": "Ophthalmology",
+        "conf": 0.9751,
+        "style": "I",
+        "notes": "eye irritation with fever"
+      },
+      {
+        "text": "தலை சுத்துது ஜுரமும் வருது மருத்துவர கிட்ட போகணும்",
+        "true": "General Medicine",
+        "pred": "Cardiology",
+        "conf": 0.4789,
+        "style": "I",
+        "notes": "dizziness with fever"
+      },
+      {
+        "text": "fever iruku 3 days ah medicine potalum seriyagala",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.7168,
+        "style": "C",
+        "notes": "fever not cured"
+      },
+      {
+        "text": "நெஞ்சு ரொம்ப வலிக்குது இடது கைக்கும் வலி போகுது",
+        "true": "Cardiology",
+        "pred": "Orthopedics",
+        "conf": 0.6915,
+        "style": "I",
+        "notes": "radiating chest pain"
+      },
+      {
+        "text": "படபடப்பா இருக்கு மனசு பயமா இருக்கு",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.7656,
+        "style": "I",
+        "notes": "palpitations with anxiety"
+      },
+      {
+        "text": "BP அதிகமா இருக்கு மருந்து சாப்பிட்டும் கட்டுக்குள்ள வரல",
+        "true": "Cardiology",
+        "pred": "Gastroenterology",
+        "conf": 0.744,
+        "style": "I",
+        "notes": "uncontrolled BP"
+      },
+      {
+        "text": "நேத்து ரெண்டு தடவை நெஞ்சு வலி வந்து போச்சு",
+        "true": "Cardiology",
+        "pred": "ENT",
+        "conf": 0.7912,
+        "style": "I",
+        "notes": "episodic chest pain"
+      },
+      {
+        "text": "chest pain iruku left hand ku also pain spread aaguthu",
+        "true": "Cardiology",
+        "pred": "Orthopedics",
+        "conf": 0.9475,
+        "style": "C",
+        "notes": "radiating pain"
+      },
+      {
+        "text": "BP high ah iruku home la check panninen 160 over 100 iruku",
+        "true": "Cardiology",
+        "pred": "Gastroenterology",
+        "conf": 0.6116,
+        "style": "C",
+        "notes": "specific BP reading"
+      },
+      {
+        "text": "heart beat fast ah iruku nervous ah feel aaguren",
+        "true": "Cardiology",
+        "pred": "ENT",
+        "conf": 0.4061,
+        "style": "C",
+        "notes": "palpitations"
+      },
+      {
+        "text": "chest tightness iruku especially night time",
+        "true": "Cardiology",
+        "pred": "Orthopedics",
+        "conf": 0.9428,
+        "style": "C",
+        "notes": "nocturnal symptoms"
+      },
+      {
+        "text": "shortness of breath iruku walking pannum bothu",
+        "true": "Cardiology",
+        "pred": "ENT",
+        "conf": 0.4834,
+        "style": "C",
+        "notes": "exertional breathlessness"
+      },
+      {
+        "text": "back pain iruku morning time worst ah iruku",
+        "true": "Orthopedics",
+        "pred": "ENT",
+        "conf": 0.7689,
+        "style": "C",
+        "notes": "morning back pain"
+      },
+      {
+        "text": "முகத்தில் பருக்கள் அதிகமாக வருகின்றன வலியும் இருக்கிறது",
+        "true": "Dermatology",
+        "pred": "Ophthalmology",
+        "conf": 0.9326,
+        "style": "F",
+        "notes": "acne"
+      },
+      {
+        "text": "கால் விரல்களுக்கு இடையில் பூஞ்சை தொற்று இருக்கிறது",
+        "true": "Dermatology",
+        "pred": "Orthopedics",
+        "conf": 0.8866,
+        "style": "F",
+        "notes": "fungal infection"
+      },
+      {
+        "text": "தலை முடி அதிகமாக உதிர்கிறது குளிக்கும்போது கைகளில் நிறைகிறது",
+        "true": "Dermatology",
+        "pred": "Orthopedics",
+        "conf": 0.5418,
+        "style": "F",
+        "notes": "hair loss"
+      },
+      {
+        "text": "கை கால்களில் தோல் வறட்சியாக விரிசல் விட்டிருக்கிறது",
+        "true": "Dermatology",
+        "pred": "Orthopedics",
+        "conf": 0.9073,
+        "style": "F",
+        "notes": "dry cracked skin"
+      }
+    ]
+  },
+  "mbert": {
+    "model": "mbert",
+    "overall_accuracy": 0.35,
+    "by_style": {
+      "F": {
+        "accuracy": 0.5714,
+        "correct": 40,
+        "total": 70
+      },
+      "I": {
+        "accuracy": 0.3286,
+        "correct": 23,
+        "total": 70
+      },
+      "C": {
+        "accuracy": 0.1167,
+        "correct": 7,
+        "total": 60
+      }
+    },
+    "by_department": {
+      "General Medicine": {
+        "accuracy": 0.6,
+        "correct": 12,
+        "total": 20
+      },
+      "Cardiology": {
+        "accuracy": 0.15,
+        "correct": 3,
+        "total": 20
+      },
+      "Orthopedics": {
+        "accuracy": 0.4,
+        "correct": 8,
+        "total": 20
+      },
+      "ENT": {
+        "accuracy": 0.75,
+        "correct": 15,
+        "total": 20
+      },
+      "Dermatology": {
+        "accuracy": 0.15,
+        "correct": 3,
+        "total": 20
+      },
+      "Gastroenterology": {
+        "accuracy": 0.15,
+        "correct": 3,
+        "total": 20
+      },
+      "Pediatrics": {
+        "accuracy": 0.25,
+        "correct": 5,
+        "total": 20
+      },
+      "Gynecology": {
+        "accuracy": 0.35,
+        "correct": 7,
+        "total": 20
+      },
+      "Neurology": {
+        "accuracy": 0.15,
+        "correct": 3,
+        "total": 20
+      },
+      "Ophthalmology": {
+        "accuracy": 0.55,
+        "correct": 11,
+        "total": 20
+      }
+    },
+    "failure_examples": [
+      {
+        "text": "தலை கனமாக இருக்கிறது மற்றும் மூக்கு அடைத்துக்கொண்டது",
+        "true": "General Medicine",
+        "pred": "ENT",
+        "conf": 0.7596,
+        "style": "F",
+        "notes": "cold symptoms"
+      },
+      {
+        "text": "உடல் வெப்பநிலை அதிகமாக இருக்கிறது மற்றும் வியர்வை அதிகமாக வருகிறது",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.2626,
+        "style": "F",
+        "notes": "high temperature"
+      },
+      {
+        "text": "உடம்பு எல்லாம் வலிக்குது நேத்து முதல் படுக்கவே முடியல",
+        "true": "General Medicine",
+        "pred": "Orthopedics",
+        "conf": 0.7434,
+        "style": "I",
+        "notes": "severe body pain"
+      },
+      {
+        "text": "காய்ச்சல் வந்து போயிட்டே இருக்கு சரியே ஆகல",
+        "true": "General Medicine",
+        "pred": "ENT",
+        "conf": 0.4899,
+        "style": "I",
+        "notes": "recurring fever"
+      },
+      {
+        "text": "கண்ணு எரியுது ஜுரம் மாதிரி feel ஆகுது",
+        "true": "General Medicine",
+        "pred": "Ophthalmology",
+        "conf": 0.6686,
+        "style": "I",
+        "notes": "eye irritation with fever"
+      },
+      {
+        "text": "உடம்பு தளர்ஞ்சு போச்சு சாப்பிட முடியல",
+        "true": "General Medicine",
+        "pred": "ENT",
+        "conf": 0.4228,
+        "style": "I",
+        "notes": "weakness"
+      },
+      {
+        "text": "weakness feel aaguren food sappida pidikala",
+        "true": "General Medicine",
+        "pred": "ENT",
+        "conf": 0.4796,
+        "style": "C",
+        "notes": "weakness and loss of appetite"
+      },
+      {
+        "text": "flu symptoms iruku rest eduthaalum better aagala",
+        "true": "General Medicine",
+        "pred": "ENT",
+        "conf": 0.5733,
+        "style": "C",
+        "notes": "flu symptoms"
+      },
+      {
+        "text": "எனக்கு நெஞ்சு பகுதியில் கடுமையான வலி இருக்கிறது மற்றும் மூச்சு விடுவதில் சிரமம் உள்ளது",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.5155,
+        "style": "F",
+        "notes": "chest pain with breathlessness"
+      },
+      {
+        "text": "இதயம் வேகமாக துடிக்கிறது மற்றும் தலை சுற்றுகிறது",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.5056,
+        "style": "F",
+        "notes": "palpitations and dizziness"
+      },
+      {
+        "text": "நடக்கும்போது மூச்சு வாங்குகிறது மற்றும் சோர்வாக உணர்கிறேன்",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.5916,
+        "style": "F",
+        "notes": "breathlessness on walking"
+      },
+      {
+        "text": "மாடி ஏறும்போது நெஞ்சு வலி வருகிறது கீழே இறங்கியதும் சரியாகிவிடுகிறது",
+        "true": "Cardiology",
+        "pred": "ENT",
+        "conf": 0.6589,
+        "style": "F",
+        "notes": "exertional chest pain"
+      },
+      {
+        "text": "நெஞ்சு ரொம்ப வலிக்குது இடது கைக்கும் வலி போகுது",
+        "true": "Cardiology",
+        "pred": "ENT",
+        "conf": 0.7456,
+        "style": "I",
+        "notes": "radiating chest pain"
+      },
+      {
+        "text": "மூச்சு வாங்குது கொஞ்சம் நடந்தாலே களைப்பா போயிடுது",
+        "true": "Cardiology",
+        "pred": "ENT",
+        "conf": 0.6823,
+        "style": "I",
+        "notes": "breathlessness on exertion"
+      },
+      {
+        "text": "படபடப்பா இருக்கு மனசு பயமா இருக்கு",
+        "true": "Cardiology",
+        "pred": "ENT",
+        "conf": 0.7605,
+        "style": "I",
+        "notes": "palpitations with anxiety"
+      },
+      {
+        "text": "BP அதிகமா இருக்கு மருந்து சாப்பிட்டும் கட்டுக்குள்ள வரல",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.4796,
+        "style": "I",
+        "notes": "uncontrolled BP"
+      },
+      {
+        "text": "நேத்து ரெண்டு தடவை நெஞ்சு வலி வந்து போச்சு",
+        "true": "Cardiology",
+        "pred": "ENT",
+        "conf": 0.7604,
+        "style": "I",
+        "notes": "episodic chest pain"
+      },
+      {
+        "text": "மாடி ஏறினா மூச்சு தடைபடுது",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.5247,
+        "style": "I",
+        "notes": "breathlessness climbing stairs"
+      },
+      {
+        "text": "தலை சுத்துது நெஞ்சு அழுத்துது மருத்துவர பாக்கணும்",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.5766,
+        "style": "I",
+        "notes": "dizziness and chest pressure"
+      },
+      {
+        "text": "chest pain iruku left hand ku also pain spread aaguthu",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.4491,
+        "style": "C",
+        "notes": "radiating pain"
+      }
+    ]
+  },
+  "indicbert": {
+    "model": "indicbert",
+    "overall_accuracy": 0.31,
+    "by_style": {
+      "F": {
+        "accuracy": 0.3857,
+        "correct": 27,
+        "total": 70
+      },
+      "I": {
+        "accuracy": 0.4143,
+        "correct": 29,
+        "total": 70
+      },
+      "C": {
+        "accuracy": 0.1,
+        "correct": 6,
+        "total": 60
+      }
+    },
+    "by_department": {
+      "General Medicine": {
+        "accuracy": 0.15,
+        "correct": 3,
+        "total": 20
+      },
+      "Cardiology": {
+        "accuracy": 0.2,
+        "correct": 4,
+        "total": 20
+      },
+      "Orthopedics": {
+        "accuracy": 0.2,
+        "correct": 4,
+        "total": 20
+      },
+      "ENT": {
+        "accuracy": 0.25,
+        "correct": 5,
+        "total": 20
+      },
+      "Dermatology": {
+        "accuracy": 0.15,
+        "correct": 3,
+        "total": 20
+      },
+      "Gastroenterology": {
+        "accuracy": 0.75,
+        "correct": 15,
+        "total": 20
+      },
+      "Pediatrics": {
+        "accuracy": 0.3,
+        "correct": 6,
+        "total": 20
+      },
+      "Gynecology": {
+        "accuracy": 0.35,
+        "correct": 7,
+        "total": 20
+      },
+      "Neurology": {
+        "accuracy": 0.2,
+        "correct": 4,
+        "total": 20
+      },
+      "Ophthalmology": {
+        "accuracy": 0.55,
+        "correct": 11,
+        "total": 20
+      }
+    },
+    "failure_examples": [
+      {
+        "text": "எனக்கு மூன்று நாட்களாக காய்ச்சல் இருக்கிறது மற்றும் உடல் முழுவதும் வலிக்கிறது",
+        "true": "General Medicine",
+        "pred": "Dermatology",
+        "conf": 0.6618,
+        "style": "F",
+        "notes": "duration mentioned"
+      },
+      {
+        "text": "எனக்கு இருமல் மற்றும் சளி இரண்டு வாரமாக குணமாகவில்லை",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.8056,
+        "style": "F",
+        "notes": "chronic cold"
+      },
+      {
+        "text": "உடல் சோர்வாக இருக்கிறது மற்றும் சாப்பிட பசி இல்லை",
+        "true": "General Medicine",
+        "pred": "Dermatology",
+        "conf": 0.6836,
+        "style": "F",
+        "notes": "fatigue and appetite loss"
+      },
+      {
+        "text": "காலை எழுந்திருக்கும்போது உடல் முழுவதும் தசை வலி உணர்கிறேன்",
+        "true": "General Medicine",
+        "pred": "Orthopedics",
+        "conf": 0.451,
+        "style": "F",
+        "notes": "morning symptom"
+      },
+      {
+        "text": "தலை கனமாக இருக்கிறது மற்றும் மூக்கு அடைத்துக்கொண்டது",
+        "true": "General Medicine",
+        "pred": "Dermatology",
+        "conf": 0.7362,
+        "style": "F",
+        "notes": "cold symptoms"
+      },
+      {
+        "text": "உடல் வெப்பநிலை அதிகமாக இருக்கிறது மற்றும் வியர்வை அதிகமாக வருகிறது",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.6632,
+        "style": "F",
+        "notes": "high temperature"
+      },
+      {
+        "text": "ஜுரம் வருதுல்ல ஆனா மருந்து சாப்பிட்டாலும் குறையல",
+        "true": "General Medicine",
+        "pred": "Orthopedics",
+        "conf": 0.6139,
+        "style": "I",
+        "notes": "fever not responding to medicine"
+      },
+      {
+        "text": "உடம்பு எல்லாம் வலிக்குது நேத்து முதல் படுக்கவே முடியல",
+        "true": "General Medicine",
+        "pred": "Orthopedics",
+        "conf": 0.6206,
+        "style": "I",
+        "notes": "severe body pain"
+      },
+      {
+        "text": "கண்ணு எரியுது ஜுரம் மாதிரி feel ஆகுது",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.7154,
+        "style": "I",
+        "notes": "eye irritation with fever"
+      },
+      {
+        "text": "உடம்பு தளர்ஞ்சு போச்சு சாப்பிட முடியல",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.9042,
+        "style": "I",
+        "notes": "weakness"
+      },
+      {
+        "text": "தலை சுத்துது ஜுரமும் வருது மருத்துவர கிட்ட போகணும்",
+        "true": "General Medicine",
+        "pred": "Dermatology",
+        "conf": 0.5967,
+        "style": "I",
+        "notes": "dizziness with fever"
+      },
+      {
+        "text": "fever iruku 3 days ah medicine potalum seriyagala",
+        "true": "General Medicine",
+        "pred": "Cardiology",
+        "conf": 0.5358,
+        "style": "C",
+        "notes": "fever not cured"
+      },
+      {
+        "text": "cold and cough iruku body pain also there",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.7535,
+        "style": "C",
+        "notes": "cold with body pain"
+      },
+      {
+        "text": "weakness feel aaguren food sappida pidikala",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.7285,
+        "style": "C",
+        "notes": "weakness and loss of appetite"
+      },
+      {
+        "text": "temperature high ah iruku sweating also iruku",
+        "true": "General Medicine",
+        "pred": "Gynecology",
+        "conf": 0.3324,
+        "style": "C",
+        "notes": "high temperature"
+      },
+      {
+        "text": "flu symptoms iruku rest eduthaalum better aagala",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.3512,
+        "style": "C",
+        "notes": "flu symptoms"
+      },
+      {
+        "text": "body pain and headache iruku since yesterday night",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.7865,
+        "style": "C",
+        "notes": "since yesterday"
+      },
+      {
+        "text": "எனக்கு நெஞ்சு பகுதியில் கடுமையான வலி இருக்கிறது மற்றும் மூச்சு விடுவதில் சிரமம் உள்ளது",
+        "true": "Cardiology",
+        "pred": "Gynecology",
+        "conf": 0.4754,
+        "style": "F",
+        "notes": "chest pain with breathlessness"
+      },
+      {
+        "text": "இதயம் வேகமாக துடிக்கிறது மற்றும் தலை சுற்றுகிறது",
+        "true": "Cardiology",
+        "pred": "Ophthalmology",
+        "conf": 0.3404,
+        "style": "F",
+        "notes": "palpitations and dizziness"
+      },
+      {
+        "text": "நடக்கும்போது மூச்சு வாங்குகிறது மற்றும் சோர்வாக உணர்கிறேன்",
+        "true": "Cardiology",
+        "pred": "Neurology",
+        "conf": 0.4566,
+        "style": "F",
+        "notes": "breathlessness on walking"
+      }
+    ]
+  },
+  "muril": {
+    "model": "muril",
+    "overall_accuracy": 0.74,
+    "by_style": {
+      "F": {
+        "accuracy": 0.8286,
+        "correct": 58,
+        "total": 70
+      },
+      "I": {
+        "accuracy": 0.6714,
+        "correct": 47,
+        "total": 70
+      },
+      "C": {
+        "accuracy": 0.7167,
+        "correct": 43,
+        "total": 60
+      }
+    },
+    "by_department": {
+      "General Medicine": {
+        "accuracy": 0.75,
+        "correct": 15,
+        "total": 20
+      },
+      "Cardiology": {
+        "accuracy": 0.65,
+        "correct": 13,
+        "total": 20
+      },
+      "Orthopedics": {
+        "accuracy": 0.9,
+        "correct": 18,
+        "total": 20
+      },
+      "ENT": {
+        "accuracy": 1.0,
+        "correct": 20,
+        "total": 20
+      },
+      "Dermatology": {
+        "accuracy": 0.85,
+        "correct": 17,
+        "total": 20
+      },
+      "Gastroenterology": {
+        "accuracy": 0.95,
+        "correct": 19,
+        "total": 20
+      },
+      "Pediatrics": {
+        "accuracy": 0.65,
+        "correct": 13,
+        "total": 20
+      },
+      "Gynecology": {
+        "accuracy": 0.4,
+        "correct": 8,
+        "total": 20
+      },
+      "Neurology": {
+        "accuracy": 0.5,
+        "correct": 10,
+        "total": 20
+      },
+      "Ophthalmology": {
+        "accuracy": 0.75,
+        "correct": 15,
+        "total": 20
+      }
+    },
+    "failure_examples": [
+      {
+        "text": "காலை எழுந்திருக்கும்போது உடல் முழுவதும் தசை வலி உணர்கிறேன்",
+        "true": "General Medicine",
+        "pred": "Orthopedics",
+        "conf": 0.1088,
+        "style": "F",
+        "notes": "morning symptom"
+      },
+      {
+        "text": "தலை கனமாக இருக்கிறது மற்றும் மூக்கு அடைத்துக்கொண்டது",
+        "true": "General Medicine",
+        "pred": "ENT",
+        "conf": 0.1124,
+        "style": "F",
+        "notes": "cold symptoms"
+      },
+      {
+        "text": "கண்ணு எரியுது ஜுரம் மாதிரி feel ஆகுது",
+        "true": "General Medicine",
+        "pred": "Ophthalmology",
+        "conf": 0.1097,
+        "style": "I",
+        "notes": "eye irritation with fever"
+      },
+      {
+        "text": "தலை சுத்துது ஜுரமும் வருது மருத்துவர கிட்ட போகணும்",
+        "true": "General Medicine",
+        "pred": "Dermatology",
+        "conf": 0.1059,
+        "style": "I",
+        "notes": "dizziness with fever"
+      },
+      {
+        "text": "weakness feel aaguren food sappida pidikala",
+        "true": "General Medicine",
+        "pred": "Gastroenterology",
+        "conf": 0.1105,
+        "style": "C",
+        "notes": "weakness and loss of appetite"
+      },
+      {
+        "text": "நடக்கும்போது மூச்சு வாங்குகிறது மற்றும் சோர்வாக உணர்கிறேன்",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.111,
+        "style": "F",
+        "notes": "breathlessness on walking"
+      },
+      {
+        "text": "நெஞ்சு ரொம்ப வலிக்குது இடது கைக்கும் வலி போகுது",
+        "true": "Cardiology",
+        "pred": "Orthopedics",
+        "conf": 0.1093,
+        "style": "I",
+        "notes": "radiating chest pain"
+      },
+      {
+        "text": "மூச்சு வாங்குது கொஞ்சம் நடந்தாலே களைப்பா போயிடுது",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.1107,
+        "style": "I",
+        "notes": "breathlessness on exertion"
+      },
+      {
+        "text": "படபடப்பா இருக்கு மனசு பயமா இருக்கு",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.1122,
+        "style": "I",
+        "notes": "palpitations with anxiety"
+      },
+      {
+        "text": "BP அதிகமா இருக்கு மருந்து சாப்பிட்டும் கட்டுக்குள்ள வரல",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.1043,
+        "style": "I",
+        "notes": "uncontrolled BP"
+      },
+      {
+        "text": "BP high ah iruku home la check panninen 160 over 100 iruku",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.106,
+        "style": "C",
+        "notes": "specific BP reading"
+      },
+      {
+        "text": "shortness of breath iruku walking pannum bothu",
+        "true": "Cardiology",
+        "pred": "General Medicine",
+        "conf": 0.1067,
+        "style": "C",
+        "notes": "exertional breathlessness"
+      },
+      {
+        "text": "back pain iruku morning time worst ah iruku",
+        "true": "Orthopedics",
+        "pred": "General Medicine",
+        "conf": 0.1099,
+        "style": "C",
+        "notes": "morning back pain"
+      },
+      {
+        "text": "neck pain iruku laptop work pannum pothu increase aaguthu",
+        "true": "Orthopedics",
+        "pred": "Pediatrics",
+        "conf": 0.1036,
+        "style": "C",
+        "notes": "work-related"
+      },
+      {
+        "text": "கால் விரல்களுக்கு இடையில் பூஞ்சை தொற்று இருக்கிறது",
+        "true": "Dermatology",
+        "pred": "Orthopedics",
+        "conf": 0.1063,
+        "style": "F",
+        "notes": "fungal infection"
+      },
+      {
+        "text": "கால் விரல்ல ஒரு மாதிரி பூஞ்சை மாதிரி இருக்கு",
+        "true": "Dermatology",
+        "pred": "Orthopedics",
+        "conf": 0.1058,
+        "style": "I",
+        "notes": "fungal infection"
+      },
+      {
+        "text": "hair fall increase aachi worried ah iruku",
+        "true": "Dermatology",
+        "pred": "General Medicine",
+        "conf": 0.1044,
+        "style": "C",
+        "notes": "hair loss"
+      },
+      {
+        "text": "புளிப்பு ஏப்பம் வருது நெஞ்சு எரியுது",
+        "true": "Gastroenterology",
+        "pred": "General Medicine",
+        "conf": 0.1071,
+        "style": "I",
+        "notes": "acid reflux"
+      },
+      {
+        "text": "என் மகன் வயிற்று வலி என்று அழுகிறான் காரணம் தெரியவில்லை",
+        "true": "Pediatrics",
+        "pred": "Gastroenterology",
+        "conf": 0.1131,
+        "style": "F",
+        "notes": "child abdominal pain"
+      },
+      {
+        "text": "என் மகளுக்கு வாந்தி மற்றும் வயிற்றுப்போக்கு இரண்டும் இருக்கின்றன",
+        "true": "Pediatrics",
+        "pred": "Gastroenterology",
+        "conf": 0.1155,
+        "style": "F",
+        "notes": "child gastroenteritis"
+      }
+    ]
+  }
+}

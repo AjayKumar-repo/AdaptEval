@@ -1,0 +1,6 @@
+venv/
+models/
+training_runs/
+__pycache__/
+*.pyc
+.env

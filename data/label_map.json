@@ -1,0 +1,12 @@
+{
+  "General Medicine": 0,
+  "Cardiology": 1,
+  "Orthopedics": 2,
+  "ENT": 3,
+  "Dermatology": 4,
+  "Gastroenterology": 5,
+  "Pediatrics": 6,
+  "Gynecology": 7,
+  "Neurology": 8,
+  "Ophthalmology": 9
+}

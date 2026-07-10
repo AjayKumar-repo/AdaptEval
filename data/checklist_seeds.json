@@ -1,0 +1,5448 @@
+{
+  "INV_SYNONYM": [
+    {
+      "text": "எனக்கு ஜுரம் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்",
+      "symptom_variant": "ஜுரம்"
+    },
+    {
+      "text": "ஜுரம் மிதமாக இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்",
+      "symptom_variant": "ஜுரம்"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் ஜுரம் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்",
+      "symptom_variant": "ஜுரம்"
+    },
+    {
+      "text": "எனக்கு சளி பிடிப்பு இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி",
+      "symptom_variant": "சளி பிடிப்பு"
+    },
+    {
+      "text": "சளி பிடிப்பு அதிகமாக இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி",
+      "symptom_variant": "சளி பிடிப்பு"
+    },
+    {
+      "text": "எனக்கு ஒரு வாரமாக சளி பிடிப்பு இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி",
+      "symptom_variant": "சளி பிடிப்பு"
+    },
+    {
+      "text": "எனக்கு மேனி வலி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி",
+      "symptom_variant": "மேனி வலி"
+    },
+    {
+      "text": "மேனி வலி அதிகமாக இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி",
+      "symptom_variant": "மேனி வலி"
+    },
+    {
+      "text": "எனக்கு காலை முதல் மேனி வலி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி",
+      "symptom_variant": "மேனி வலி"
+    },
+    {
+      "text": "எனக்கு களைப்பு இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு",
+      "symptom_variant": "களைப்பு"
+    },
+    {
+      "text": "களைப்பு மிதமாக இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு",
+      "symptom_variant": "களைப்பு"
+    },
+    {
+      "text": "எனக்கு இரண்டு நாட்களாக களைப்பு இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு",
+      "symptom_variant": "களைப்பு"
+    },
+    {
+      "text": "எனக்கு நடுக்கத்துடன் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "symptom_variant": "நடுக்கத்துடன் காய்ச்சல்"
+    },
+    {
+      "text": "நடுக்கத்துடன் காய்ச்சல் மிதமாக இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "symptom_variant": "நடுக்கத்துடன் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு மூன்று நாட்களாக நடுக்கத்துடன் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "symptom_variant": "நடுக்கத்துடன் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு தொடர் தும்மல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்",
+      "symptom_variant": "தொடர் தும்மல்"
+    },
+    {
+      "text": "தொடர் தும்மல் மிதமாக இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்",
+      "symptom_variant": "தொடர் தும்மல்"
+    },
+    {
+      "text": "எனக்கு ஒரு வாரமாக தொடர் தும்மல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்",
+      "symptom_variant": "தொடர் தும்மல்"
+    },
+    {
+      "text": "எனக்கு நெஞ்சு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி",
+      "symptom_variant": "நெஞ்சு வலி"
+    },
+    {
+      "text": "நெஞ்சு வலி மிதமாக இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி",
+      "symptom_variant": "நெஞ்சு வலி"
+    },
+    {
+      "text": "எனக்கு மூன்று நாட்களாக நெஞ்சு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி",
+      "symptom_variant": "நெஞ்சு வலி"
+    },
+    {
+      "text": "எனக்கு மார்பு படபடப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_variant": "மார்பு படபடப்பு"
+    },
+    {
+      "text": "மார்பு படபடப்பு அதிகமாக இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_variant": "மார்பு படபடப்பு"
+    },
+    {
+      "text": "எனக்கு காலை முதல் மார்பு படபடப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_variant": "மார்பு படபடப்பு"
+    },
+    {
+      "text": "எனக்கு மூச்சு வாங்குதல் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "symptom_variant": "மூச்சு வாங்குதல்"
+    },
+    {
+      "text": "மூச்சு வாங்குதல் மிதமாக இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "symptom_variant": "மூச்சு வாங்குதல்"
+    },
+    {
+      "text": "எனக்கு காலை முதல் மூச்சு வாங்குதல் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "symptom_variant": "மூச்சு வாங்குதல்"
+    },
+    {
+      "text": "எனக்கு ரத்த அழுத்தம் அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "symptom_variant": "ரத்த அழுத்தம் அதிகரிப்பு"
+    },
+    {
+      "text": "ரத்த அழுத்தம் அதிகரிப்பு தாங்க முடியாமல் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "symptom_variant": "ரத்த அழுத்தம் அதிகரிப்பு"
+    },
+    {
+      "text": "எனக்கு ஒரு வாரமாக ரத்த அழுத்தம் அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "symptom_variant": "ரத்த அழுத்தம் அதிகரிப்பு"
+    },
+    {
+      "text": "எனக்கு நெஞ்சில் கனம் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "symptom_variant": "நெஞ்சில் கனம்"
+    },
+    {
+      "text": "நெஞ்சில் கனம் லேசாக இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "symptom_variant": "நெஞ்சில் கனம்"
+    },
+    {
+      "text": "எனக்கு மூன்று நாட்களாக நெஞ்சில் கனம் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "symptom_variant": "நெஞ்சில் கனம்"
+    },
+    {
+      "text": "எனக்கு சந்து வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி",
+      "symptom_variant": "சந்து வலி"
+    },
+    {
+      "text": "சந்து வலி அதிகமாக இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி",
+      "symptom_variant": "சந்து வலி"
+    },
+    {
+      "text": "எனக்கு இரண்டு நாட்களாக சந்து வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி",
+      "symptom_variant": "சந்து வலி"
+    },
+    {
+      "text": "எனக்கு முதுகெலும்பு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி",
+      "symptom_variant": "முதுகெலும்பு வலி"
+    },
+    {
+      "text": "முதுகெலும்பு வலி தாங்க முடியாமல் இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி",
+      "symptom_variant": "முதுகெலும்பு வலி"
+    },
+    {
+      "text": "எனக்கு காலை முதல் முதுகெலும்பு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி",
+      "symptom_variant": "முதுகெலும்பு வலி"
+    },
+    {
+      "text": "எனக்கு எலும்பு உடைவு இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு",
+      "symptom_variant": "எலும்பு உடைவு"
+    },
+    {
+      "text": "எலும்பு உடைவு அதிகமாக இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு",
+      "symptom_variant": "எலும்பு உடைவு"
+    },
+    {
+      "text": "எனக்கு இரண்டு நாட்களாக எலும்பு உடைவு இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு",
+      "symptom_variant": "எலும்பு உடைவு"
+    },
+    {
+      "text": "எனக்கு மண்டி வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி",
+      "symptom_variant": "மண்டி வலி"
+    },
+    {
+      "text": "மண்டி வலி தாங்க முடியாமல் இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி",
+      "symptom_variant": "மண்டி வலி"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் மண்டி வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி",
+      "symptom_variant": "மண்டி வலி"
+    },
+    {
+      "text": "எனக்கு தோள் வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "symptom_variant": "தோள் வலி"
+    },
+    {
+      "text": "தோள் வலி லேசாக இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "symptom_variant": "தோள் வலி"
+    },
+    {
+      "text": "எனக்கு காலை முதல் தோள் வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "symptom_variant": "தோள் வலி"
+    },
+    {
+      "text": "எனக்கு காதில் வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி",
+      "symptom_variant": "காதில் வலி"
+    },
+    {
+      "text": "காதில் வலி அதிகமாக இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி",
+      "symptom_variant": "காதில் வலி"
+    },
+    {
+      "text": "எனக்கு சில மணி நேரமாக காதில் வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி",
+      "symptom_variant": "காதில் வலி"
+    },
+    {
+      "text": "எனக்கு தொண்டையில் கரகரப்பு இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி",
+      "symptom_variant": "தொண்டையில் கரகரப்பு"
+    },
+    {
+      "text": "தொண்டையில் கரகரப்பு தாங்க முடியாமல் இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி",
+      "symptom_variant": "தொண்டையில் கரகரப்பு"
+    },
+    {
+      "text": "எனக்கு காலை முதல் தொண்டையில் கரகரப்பு இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி",
+      "symptom_variant": "தொண்டையில் கரகரப்பு"
+    },
+    {
+      "text": "எனக்கு செவிட்டுத்தன்மை இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை",
+      "symptom_variant": "செவிட்டுத்தன்மை"
+    },
+    {
+      "text": "செவிட்டுத்தன்மை லேசாக இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை",
+      "symptom_variant": "செவிட்டுத்தன்மை"
+    },
+    {
+      "text": "எனக்கு மூன்று நாட்களாக செவிட்டுத்தன்மை இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை",
+      "symptom_variant": "செவிட்டுத்தன்மை"
+    },
+    {
+      "text": "எனக்கு மூக்கு அடைப்பு இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு",
+      "symptom_variant": "மூக்கு அடைப்பு"
+    },
+    {
+      "text": "மூக்கு அடைப்பு அதிகமாக இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு",
+      "symptom_variant": "மூக்கு அடைப்பு"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் மூக்கு அடைப்பு இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு",
+      "symptom_variant": "மூக்கு அடைப்பு"
+    },
+    {
+      "text": "எனக்கு குரல் கரகரப்பு இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்",
+      "symptom_variant": "குரல் கரகரப்பு"
+    },
+    {
+      "text": "குரல் கரகரப்பு மிதமாக இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்",
+      "symptom_variant": "குரல் கரகரப்பு"
+    },
+    {
+      "text": "எனக்கு இரண்டு நாட்களாக குரல் கரகரப்பு இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்",
+      "symptom_variant": "குரல் கரகரப்பு"
+    },
+    {
+      "text": "எனக்கு தோலில் சொறி இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு",
+      "symptom_variant": "தோலில் சொறி"
+    },
+    {
+      "text": "தோலில் சொறி அதிகமாக இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு",
+      "symptom_variant": "தோலில் சொறி"
+    },
+    {
+      "text": "எனக்கு மூன்று நாட்களாக தோலில் சொறி இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு",
+      "symptom_variant": "தோலில் சொறி"
+    },
+    {
+      "text": "எனக்கு தினவு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு",
+      "symptom_variant": "தினவு"
+    },
+    {
+      "text": "தினவு லேசாக இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு",
+      "symptom_variant": "தினவு"
+    },
+    {
+      "text": "எனக்கு ஒரு வாரமாக தினவு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு",
+      "symptom_variant": "தினவு"
+    },
+    {
+      "text": "எனக்கு முகத்தில் கட்டிகள் இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு",
+      "symptom_variant": "முகத்தில் கட்டிகள்"
+    },
+    {
+      "text": "முகத்தில் கட்டிகள் லேசாக இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு",
+      "symptom_variant": "முகத்தில் கட்டிகள்"
+    },
+    {
+      "text": "எனக்கு இரண்டு நாட்களாக முகத்தில் கட்டிகள் இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு",
+      "symptom_variant": "முகத்தில் கட்டிகள்"
+    },
+    {
+      "text": "எனக்கு தோல் ஒவ்வாமை இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை",
+      "symptom_variant": "தோல் ஒவ்வாமை"
+    },
+    {
+      "text": "தோல் ஒவ்வாமை தாங்க முடியாமல் இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை",
+      "symptom_variant": "தோல் ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு மூன்று நாட்களாக தோல் ஒவ்வாமை இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை",
+      "symptom_variant": "தோல் ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு தோல் உரிதல் இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி",
+      "symptom_variant": "தோல் உரிதல்"
+    },
+    {
+      "text": "தோல் உரிதல் தாங்க முடியாமல் இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி",
+      "symptom_variant": "தோல் உரிதல்"
+    },
+    {
+      "text": "எனக்கு சில மணி நேரமாக தோல் உரிதல் இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி",
+      "symptom_variant": "தோல் உரிதல்"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி",
+      "symptom_variant": "வயிற்றில் வலி"
+    },
+    {
+      "text": "வயிற்றில் வலி அதிகமாக இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி",
+      "symptom_variant": "வயிற்றில் வலி"
+    },
+    {
+      "text": "எனக்கு மூன்று நாட்களாக வயிற்றில் வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி",
+      "symptom_variant": "வயிற்றில் வலி"
+    },
+    {
+      "text": "எனக்கு புளிப்பு ஏப்பம் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை",
+      "symptom_variant": "புளிப்பு ஏப்பம்"
+    },
+    {
+      "text": "புளிப்பு ஏப்பம் மிதமாக இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை",
+      "symptom_variant": "புளிப்பு ஏப்பம்"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் புளிப்பு ஏப்பம் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை",
+      "symptom_variant": "புளிப்பு ஏப்பம்"
+    },
+    {
+      "text": "எனக்கு பேதி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "symptom_variant": "பேதி"
+    },
+    {
+      "text": "பேதி லேசாக இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "symptom_variant": "பேதி"
+    },
+    {
+      "text": "எனக்கு காலை முதல் பேதி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "symptom_variant": "பேதி"
+    },
+    {
+      "text": "எனக்கு மலம் கழிக்க சிரமம் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்",
+      "symptom_variant": "மலம் கழிக்க சிரமம்"
+    },
+    {
+      "text": "மலம் கழிக்க சிரமம் மிதமாக இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்",
+      "symptom_variant": "மலம் கழிக்க சிரமம்"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் மலம் கழிக்க சிரமம் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்",
+      "symptom_variant": "மலம் கழிக்க சிரமம்"
+    },
+    {
+      "text": "எனக்கு குமட்டல் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி",
+      "symptom_variant": "குமட்டல்"
+    },
+    {
+      "text": "குமட்டல் மிதமாக இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி",
+      "symptom_variant": "குமட்டல்"
+    },
+    {
+      "text": "எனக்கு இரண்டு நாட்களாக குமட்டல் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி",
+      "symptom_variant": "குமட்டல்"
+    },
+    {
+      "text": "எனக்கு சிசுவுக்கு ஜுரம் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_variant": "சிசுவுக்கு ஜுரம்"
+    },
+    {
+      "text": "சிசுவுக்கு ஜுரம் மிதமாக இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_variant": "சிசுவுக்கு ஜுரம்"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் சிசுவுக்கு ஜுரம் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_variant": "சிசுவுக்கு ஜுரம்"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு இருமல் தொந்தரவு இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "symptom_variant": "குழந்தைக்கு இருமல் தொந்தரவு"
+    },
+    {
+      "text": "குழந்தைக்கு இருமல் தொந்தரவு தாங்க முடியாமல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "symptom_variant": "குழந்தைக்கு இருமல் தொந்தரவு"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் குழந்தைக்கு இருமல் தொந்தரவு இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "symptom_variant": "குழந்தைக்கு இருமல் தொந்தரவு"
+    },
+    {
+      "text": "எனக்கு தடுப்பூசி போடணும் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "symptom_variant": "தடுப்பூசி போடணும்"
+    },
+    {
+      "text": "தடுப்பூசி போடணும் லேசாக இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "symptom_variant": "தடுப்பூசி போடணும்"
+    },
+    {
+      "text": "எனக்கு காலை முதல் தடுப்பூசி போடணும் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "symptom_variant": "தடுப்பூசி போடணும்"
+    },
+    {
+      "text": "எனக்கு பசியின்மை குழந்தைக்கு இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "symptom_variant": "பசியின்மை குழந்தைக்கு"
+    },
+    {
+      "text": "பசியின்மை குழந்தைக்கு அதிகமாக இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "symptom_variant": "பசியின்மை குழந்தைக்கு"
+    },
+    {
+      "text": "எனக்கு காலை முதல் பசியின்மை குழந்தைக்கு இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "symptom_variant": "பசியின்மை குழந்தைக்கு"
+    },
+    {
+      "text": "எனக்கு சிசுவுக்கு வயிறு வலி இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "symptom_variant": "சிசுவுக்கு வயிறு வலி"
+    },
+    {
+      "text": "சிசுவுக்கு வயிறு வலி அதிகமாக இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "symptom_variant": "சிசுவுக்கு வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் சிசுவுக்கு வயிறு வலி இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "symptom_variant": "சிசுவுக்கு வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு மாதவிலக்கு வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "symptom_variant": "மாதவிலக்கு வலி"
+    },
+    {
+      "text": "மாதவிலக்கு வலி அதிகமாக இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "symptom_variant": "மாதவிலக்கு வலி"
+    },
+    {
+      "text": "எனக்கு காலை முதல் மாதவிலக்கு வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "symptom_variant": "மாதவிலக்கு வலி"
+    },
+    {
+      "text": "எனக்கு கர்ப்ப காலப் பரிசோதனை இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "symptom_variant": "கர்ப்ப காலப் பரிசோதனை"
+    },
+    {
+      "text": "கர்ப்ப காலப் பரிசோதனை லேசாக இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "symptom_variant": "கர்ப்ப காலப் பரிசோதனை"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் கர்ப்ப காலப் பரிசோதனை இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "symptom_variant": "கர்ப்ப காலப் பரிசோதனை"
+    },
+    {
+      "text": "எனக்கு மாதவிலக்கு தாமதம் இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "symptom_variant": "மாதவிலக்கு தாமதம்"
+    },
+    {
+      "text": "மாதவிலக்கு தாமதம் மிதமாக இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "symptom_variant": "மாதவிலக்கு தாமதம்"
+    },
+    {
+      "text": "எனக்கு மூன்று நாட்களாக மாதவிலக்கு தாமதம் இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "symptom_variant": "மாதவிலக்கு தாமதம்"
+    },
+    {
+      "text": "எனக்கு கீழ்வயிறு இழுப்பு இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "symptom_variant": "கீழ்வயிறு இழுப்பு"
+    },
+    {
+      "text": "கீழ்வயிறு இழுப்பு மிதமாக இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "symptom_variant": "கீழ்வயிறு இழுப்பு"
+    },
+    {
+      "text": "எனக்கு இரண்டு நாட்களாக கீழ்வயிறு இழுப்பு இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "symptom_variant": "கீழ்வயிறு இழுப்பு"
+    },
+    {
+      "text": "எனக்கு தலையில் வலி இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி",
+      "symptom_variant": "தலையில் வலி"
+    },
+    {
+      "text": "தலையில் வலி மிதமாக இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி",
+      "symptom_variant": "தலையில் வலி"
+    },
+    {
+      "text": "எனக்கு ஒரு வாரமாக தலையில் வலி இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி",
+      "symptom_variant": "தலையில் வலி"
+    },
+    {
+      "text": "எனக்கு தலை சுற்றுதல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "symptom_variant": "தலை சுற்றுதல்"
+    },
+    {
+      "text": "தலை சுற்றுதல் மிதமாக இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "symptom_variant": "தலை சுற்றுதல்"
+    },
+    {
+      "text": "எனக்கு இரண்டு நாட்களாக தலை சுற்றுதல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "symptom_variant": "தலை சுற்றுதல்"
+    },
+    {
+      "text": "எனக்கு கை கால் மரத்துப்போதல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை",
+      "symptom_variant": "கை கால் மரத்துப்போதல்"
+    },
+    {
+      "text": "கை கால் மரத்துப்போதல் லேசாக இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை",
+      "symptom_variant": "கை கால் மரத்துப்போதல்"
+    },
+    {
+      "text": "எனக்கு சில மணி நேரமாக கை கால் மரத்துப்போதல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை",
+      "symptom_variant": "கை கால் மரத்துப்போதல்"
+    },
+    {
+      "text": "எனக்கு வலிப்பு தாக்கம் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு",
+      "symptom_variant": "வலிப்பு தாக்கம்"
+    },
+    {
+      "text": "வலிப்பு தாக்கம் தாங்க முடியாமல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு",
+      "symptom_variant": "வலிப்பு தாக்கம்"
+    },
+    {
+      "text": "எனக்கு ஒரு வாரமாக வலிப்பு தாக்கம் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு",
+      "symptom_variant": "வலிப்பு தாக்கம்"
+    },
+    {
+      "text": "எனக்கு மறதி பிரச்சனை இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "symptom_variant": "மறதி பிரச்சனை"
+    },
+    {
+      "text": "மறதி பிரச்சனை லேசாக இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "symptom_variant": "மறதி பிரச்சனை"
+    },
+    {
+      "text": "எனக்கு மூன்று நாட்களாக மறதி பிரச்சனை இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "symptom_variant": "மறதி பிரச்சனை"
+    },
+    {
+      "text": "எனக்கு கண்ணில் வலி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி",
+      "symptom_variant": "கண்ணில் வலி"
+    },
+    {
+      "text": "கண்ணில் வலி அதிகமாக இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி",
+      "symptom_variant": "கண்ணில் வலி"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் கண்ணில் வலி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி",
+      "symptom_variant": "கண்ணில் வலி"
+    },
+    {
+      "text": "எனக்கு பார்வை மங்கல் இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை",
+      "symptom_variant": "பார்வை மங்கல்"
+    },
+    {
+      "text": "பார்வை மங்கல் மிதமாக இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை",
+      "symptom_variant": "பார்வை மங்கல்"
+    },
+    {
+      "text": "எனக்கு நேற்று முதல் பார்வை மங்கல் இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை",
+      "symptom_variant": "பார்வை மங்கல்"
+    },
+    {
+      "text": "எனக்கு கண்களில் சிவத்தல் இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு",
+      "symptom_variant": "கண்களில் சிவத்தல்"
+    },
+    {
+      "text": "கண்களில் சிவத்தல் மிதமாக இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு",
+      "symptom_variant": "கண்களில் சிவத்தல்"
+    },
+    {
+      "text": "எனக்கு இரண்டு நாட்களாக கண்களில் சிவத்தல் இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு",
+      "symptom_variant": "கண்களில் சிவத்தல்"
+    },
+    {
+      "text": "எனக்கு கண் அரிப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "symptom_variant": "கண் அரிப்பு"
+    },
+    {
+      "text": "கண் அரிப்பு அதிகமாக இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "symptom_variant": "கண் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு சில மணி நேரமாக கண் அரிப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "symptom_variant": "கண் அரிப்பு"
+    }
+  ],
+  "INV_CODEMIX": [
+    {
+      "text": "Doctor, எனக்கு fever இருக்கு.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்",
+      "symptom_variant": "fever"
+    },
+    {
+      "text": "எனக்கு fever problem இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்",
+      "symptom_variant": "fever"
+    },
+    {
+      "text": "Last morning fever இருக்கு, என்ன பண்ணலாம்?",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்",
+      "symptom_variant": "fever"
+    },
+    {
+      "text": "Doctor, எனக்கு cold இருக்கு.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி",
+      "symptom_variant": "cold"
+    },
+    {
+      "text": "எனக்கு cold problem இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி",
+      "symptom_variant": "cold"
+    },
+    {
+      "text": "Last 1 week cold இருக்கு, என்ன பண்ணலாம்?",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி",
+      "symptom_variant": "cold"
+    },
+    {
+      "text": "Doctor, எனக்கு body pain இருக்கு.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி",
+      "symptom_variant": "body pain"
+    },
+    {
+      "text": "எனக்கு body pain problem இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி",
+      "symptom_variant": "body pain"
+    },
+    {
+      "text": "Last 2 days body pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி",
+      "symptom_variant": "body pain"
+    },
+    {
+      "text": "Doctor, எனக்கு weakness இருக்கு.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு",
+      "symptom_variant": "weakness"
+    },
+    {
+      "text": "எனக்கு weakness problem இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு",
+      "symptom_variant": "weakness"
+    },
+    {
+      "text": "Last 2 days weakness இருக்கு, என்ன பண்ணலாம்?",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு",
+      "symptom_variant": "weakness"
+    },
+    {
+      "text": "Doctor, எனக்கு chills and fever இருக்கு.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "symptom_variant": "chills and fever"
+    },
+    {
+      "text": "எனக்கு chills and fever problem இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "symptom_variant": "chills and fever"
+    },
+    {
+      "text": "Last 2 days chills and fever இருக்கு, என்ன பண்ணலாம்?",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "symptom_variant": "chills and fever"
+    },
+    {
+      "text": "Doctor, எனக்கு sneezing இருக்கு.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்",
+      "symptom_variant": "sneezing"
+    },
+    {
+      "text": "எனக்கு sneezing problem இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்",
+      "symptom_variant": "sneezing"
+    },
+    {
+      "text": "Last morning sneezing இருக்கு, என்ன பண்ணலாம்?",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்",
+      "symptom_variant": "sneezing"
+    },
+    {
+      "text": "Doctor, எனக்கு chest pain இருக்கு.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி",
+      "symptom_variant": "chest pain"
+    },
+    {
+      "text": "எனக்கு chest pain problem இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி",
+      "symptom_variant": "chest pain"
+    },
+    {
+      "text": "Last 2 days chest pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி",
+      "symptom_variant": "chest pain"
+    },
+    {
+      "text": "Doctor, எனக்கு heart palpitations இருக்கு.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_variant": "heart palpitations"
+    },
+    {
+      "text": "எனக்கு heart palpitations problem இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_variant": "heart palpitations"
+    },
+    {
+      "text": "Last 1 week heart palpitations இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_variant": "heart palpitations"
+    },
+    {
+      "text": "Doctor, எனக்கு breathlessness இருக்கு.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "symptom_variant": "breathlessness"
+    },
+    {
+      "text": "எனக்கு breathlessness problem இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "symptom_variant": "breathlessness"
+    },
+    {
+      "text": "Last morning breathlessness இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "symptom_variant": "breathlessness"
+    },
+    {
+      "text": "Doctor, எனக்கு high BP இருக்கு.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "symptom_variant": "high BP"
+    },
+    {
+      "text": "எனக்கு high BP problem இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "symptom_variant": "high BP"
+    },
+    {
+      "text": "Last morning high BP இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "symptom_variant": "high BP"
+    },
+    {
+      "text": "Doctor, எனக்கு pressure in chest இருக்கு.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "symptom_variant": "pressure in chest"
+    },
+    {
+      "text": "எனக்கு pressure in chest problem இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "symptom_variant": "pressure in chest"
+    },
+    {
+      "text": "Last morning pressure in chest இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "symptom_variant": "pressure in chest"
+    },
+    {
+      "text": "Doctor, எனக்கு joint pain இருக்கு.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி",
+      "symptom_variant": "joint pain"
+    },
+    {
+      "text": "எனக்கு joint pain problem இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி",
+      "symptom_variant": "joint pain"
+    },
+    {
+      "text": "Last 2 days joint pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி",
+      "symptom_variant": "joint pain"
+    },
+    {
+      "text": "Doctor, எனக்கு back pain இருக்கு.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி",
+      "symptom_variant": "back pain"
+    },
+    {
+      "text": "எனக்கு back pain problem இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி",
+      "symptom_variant": "back pain"
+    },
+    {
+      "text": "Last morning back pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி",
+      "symptom_variant": "back pain"
+    },
+    {
+      "text": "Doctor, எனக்கு fracture இருக்கு.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு",
+      "symptom_variant": "fracture"
+    },
+    {
+      "text": "எனக்கு fracture problem இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு",
+      "symptom_variant": "fracture"
+    },
+    {
+      "text": "Last 1 week fracture இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு",
+      "symptom_variant": "fracture"
+    },
+    {
+      "text": "Doctor, எனக்கு knee pain இருக்கு.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி",
+      "symptom_variant": "knee pain"
+    },
+    {
+      "text": "எனக்கு knee pain problem இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி",
+      "symptom_variant": "knee pain"
+    },
+    {
+      "text": "Last 1 week knee pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி",
+      "symptom_variant": "knee pain"
+    },
+    {
+      "text": "Doctor, எனக்கு shoulder pain இருக்கு.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "symptom_variant": "shoulder pain"
+    },
+    {
+      "text": "எனக்கு shoulder pain problem இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "symptom_variant": "shoulder pain"
+    },
+    {
+      "text": "Last 2 days shoulder pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "symptom_variant": "shoulder pain"
+    },
+    {
+      "text": "Doctor, எனக்கு ear pain இருக்கு.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி",
+      "symptom_variant": "ear pain"
+    },
+    {
+      "text": "எனக்கு ear pain problem இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி",
+      "symptom_variant": "ear pain"
+    },
+    {
+      "text": "Last morning ear pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி",
+      "symptom_variant": "ear pain"
+    },
+    {
+      "text": "Doctor, எனக்கு throat pain இருக்கு.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி",
+      "symptom_variant": "throat pain"
+    },
+    {
+      "text": "எனக்கு throat pain problem இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி",
+      "symptom_variant": "throat pain"
+    },
+    {
+      "text": "Last 1 week throat pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி",
+      "symptom_variant": "throat pain"
+    },
+    {
+      "text": "Doctor, எனக்கு hearing problem இருக்கு.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை",
+      "symptom_variant": "hearing problem"
+    },
+    {
+      "text": "எனக்கு hearing problem problem இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை",
+      "symptom_variant": "hearing problem"
+    },
+    {
+      "text": "Last morning hearing problem இருக்கு, என்ன பண்ணலாம்?",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை",
+      "symptom_variant": "hearing problem"
+    },
+    {
+      "text": "Doctor, எனக்கு blocked nose இருக்கு.",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு",
+      "symptom_variant": "blocked nose"
+    },
+    {
+      "text": "எனக்கு blocked nose problem இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு",
+      "symptom_variant": "blocked nose"
+    },
+    {
+      "text": "Last morning blocked nose இருக்கு, என்ன பண்ணலாம்?",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு",
+      "symptom_variant": "blocked nose"
+    },
+    {
+      "text": "Doctor, எனக்கு voice loss இருக்கு.",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்",
+      "symptom_variant": "voice loss"
+    },
+    {
+      "text": "எனக்கு voice loss problem இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்",
+      "symptom_variant": "voice loss"
+    },
+    {
+      "text": "Last morning voice loss இருக்கு, என்ன பண்ணலாம்?",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்",
+      "symptom_variant": "voice loss"
+    },
+    {
+      "text": "Doctor, எனக்கு skin rash இருக்கு.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு",
+      "symptom_variant": "skin rash"
+    },
+    {
+      "text": "எனக்கு skin rash problem இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு",
+      "symptom_variant": "skin rash"
+    },
+    {
+      "text": "Last 1 week skin rash இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு",
+      "symptom_variant": "skin rash"
+    },
+    {
+      "text": "Doctor, எனக்கு itching இருக்கு.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு",
+      "symptom_variant": "itching"
+    },
+    {
+      "text": "எனக்கு itching problem இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு",
+      "symptom_variant": "itching"
+    },
+    {
+      "text": "Last 2 days itching இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு",
+      "symptom_variant": "itching"
+    },
+    {
+      "text": "Doctor, எனக்கு pimples இருக்கு.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு",
+      "symptom_variant": "pimples"
+    },
+    {
+      "text": "எனக்கு pimples problem இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு",
+      "symptom_variant": "pimples"
+    },
+    {
+      "text": "Last 2 days pimples இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு",
+      "symptom_variant": "pimples"
+    },
+    {
+      "text": "Doctor, எனக்கு allergy இருக்கு.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை",
+      "symptom_variant": "allergy"
+    },
+    {
+      "text": "எனக்கு allergy problem இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை",
+      "symptom_variant": "allergy"
+    },
+    {
+      "text": "Last 1 week allergy இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை",
+      "symptom_variant": "allergy"
+    },
+    {
+      "text": "Doctor, எனக்கு dry skin இருக்கு.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி",
+      "symptom_variant": "dry skin"
+    },
+    {
+      "text": "எனக்கு dry skin problem இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி",
+      "symptom_variant": "dry skin"
+    },
+    {
+      "text": "Last 2 days dry skin இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி",
+      "symptom_variant": "dry skin"
+    },
+    {
+      "text": "Doctor, எனக்கு stomach pain இருக்கு.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி",
+      "symptom_variant": "stomach pain"
+    },
+    {
+      "text": "எனக்கு stomach pain problem இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி",
+      "symptom_variant": "stomach pain"
+    },
+    {
+      "text": "Last morning stomach pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி",
+      "symptom_variant": "stomach pain"
+    },
+    {
+      "text": "Doctor, எனக்கு acidity இருக்கு.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை",
+      "symptom_variant": "acidity"
+    },
+    {
+      "text": "எனக்கு acidity problem இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை",
+      "symptom_variant": "acidity"
+    },
+    {
+      "text": "Last 2 days acidity இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை",
+      "symptom_variant": "acidity"
+    },
+    {
+      "text": "Doctor, எனக்கு loose motion இருக்கு.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "symptom_variant": "loose motion"
+    },
+    {
+      "text": "எனக்கு loose motion problem இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "symptom_variant": "loose motion"
+    },
+    {
+      "text": "Last morning loose motion இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "symptom_variant": "loose motion"
+    },
+    {
+      "text": "Doctor, எனக்கு constipation இருக்கு.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்",
+      "symptom_variant": "constipation"
+    },
+    {
+      "text": "எனக்கு constipation problem இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்",
+      "symptom_variant": "constipation"
+    },
+    {
+      "text": "Last 1 week constipation இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்",
+      "symptom_variant": "constipation"
+    },
+    {
+      "text": "Doctor, எனக்கு vomiting இருக்கு.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி",
+      "symptom_variant": "vomiting"
+    },
+    {
+      "text": "எனக்கு vomiting problem இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி",
+      "symptom_variant": "vomiting"
+    },
+    {
+      "text": "Last 1 week vomiting இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி",
+      "symptom_variant": "vomiting"
+    },
+    {
+      "text": "Doctor, எனக்கு baby fever இருக்கு.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_variant": "baby fever"
+    },
+    {
+      "text": "எனக்கு baby fever problem இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_variant": "baby fever"
+    },
+    {
+      "text": "Last 1 week baby fever இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_variant": "baby fever"
+    },
+    {
+      "text": "Doctor, எனக்கு baby cough இருக்கு.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "symptom_variant": "baby cough"
+    },
+    {
+      "text": "எனக்கு baby cough problem இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "symptom_variant": "baby cough"
+    },
+    {
+      "text": "Last 2 days baby cough இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "symptom_variant": "baby cough"
+    },
+    {
+      "text": "Doctor, எனக்கு vaccination needed இருக்கு.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "symptom_variant": "vaccination needed"
+    },
+    {
+      "text": "எனக்கு vaccination needed problem இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "symptom_variant": "vaccination needed"
+    },
+    {
+      "text": "Last 2 days vaccination needed இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "symptom_variant": "vaccination needed"
+    },
+    {
+      "text": "Doctor, எனக்கு baby not eating இருக்கு.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "symptom_variant": "baby not eating"
+    },
+    {
+      "text": "எனக்கு baby not eating problem இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "symptom_variant": "baby not eating"
+    },
+    {
+      "text": "Last 2 days baby not eating இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "symptom_variant": "baby not eating"
+    },
+    {
+      "text": "Doctor, எனக்கு baby stomach pain இருக்கு.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "symptom_variant": "baby stomach pain"
+    },
+    {
+      "text": "எனக்கு baby stomach pain problem இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "symptom_variant": "baby stomach pain"
+    },
+    {
+      "text": "Last 1 week baby stomach pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "symptom_variant": "baby stomach pain"
+    },
+    {
+      "text": "Doctor, எனக்கு periods pain இருக்கு.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "symptom_variant": "periods pain"
+    },
+    {
+      "text": "எனக்கு periods pain problem இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "symptom_variant": "periods pain"
+    },
+    {
+      "text": "Last 1 week periods pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "symptom_variant": "periods pain"
+    },
+    {
+      "text": "Doctor, எனக்கு pregnancy checkup இருக்கு.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "symptom_variant": "pregnancy checkup"
+    },
+    {
+      "text": "எனக்கு pregnancy checkup problem இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "symptom_variant": "pregnancy checkup"
+    },
+    {
+      "text": "Last 1 week pregnancy checkup இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "symptom_variant": "pregnancy checkup"
+    },
+    {
+      "text": "Doctor, எனக்கு irregular periods இருக்கு.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "symptom_variant": "irregular periods"
+    },
+    {
+      "text": "எனக்கு irregular periods problem இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "symptom_variant": "irregular periods"
+    },
+    {
+      "text": "Last 2 days irregular periods இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "symptom_variant": "irregular periods"
+    },
+    {
+      "text": "Doctor, எனக்கு lower abdomen pain இருக்கு.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "symptom_variant": "lower abdomen pain"
+    },
+    {
+      "text": "எனக்கு lower abdomen pain problem இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "symptom_variant": "lower abdomen pain"
+    },
+    {
+      "text": "Last morning lower abdomen pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "symptom_variant": "lower abdomen pain"
+    },
+    {
+      "text": "Doctor, எனக்கு headache இருக்கு.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி",
+      "symptom_variant": "headache"
+    },
+    {
+      "text": "எனக்கு headache problem இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி",
+      "symptom_variant": "headache"
+    },
+    {
+      "text": "Last 2 days headache இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி",
+      "symptom_variant": "headache"
+    },
+    {
+      "text": "Doctor, எனக்கு giddiness இருக்கு.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "symptom_variant": "giddiness"
+    },
+    {
+      "text": "எனக்கு giddiness problem இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "symptom_variant": "giddiness"
+    },
+    {
+      "text": "Last 1 week giddiness இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "symptom_variant": "giddiness"
+    },
+    {
+      "text": "Doctor, எனக்கு numbness இருக்கு.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை",
+      "symptom_variant": "numbness"
+    },
+    {
+      "text": "எனக்கு numbness problem இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை",
+      "symptom_variant": "numbness"
+    },
+    {
+      "text": "Last 2 days numbness இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை",
+      "symptom_variant": "numbness"
+    },
+    {
+      "text": "Doctor, எனக்கு fits இருக்கு.",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு",
+      "symptom_variant": "fits"
+    },
+    {
+      "text": "எனக்கு fits problem இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு",
+      "symptom_variant": "fits"
+    },
+    {
+      "text": "Last 2 days fits இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு",
+      "symptom_variant": "fits"
+    },
+    {
+      "text": "Doctor, எனக்கு memory loss இருக்கு.",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "symptom_variant": "memory loss"
+    },
+    {
+      "text": "எனக்கு memory loss problem இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "symptom_variant": "memory loss"
+    },
+    {
+      "text": "Last 2 days memory loss இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "symptom_variant": "memory loss"
+    },
+    {
+      "text": "Doctor, எனக்கு eye pain இருக்கு.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி",
+      "symptom_variant": "eye pain"
+    },
+    {
+      "text": "எனக்கு eye pain problem இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி",
+      "symptom_variant": "eye pain"
+    },
+    {
+      "text": "Last morning eye pain இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி",
+      "symptom_variant": "eye pain"
+    },
+    {
+      "text": "Doctor, எனக்கு blurry vision இருக்கு.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை",
+      "symptom_variant": "blurry vision"
+    },
+    {
+      "text": "எனக்கு blurry vision problem இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை",
+      "symptom_variant": "blurry vision"
+    },
+    {
+      "text": "Last 1 week blurry vision இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை",
+      "symptom_variant": "blurry vision"
+    },
+    {
+      "text": "Doctor, எனக்கு red eyes இருக்கு.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு",
+      "symptom_variant": "red eyes"
+    },
+    {
+      "text": "எனக்கு red eyes problem இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு",
+      "symptom_variant": "red eyes"
+    },
+    {
+      "text": "Last morning red eyes இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு",
+      "symptom_variant": "red eyes"
+    },
+    {
+      "text": "Doctor, எனக்கு itchy eyes இருக்கு.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "symptom_variant": "itchy eyes"
+    },
+    {
+      "text": "எனக்கு itchy eyes problem இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "symptom_variant": "itchy eyes"
+    },
+    {
+      "text": "Last 1 week itchy eyes இருக்கு, என்ன பண்ணலாம்?",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "symptom_variant": "itchy eyes"
+    }
+  ],
+  "MFT_NEGATION": [
+    {
+      "text": "எனக்கு காய்ச்சல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "General Medicine",
+      "symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "காய்ச்சல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "General Medicine",
+      "symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு காய்ச்சல் கிடையாது.",
+      "department": "General Medicine",
+      "symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு சளி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "General Medicine",
+      "symptom_ta": "சளி"
+    },
+    {
+      "text": "சளி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "General Medicine",
+      "symptom_ta": "சளி"
+    },
+    {
+      "text": "எனக்கு சளி கிடையாது.",
+      "department": "General Medicine",
+      "symptom_ta": "சளி"
+    },
+    {
+      "text": "எனக்கு உடல் வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "General Medicine",
+      "symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "உடல் வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "General Medicine",
+      "symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "எனக்கு உடல் வலி கிடையாது.",
+      "department": "General Medicine",
+      "symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "எனக்கு சோர்வு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "General Medicine",
+      "symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "சோர்வு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "General Medicine",
+      "symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "எனக்கு சோர்வு கிடையாது.",
+      "department": "General Medicine",
+      "symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "எனக்கு குளிர் காய்ச்சல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "General Medicine",
+      "symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "குளிர் காய்ச்சல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "General Medicine",
+      "symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு குளிர் காய்ச்சல் கிடையாது.",
+      "department": "General Medicine",
+      "symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு தும்மல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "General Medicine",
+      "symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "தும்மல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "General Medicine",
+      "symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு தும்மல் கிடையாது.",
+      "department": "General Medicine",
+      "symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு மார்பு வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Cardiology",
+      "symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "மார்பு வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Cardiology",
+      "symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "எனக்கு மார்பு வலி கிடையாது.",
+      "department": "Cardiology",
+      "symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Cardiology",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Cardiology",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு கிடையாது.",
+      "department": "Cardiology",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "எனக்கு மூச்சுத் திணறல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Cardiology",
+      "symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "மூச்சுத் திணறல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Cardiology",
+      "symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "எனக்கு மூச்சுத் திணறல் கிடையாது.",
+      "department": "Cardiology",
+      "symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "எனக்கு உயர் இரத்த அழுத்தம் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Cardiology",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Cardiology",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு உயர் இரத்த அழுத்தம் கிடையாது.",
+      "department": "Cardiology",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Cardiology",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Cardiology",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் கிடையாது.",
+      "department": "Cardiology",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மூட்டு வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Orthopedics",
+      "symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "மூட்டு வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Orthopedics",
+      "symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "எனக்கு மூட்டு வலி கிடையாது.",
+      "department": "Orthopedics",
+      "symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "எனக்கு முதுகு வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Orthopedics",
+      "symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "முதுகு வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Orthopedics",
+      "symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "எனக்கு முதுகு வலி கிடையாது.",
+      "department": "Orthopedics",
+      "symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "எனக்கு எலும்பு முறிவு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Orthopedics",
+      "symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "எலும்பு முறிவு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Orthopedics",
+      "symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "எனக்கு எலும்பு முறிவு கிடையாது.",
+      "department": "Orthopedics",
+      "symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "எனக்கு முழங்கால் வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Orthopedics",
+      "symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "முழங்கால் வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Orthopedics",
+      "symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "எனக்கு முழங்கால் வலி கிடையாது.",
+      "department": "Orthopedics",
+      "symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "எனக்கு தோள்பட்டை வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Orthopedics",
+      "symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "தோள்பட்டை வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Orthopedics",
+      "symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "எனக்கு தோள்பட்டை வலி கிடையாது.",
+      "department": "Orthopedics",
+      "symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "எனக்கு காது வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "ENT",
+      "symptom_ta": "காது வலி"
+    },
+    {
+      "text": "காது வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "ENT",
+      "symptom_ta": "காது வலி"
+    },
+    {
+      "text": "எனக்கு காது வலி கிடையாது.",
+      "department": "ENT",
+      "symptom_ta": "காது வலி"
+    },
+    {
+      "text": "எனக்கு தொண்டை வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "ENT",
+      "symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "தொண்டை வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "ENT",
+      "symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "எனக்கு தொண்டை வலி கிடையாது.",
+      "department": "ENT",
+      "symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "எனக்கு காது கேளாமை இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "ENT",
+      "symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "காது கேளாமை இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "ENT",
+      "symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "எனக்கு காது கேளாமை கிடையாது.",
+      "department": "ENT",
+      "symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "எனக்கு மூக்கடைப்பு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "ENT",
+      "symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "மூக்கடைப்பு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "ENT",
+      "symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "எனக்கு மூக்கடைப்பு கிடையாது.",
+      "department": "ENT",
+      "symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "எனக்கு குரல் கம்மல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "ENT",
+      "symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "குரல் கம்மல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "ENT",
+      "symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "எனக்கு குரல் கம்மல் கிடையாது.",
+      "department": "ENT",
+      "symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "எனக்கு தோல் அரிப்பு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Dermatology",
+      "symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "தோல் அரிப்பு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Dermatology",
+      "symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு தோல் அரிப்பு கிடையாது.",
+      "department": "Dermatology",
+      "symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு அரிப்பு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Dermatology",
+      "symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "அரிப்பு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Dermatology",
+      "symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "எனக்கு அரிப்பு கிடையாது.",
+      "department": "Dermatology",
+      "symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "எனக்கு முகப்பரு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Dermatology",
+      "symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "முகப்பரு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Dermatology",
+      "symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "எனக்கு முகப்பரு கிடையாது.",
+      "department": "Dermatology",
+      "symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "எனக்கு ஒவ்வாமை இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Dermatology",
+      "symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "ஒவ்வாமை இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Dermatology",
+      "symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு ஒவ்வாமை கிடையாது.",
+      "department": "Dermatology",
+      "symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு தோல் வறட்சி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Dermatology",
+      "symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "தோல் வறட்சி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Dermatology",
+      "symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு தோல் வறட்சி கிடையாது.",
+      "department": "Dermatology",
+      "symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு வயிற்று வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "வயிற்று வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு வயிற்று வலி கிடையாது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு அமிலத்தன்மை இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "அமிலத்தன்மை இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "எனக்கு அமிலத்தன்மை கிடையாது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "எனக்கு வயிற்றுப்போக்கு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "வயிற்றுப்போக்கு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "எனக்கு வயிற்றுப்போக்கு கிடையாது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "எனக்கு மலச்சிக்கல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "மலச்சிக்கல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "எனக்கு மலச்சிக்கல் கிடையாது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "எனக்கு வாந்தி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "வாந்தி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "எனக்கு வாந்தி கிடையாது.",
+      "department": "Gastroenterology",
+      "symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு காய்ச்சல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "குழந்தைக்கு காய்ச்சல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு காய்ச்சல் கிடையாது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு இருமல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "குழந்தைக்கு இருமல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு இருமல் கிடையாது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "எனக்கு தடுப்பூசி தேவை இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Pediatrics",
+      "symptom_ta": "தடுப்பூசி தேவை"
+    },
+    {
+      "text": "தடுப்பூசி தேவை இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Pediatrics",
+      "symptom_ta": "தடுப்பூசி தேவை"
+    },
+    {
+      "text": "எனக்கு தடுப்பூசி தேவை கிடையாது.",
+      "department": "Pediatrics",
+      "symptom_ta": "தடுப்பூசி தேவை"
+    },
+    {
+      "text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "குழந்தை சாப்பிடுவதில்லை இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு குழந்தை சாப்பிடுவதில்லை கிடையாது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு வயிற்று வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "குழந்தைக்கு வயிற்று வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு வயிற்று வலி கிடையாது.",
+      "department": "Pediatrics",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு மாதவிடாய் வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Gynecology",
+      "symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "மாதவிடாய் வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Gynecology",
+      "symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "எனக்கு மாதவிடாய் வலி கிடையாது.",
+      "department": "Gynecology",
+      "symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "எனக்கு கர்ப்பப் பரிசோதனை இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Gynecology",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை"
+    },
+    {
+      "text": "கர்ப்பப் பரிசோதனை இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Gynecology",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை"
+    },
+    {
+      "text": "எனக்கு கர்ப்பப் பரிசோதனை கிடையாது.",
+      "department": "Gynecology",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை"
+    },
+    {
+      "text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Gynecology",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "ஒழுங்கற்ற மாதவிடாய் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Gynecology",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் கிடையாது.",
+      "department": "Gynecology",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Gynecology",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "வயிற்றில் கீழ்வயிறு வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Gynecology",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி கிடையாது.",
+      "department": "Gynecology",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு தலைவலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Neurology",
+      "symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "தலைவலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Neurology",
+      "symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "எனக்கு தலைவலி கிடையாது.",
+      "department": "Neurology",
+      "symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "எனக்கு தலைச்சுற்றல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Neurology",
+      "symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "தலைச்சுற்றல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Neurology",
+      "symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "எனக்கு தலைச்சுற்றல் கிடையாது.",
+      "department": "Neurology",
+      "symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "எனக்கு உணர்வின்மை இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Neurology",
+      "symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "உணர்வின்மை இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Neurology",
+      "symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "எனக்கு உணர்வின்மை கிடையாது.",
+      "department": "Neurology",
+      "symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "எனக்கு வலிப்பு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Neurology",
+      "symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "வலிப்பு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Neurology",
+      "symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "எனக்கு வலிப்பு கிடையாது.",
+      "department": "Neurology",
+      "symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "எனக்கு நினைவாற்றல் குறைபாடு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Neurology",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "நினைவாற்றல் குறைபாடு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Neurology",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு நினைவாற்றல் குறைபாடு கிடையாது.",
+      "department": "Neurology",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு கண் வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "கண் வலி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "எனக்கு கண் வலி கிடையாது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "எனக்கு மங்கலான பார்வை இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "மங்கலான பார்வை இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "எனக்கு மங்கலான பார்வை கிடையாது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "எனக்கு கண் சிவப்பு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "கண் சிவப்பு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "எனக்கு கண் சிவப்பு கிடையாது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "எனக்கு கண்ணில் அரிப்பு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "கண்ணில் அரிப்பு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு கண்ணில் அரிப்பு கிடையாது.",
+      "department": "Ophthalmology",
+      "symptom_ta": "கண்ணில் அரிப்பு"
+    }
+  ],
+  "DIR_INTENSIFIER": [
+    {
+      "text": "எனக்கு காய்ச்சல் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "காய்ச்சல் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு சளி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி"
+    },
+    {
+      "text": "சளி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி"
+    },
+    {
+      "text": "எனக்கு உடல் வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "உடல் வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "எனக்கு சோர்வு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "சோர்வு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "எனக்கு குளிர் காய்ச்சல் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "குளிர் காய்ச்சல் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு தும்மல் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "தும்மல் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு மார்பு வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "மார்பு வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "எனக்கு மூச்சுத் திணறல் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "மூச்சுத் திணறல் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "எனக்கு உயர் இரத்த அழுத்தம் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மூட்டு வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "மூட்டு வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "எனக்கு முதுகு வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "முதுகு வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "எனக்கு எலும்பு முறிவு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "எலும்பு முறிவு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "எனக்கு முழங்கால் வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "முழங்கால் வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "எனக்கு தோள்பட்டை வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "தோள்பட்டை வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "எனக்கு காது வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி"
+    },
+    {
+      "text": "காது வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி"
+    },
+    {
+      "text": "எனக்கு தொண்டை வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "தொண்டை வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "எனக்கு காது கேளாமை மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "காது கேளாமை தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "எனக்கு மூக்கடைப்பு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "மூக்கடைப்பு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "எனக்கு குரல் கம்மல் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "குரல் கம்மல் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "எனக்கு தோல் அரிப்பு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "தோல் அரிப்பு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு அரிப்பு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "அரிப்பு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "எனக்கு முகப்பரு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "முகப்பரு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "எனக்கு ஒவ்வாமை மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "ஒவ்வாமை தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு தோல் வறட்சி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "தோல் வறட்சி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு வயிற்று வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "வயிற்று வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு அமிலத்தன்மை மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "அமிலத்தன்மை தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "எனக்கு வயிற்றுப்போக்கு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "வயிற்றுப்போக்கு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "எனக்கு மலச்சிக்கல் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "மலச்சிக்கல் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "எனக்கு வாந்தி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "வாந்தி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு காய்ச்சல் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "குழந்தைக்கு காய்ச்சல் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு இருமல் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "குழந்தைக்கு இருமல் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "எனக்கு தடுப்பூசி தேவை மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை"
+    },
+    {
+      "text": "தடுப்பூசி தேவை தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை"
+    },
+    {
+      "text": "எனக்கு குழந்தை சாப்பிடுவதில்லை மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "குழந்தை சாப்பிடுவதில்லை தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு வயிற்று வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "குழந்தைக்கு வயிற்று வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு மாதவிடாய் வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "மாதவிடாய் வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "எனக்கு கர்ப்பப் பரிசோதனை மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை"
+    },
+    {
+      "text": "கர்ப்பப் பரிசோதனை தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை"
+    },
+    {
+      "text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "ஒழுங்கற்ற மாதவிடாய் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "வயிற்றில் கீழ்வயிறு வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு தலைவலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "தலைவலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "எனக்கு தலைச்சுற்றல் மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "தலைச்சுற்றல் தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "எனக்கு உணர்வின்மை மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "உணர்வின்மை தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "எனக்கு வலிப்பு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "வலிப்பு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "எனக்கு நினைவாற்றல் குறைபாடு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "நினைவாற்றல் குறைபாடு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு கண் வலி மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "கண் வலி தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "எனக்கு மங்கலான பார்வை மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "மங்கலான பார்வை தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "எனக்கு கண் சிவப்பு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "கண் சிவப்பு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "எனக்கு கண்ணில் அரிப்பு மிகவும் கடுமையாக இருக்கிறது, உடனே பார்க்க வேண்டும்.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "கண்ணில் அரிப்பு தாங்க முடியாத அளவுக்கு அதிகமாக இருக்கிறது!",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு"
+    }
+  ],
+  "INV_TYPO": [
+    {
+      "text": "எனக்கு காய்சச்ல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்",
+      "symptom_variant": "காய்சச்ல்"
+    },
+    {
+      "text": "எனக்கு காய்ச்லச் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "காய்ச்சல்",
+      "symptom_variant": "காய்ச்லச்"
+    },
+    {
+      "text": "எனக்கு ளசி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி",
+      "symptom_variant": "ளசி"
+    },
+    {
+      "text": "எனக்கு சிள இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி இருக்கிறது.",
+      "symptom_ta": "சளி",
+      "symptom_variant": "சிள"
+    },
+    {
+      "text": "எனக்கு உடல்வ லி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி",
+      "symptom_variant": "உடல்வ லி"
+    },
+    {
+      "text": "எனக்கு டஉல் வலி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+      "symptom_ta": "உடல் வலி",
+      "symptom_variant": "டஉல் வலி"
+    },
+    {
+      "text": "எனக்கு சோர்்வு இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு",
+      "symptom_variant": "சோர்்வு"
+    },
+    {
+      "text": "எனக்கு ோசர்வு இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+      "symptom_ta": "சோர்வு",
+      "symptom_variant": "ோசர்வு"
+    },
+    {
+      "text": "எனக்கு குுளிர் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "symptom_variant": "குுளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு ுகளிர் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "symptom_variant": "ுகளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு தமு்மல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்",
+      "symptom_variant": "தமு்மல்"
+    },
+    {
+      "text": "எனக்கு தும்மமல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு தும்மல் இருக்கிறது.",
+      "symptom_ta": "தும்மல்",
+      "symptom_variant": "தும்மமல்"
+    },
+    {
+      "text": "எனக்கு ாமர்பு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி",
+      "symptom_variant": "ாமர்பு வலி"
+    },
+    {
+      "text": "எனக்கு மார்பபு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+      "symptom_ta": "மார்பு வலி",
+      "symptom_variant": "மார்பபு வலி"
+    },
+    {
+      "text": "எனக்கு இதயத ்துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_variant": "இதயத ்துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "எனக்கு இதயத் துடிப்பு அதிககரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_variant": "இதயத் துடிப்பு அதிககரிப்பு"
+    },
+    {
+      "text": "எனக்கு மூச்சுத்த ிணறல் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "symptom_variant": "மூச்சுத்த ிணறல்"
+    },
+    {
+      "text": "எனக்கு மசூ்சுத் திணறல் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "symptom_variant": "மசூ்சுத் திணறல்"
+    },
+    {
+      "text": "எனக்கு உயர் இரத்த ழஅுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "symptom_variant": "உயர் இரத்த ழஅுத்தம்"
+    },
+    {
+      "text": "எனக்கு உயர் இரத்த அழுத்த்ம இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "symptom_variant": "உயர் இரத்த அழுத்த்ம"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அுழத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "symptom_variant": "மார்பு பகுதியில் அுழத்தம்"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழது்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "symptom_variant": "மார்பு பகுதியில் அழது்தம்"
+    },
+    {
+      "text": "எனக்கு மூட்டு வவலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி",
+      "symptom_variant": "மூட்டு வவலி"
+    },
+    {
+      "text": "எனக்கு மூட்டுு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+      "symptom_ta": "மூட்டு வலி",
+      "symptom_variant": "மூட்டுு வலி"
+    },
+    {
+      "text": "எனக்கு முதுகு வவலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி",
+      "symptom_variant": "முதுகு வவலி"
+    },
+    {
+      "text": "எனக்கு முதுுக வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி இருக்கிறது.",
+      "symptom_ta": "முதுகு வலி",
+      "symptom_variant": "முதுுக வலி"
+    },
+    {
+      "text": "எனக்கு எலும்பு முறிுவ இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு",
+      "symptom_variant": "எலும்பு முறிுவ"
+    },
+    {
+      "text": "எனக்கு எலும்பு முறவிு இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு இருக்கிறது.",
+      "symptom_ta": "எலும்பு முறிவு",
+      "symptom_variant": "எலும்பு முறவிு"
+    },
+    {
+      "text": "எனக்கு முுழங்கால் வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி",
+      "symptom_variant": "முுழங்கால் வலி"
+    },
+    {
+      "text": "எனக்கு முழங்கால்் வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி இருக்கிறது.",
+      "symptom_ta": "முழங்கால் வலி",
+      "symptom_variant": "முழங்கால்் வலி"
+    },
+    {
+      "text": "எனக்கு தோள்படட்டை வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "symptom_variant": "தோள்படட்டை வலி"
+    },
+    {
+      "text": "எனக்கு தோள்டப்டை வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "symptom_variant": "தோள்டப்டை வலி"
+    },
+    {
+      "text": "எனக்கு ககாது வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி",
+      "symptom_variant": "ககாது வலி"
+    },
+    {
+      "text": "எனக்கு காாது வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி இருக்கிறது.",
+      "symptom_ta": "காது வலி",
+      "symptom_variant": "காாது வலி"
+    },
+    {
+      "text": "எனக்கு தொணண்டை வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி",
+      "symptom_variant": "தொணண்டை வலி"
+    },
+    {
+      "text": "எனக்கு தொண்டைவ லி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி இருக்கிறது.",
+      "symptom_ta": "தொண்டை வலி",
+      "symptom_variant": "தொண்டைவ லி"
+    },
+    {
+      "text": "எனக்கு காாது கேளாமை இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை",
+      "symptom_variant": "காாது கேளாமை"
+    },
+    {
+      "text": "எனக்கு காது ககேளாமை இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை இருக்கிறது.",
+      "symptom_ta": "காது கேளாமை",
+      "symptom_variant": "காது ககேளாமை"
+    },
+    {
+      "text": "எனக்கு மூக்கடைப்பபு இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு",
+      "symptom_variant": "மூக்கடைப்பபு"
+    },
+    {
+      "text": "எனக்கு மகூ்கடைப்பு இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு இருக்கிறது.",
+      "symptom_ta": "மூக்கடைப்பு",
+      "symptom_variant": "மகூ்கடைப்பு"
+    },
+    {
+      "text": "எனக்கு குரல்் கம்மல் இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்",
+      "symptom_variant": "குரல்் கம்மல்"
+    },
+    {
+      "text": "எனக்கு குரல் கம்ம்ல இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு குரல் கம்மல் இருக்கிறது.",
+      "symptom_ta": "குரல் கம்மல்",
+      "symptom_variant": "குரல் கம்ம்ல"
+    },
+    {
+      "text": "எனக்கு ததோல் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு",
+      "symptom_variant": "ததோல் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு தோல் அரிப்பபு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "தோல் அரிப்பு",
+      "symptom_variant": "தோல் அரிப்பபு"
+    },
+    {
+      "text": "எனக்கு அரிிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு",
+      "symptom_variant": "அரிிப்பு"
+    },
+    {
+      "text": "எனக்கு அரிப்பபு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு இருக்கிறது.",
+      "symptom_ta": "அரிப்பு",
+      "symptom_variant": "அரிப்பபு"
+    },
+    {
+      "text": "எனக்கு மமுகப்பரு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு",
+      "symptom_variant": "மமுகப்பரு"
+    },
+    {
+      "text": "எனக்கு முபக்பரு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+      "symptom_ta": "முகப்பரு",
+      "symptom_variant": "முபக்பரு"
+    },
+    {
+      "text": "எனக்கு ஒவ்வமாை இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை",
+      "symptom_variant": "ஒவ்வமாை"
+    },
+    {
+      "text": "எனக்கு ஒவ்ாவமை இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை இருக்கிறது.",
+      "symptom_ta": "ஒவ்வாமை",
+      "symptom_variant": "ஒவ்ாவமை"
+    },
+    {
+      "text": "எனக்கு தோல்் வறட்சி இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி",
+      "symptom_variant": "தோல்் வறட்சி"
+    },
+    {
+      "text": "எனக்கு தோ்ல வறட்சி இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் வறட்சி இருக்கிறது.",
+      "symptom_ta": "தோல் வறட்சி",
+      "symptom_variant": "தோ்ல வறட்சி"
+    },
+    {
+      "text": "எனக்கு வயிற்றுு வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி",
+      "symptom_variant": "வயிற்றுு வலி"
+    },
+    {
+      "text": "எனக்கு வயிற்றுவ லி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்று வலி",
+      "symptom_variant": "வயிற்றுவ லி"
+    },
+    {
+      "text": "எனக்கு அமிிலத்தன்மை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை",
+      "symptom_variant": "அமிிலத்தன்மை"
+    },
+    {
+      "text": "எனக்கு அமிலத்ததன்மை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை இருக்கிறது.",
+      "symptom_ta": "அமிலத்தன்மை",
+      "symptom_variant": "அமிலத்ததன்மை"
+    },
+    {
+      "text": "எனக்கு வயிிற்றுப்போக்கு இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "symptom_variant": "வயிிற்றுப்போக்கு"
+    },
+    {
+      "text": "எனக்கு வயிற்றுப்போக்ககு இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "symptom_variant": "வயிற்றுப்போக்ககு"
+    },
+    {
+      "text": "எனக்கு மலச்சிகக்கல் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்",
+      "symptom_variant": "மலச்சிகக்கல்"
+    },
+    {
+      "text": "எனக்கு மலச்சி்ககல் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் இருக்கிறது.",
+      "symptom_ta": "மலச்சிக்கல்",
+      "symptom_variant": "மலச்சி்ககல்"
+    },
+    {
+      "text": "எனக்கு வநா்தி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி",
+      "symptom_variant": "வநா்தி"
+    },
+    {
+      "text": "எனக்கு வவாந்தி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+      "symptom_ta": "வாந்தி",
+      "symptom_variant": "வவாந்தி"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு காய்ச்லச் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_variant": "குழந்தைக்கு காய்ச்லச்"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்்கு காய்ச்சல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_variant": "குழந்தைக்்கு காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு ுகழந்தைக்கு இருமல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "symptom_variant": "ுகழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு இரருமல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "symptom_variant": "குழந்தைக்கு இரருமல்"
+    },
+    {
+      "text": "எனக்கு தடுப்பூசி  தேவை இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "symptom_variant": "தடுப்பூசி  தேவை"
+    },
+    {
+      "text": "எனக்கு தடபு்பூசி தேவை இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "symptom_variant": "தடபு்பூசி தேவை"
+    },
+    {
+      "text": "எனக்கு குழந்தை சாப்பிடடுவதில்லை இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "symptom_variant": "குழந்தை சாப்பிடடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு குழந்தை சாப்பபிடுவதில்லை இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "symptom_variant": "குழந்தை சாப்பபிடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு யவிற்று வலி இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "symptom_variant": "குழந்தைக்கு யவிற்று வலி"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு வயிறற்று வலி இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "symptom_variant": "குழந்தைக்கு வயிறற்று வலி"
+    },
+    {
+      "text": "எனக்கு ாமதவிடாய் வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "symptom_variant": "ாமதவிடாய் வலி"
+    },
+    {
+      "text": "எனக்கு மதாவிடாய் வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "symptom_variant": "மதாவிடாய் வலி"
+    },
+    {
+      "text": "எனக்கு கர்ப்பப் பரிசோனதை இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "symptom_variant": "கர்ப்பப் பரிசோனதை"
+    },
+    {
+      "text": "எனக்கு கர்பப்பப் பரிசோதனை இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "symptom_variant": "கர்பப்பப் பரிசோதனை"
+    },
+    {
+      "text": "எனக்கு ஒுழங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "symptom_variant": "ஒுழங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "எனக்கு ழஒுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "symptom_variant": "ழஒுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் கீழ்வயிுற வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "symptom_variant": "வயிற்றில் கீழ்வயிுற வலி"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் கழீ்வயிறு வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "symptom_variant": "வயிற்றில் கழீ்வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு லதைவலி இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி",
+      "symptom_variant": "லதைவலி"
+    },
+    {
+      "text": "எனக்கு தலைவலலி இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+      "symptom_ta": "தலைவலி",
+      "symptom_variant": "தலைவலலி"
+    },
+    {
+      "text": "எனக்கு தலைைச்சுற்றல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "symptom_variant": "தலைைச்சுற்றல்"
+    },
+    {
+      "text": "எனக்கு தலைச்சசுற்றல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "symptom_variant": "தலைச்சசுற்றல்"
+    },
+    {
+      "text": "எனக்கு உணர்வினம்ை இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை",
+      "symptom_variant": "உணர்வினம்ை"
+    },
+    {
+      "text": "எனக்கு உணணர்வின்மை இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை இருக்கிறது.",
+      "symptom_ta": "உணர்வின்மை",
+      "symptom_variant": "உணணர்வின்மை"
+    },
+    {
+      "text": "எனக்கு வலிபப்பு இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு",
+      "symptom_variant": "வலிபப்பு"
+    },
+    {
+      "text": "எனக்கு லவிப்பு இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+      "symptom_ta": "வலிப்பு",
+      "symptom_variant": "லவிப்பு"
+    },
+    {
+      "text": "எனக்கு நினைைவாற்றல் குறைபாடு இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "symptom_variant": "நினைைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு நினைவாற்றறல் குறைபாடு இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "symptom_variant": "நினைவாற்றறல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு கண் வில இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி",
+      "symptom_variant": "கண் வில"
+    },
+    {
+      "text": "எனக்கு கண் லவி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி இருக்கிறது.",
+      "symptom_ta": "கண் வலி",
+      "symptom_variant": "கண் லவி"
+    },
+    {
+      "text": "எனக்கு மங்ககலான பார்வை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை",
+      "symptom_variant": "மங்ககலான பார்வை"
+    },
+    {
+      "text": "எனக்கு மஙக்லான பார்வை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+      "symptom_ta": "மங்கலான பார்வை",
+      "symptom_variant": "மஙக்லான பார்வை"
+    },
+    {
+      "text": "எனக்கு கண் சிவப்்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு",
+      "symptom_variant": "கண் சிவப்்பு"
+    },
+    {
+      "text": "எனக்கு கணண் சிவப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு இருக்கிறது.",
+      "symptom_ta": "கண் சிவப்பு",
+      "symptom_variant": "கணண் சிவப்பு"
+    },
+    {
+      "text": "எனக்கு கண்ணில் அஅரிப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "symptom_variant": "கண்ணில் அஅரிப்பு"
+    },
+    {
+      "text": "எனக்கு கண்்ணில் அரிப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "symptom_variant": "கண்்ணில் அரிப்பு"
+    }
+  ],
+  "MFT_DISTRACTOR": [
+    {
+      "text": "எனக்கு காய்ச்சல் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் தோல் வறட்சி கொஞ்சம் இருக்கு.",
+      "department": "General Medicine",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "காய்ச்சல்",
+      "distractor_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு காய்ச்சல் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் கண் சிவப்பு கொஞ்சம் இருக்கு.",
+      "department": "General Medicine",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "காய்ச்சல்",
+      "distractor_symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "எனக்கு சளி இருக்கிறது, மேலும் கொஞ்சம் தோல் வறட்சி இருக்கிறது.",
+      "department": "General Medicine",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "சளி",
+      "distractor_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு சளி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் ஒவ்வாமை கொஞ்சம் இருக்கு.",
+      "department": "General Medicine",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "சளி",
+      "distractor_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு உடல் வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் அரிப்பு கொஞ்சம் இருக்கு.",
+      "department": "General Medicine",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "உடல் வலி",
+      "distractor_symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "எனக்கு உடல் வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் உணர்வின்மை கொஞ்சம் இருக்கு.",
+      "department": "General Medicine",
+      "distractor_department": "Neurology",
+      "symptom_ta": "உடல் வலி",
+      "distractor_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு சோர்வு இருக்கிறது. அதோடு லேசாக மார்பு வலிவும் இருக்கிறது.",
+      "department": "General Medicine",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "சோர்வு",
+      "distractor_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "எனக்கு சோர்வு இருக்கிறது, மேலும் கொஞ்சம் உணர்வின்மை இருக்கிறது.",
+      "department": "General Medicine",
+      "distractor_department": "Neurology",
+      "symptom_ta": "சோர்வு",
+      "distractor_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குழந்தை சாப்பிடுவதில்லை கொஞ்சம் இருக்கு.",
+      "department": "General Medicine",
+      "distractor_department": "Pediatrics",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "distractor_symptom_ta": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது, மேலும் கொஞ்சம் தடுப்பூசி தேவை இருக்கிறது.",
+      "department": "General Medicine",
+      "distractor_department": "Pediatrics",
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "distractor_symptom_ta": "தடுப்பூசி தேவை"
+    },
+    {
+      "text": "எனக்கு தும்மல் இருக்கிறது, மேலும் கொஞ்சம் தோல் அரிப்பு இருக்கிறது.",
+      "department": "General Medicine",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "தும்மல்",
+      "distractor_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு தும்மல் இருக்கிறது. அதோடு லேசாக தலைச்சுற்றல்வும் இருக்கிறது.",
+      "department": "General Medicine",
+      "distractor_department": "Neurology",
+      "symptom_ta": "தும்மல்",
+      "distractor_symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "எனக்கு மார்பு வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் ஒவ்வாமை கொஞ்சம் இருக்கு.",
+      "department": "Cardiology",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "மார்பு வலி",
+      "distractor_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு மார்பு வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் சோர்வு கொஞ்சம் இருக்கு.",
+      "department": "Cardiology",
+      "distractor_department": "General Medicine",
+      "symptom_ta": "மார்பு வலி",
+      "distractor_symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குழந்தைக்கு காய்ச்சல் கொஞ்சம் இருக்கு.",
+      "department": "Cardiology",
+      "distractor_department": "Pediatrics",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "distractor_symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் முழங்கால் வலி கொஞ்சம் இருக்கு.",
+      "department": "Cardiology",
+      "distractor_department": "Orthopedics",
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "distractor_symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது, மேலும் கொஞ்சம் ஒவ்வாமை இருக்கிறது.",
+      "department": "Cardiology",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "distractor_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது, மேலும் கொஞ்சம் ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "department": "Cardiology",
+      "distractor_department": "Gynecology",
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "distractor_symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது. அதோடு லேசாக வயிற்றில் கீழ்வயிறு வலிவும் இருக்கிறது.",
+      "department": "Cardiology",
+      "distractor_department": "Gynecology",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "distractor_symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது, மேலும் கொஞ்சம் முதுகு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "distractor_department": "Orthopedics",
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "distractor_symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது, மேலும் கொஞ்சம் காது வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "distractor_department": "ENT",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "distractor_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் தலைச்சுற்றல் கொஞ்சம் இருக்கு.",
+      "department": "Cardiology",
+      "distractor_department": "Neurology",
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "distractor_symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "எனக்கு மூட்டு வலி இருக்கிறது, மேலும் கொஞ்சம் உணர்வின்மை இருக்கிறது.",
+      "department": "Orthopedics",
+      "distractor_department": "Neurology",
+      "symptom_ta": "மூட்டு வலி",
+      "distractor_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "எனக்கு மூட்டு வலி இருக்கிறது, மேலும் கொஞ்சம் மங்கலான பார்வை இருக்கிறது.",
+      "department": "Orthopedics",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "மூட்டு வலி",
+      "distractor_symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "எனக்கு முதுகு வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் தும்மல் கொஞ்சம் இருக்கு.",
+      "department": "Orthopedics",
+      "distractor_department": "General Medicine",
+      "symptom_ta": "முதுகு வலி",
+      "distractor_symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு முதுகு வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் மார்பு பகுதியில் அழுத்தம் கொஞ்சம் இருக்கு.",
+      "department": "Orthopedics",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "முதுகு வலி",
+      "distractor_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு எலும்பு முறிவு இருக்கிறது, மேலும் கொஞ்சம் மூக்கடைப்பு இருக்கிறது.",
+      "department": "Orthopedics",
+      "distractor_department": "ENT",
+      "symptom_ta": "எலும்பு முறிவு",
+      "distractor_symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு எலும்பு முறிவு இருக்கிறது. அதோடு லேசாக தோல் அரிப்புவும் இருக்கிறது.",
+      "department": "Orthopedics",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "எலும்பு முறிவு",
+      "distractor_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு முழங்கால் வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் முகப்பரு கொஞ்சம் இருக்கு.",
+      "department": "Orthopedics",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "முழங்கால் வலி",
+      "distractor_symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு முழங்கால் வலி இருக்கிறது. அதோடு லேசாக தோல் வறட்சிவும் இருக்கிறது.",
+      "department": "Orthopedics",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "முழங்கால் வலி",
+      "distractor_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு தோள்பட்டை வலி இருக்கிறது. அதோடு லேசாக வாந்திவும் இருக்கிறது.",
+      "department": "Orthopedics",
+      "distractor_department": "Gastroenterology",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "distractor_symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "எனக்கு தோள்பட்டை வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் காது வலி கொஞ்சம் இருக்கு.",
+      "department": "Orthopedics",
+      "distractor_department": "ENT",
+      "symptom_ta": "தோள்பட்டை வலி",
+      "distractor_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "எனக்கு காது வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குழந்தை சாப்பிடுவதில்லை கொஞ்சம் இருக்கு.",
+      "department": "ENT",
+      "distractor_department": "Pediatrics",
+      "symptom_ta": "காது வலி",
+      "distractor_symptom_ta": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு காது வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் கண்ணில் அரிப்பு கொஞ்சம் இருக்கு.",
+      "department": "ENT",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "காது வலி",
+      "distractor_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு தொண்டை வலி இருக்கிறது, மேலும் கொஞ்சம் தோள்பட்டை வலி இருக்கிறது.",
+      "department": "ENT",
+      "distractor_department": "Orthopedics",
+      "symptom_ta": "தொண்டை வலி",
+      "distractor_symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு தொண்டை வலி இருக்கிறது. அதோடு லேசாக கண் வலிவும் இருக்கிறது.",
+      "department": "ENT",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "தொண்டை வலி",
+      "distractor_symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "எனக்கு காது கேளாமை இருக்கிறது, மேலும் கொஞ்சம் தோள்பட்டை வலி இருக்கிறது.",
+      "department": "ENT",
+      "distractor_department": "Orthopedics",
+      "symptom_ta": "காது கேளாமை",
+      "distractor_symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "எனக்கு காது கேளாமை இருக்கிறது, மேலும் கொஞ்சம் முதுகு வலி இருக்கிறது.",
+      "department": "ENT",
+      "distractor_department": "Orthopedics",
+      "symptom_ta": "காது கேளாமை",
+      "distractor_symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "எனக்கு மூக்கடைப்பு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் நினைவாற்றல் குறைபாடு கொஞ்சம் இருக்கு.",
+      "department": "ENT",
+      "distractor_department": "Neurology",
+      "symptom_ta": "மூக்கடைப்பு",
+      "distractor_symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு மூக்கடைப்பு இருக்கிறது, மேலும் கொஞ்சம் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "department": "ENT",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "மூக்கடைப்பு",
+      "distractor_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு குரல் கம்மல் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குழந்தைக்கு வயிற்று வலி கொஞ்சம் இருக்கு.",
+      "department": "ENT",
+      "distractor_department": "Pediatrics",
+      "symptom_ta": "குரல் கம்மல்",
+      "distractor_symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு குரல் கம்மல் இருக்கிறது, மேலும் கொஞ்சம் கண்ணில் அரிப்பு இருக்கிறது.",
+      "department": "ENT",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "குரல் கம்மல்",
+      "distractor_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு தோல் அரிப்பு இருக்கிறது, மேலும் கொஞ்சம் கண் வலி இருக்கிறது.",
+      "department": "Dermatology",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "தோல் அரிப்பு",
+      "distractor_symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "எனக்கு தோல் அரிப்பு இருக்கிறது, மேலும் கொஞ்சம் காது கேளாமை இருக்கிறது.",
+      "department": "Dermatology",
+      "distractor_department": "ENT",
+      "symptom_ta": "தோல் அரிப்பு",
+      "distractor_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு அரிப்பு இருக்கிறது. அதோடு லேசாக மார்பு பகுதியில் அழுத்தம்வும் இருக்கிறது.",
+      "department": "Dermatology",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "அரிப்பு",
+      "distractor_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு அரிப்பு இருக்கிறது, மேலும் கொஞ்சம் கண் வலி இருக்கிறது.",
+      "department": "Dermatology",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "அரிப்பு",
+      "distractor_symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "எனக்கு முகப்பரு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் உணர்வின்மை கொஞ்சம் இருக்கு.",
+      "department": "Dermatology",
+      "distractor_department": "Neurology",
+      "symptom_ta": "முகப்பரு",
+      "distractor_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "எனக்கு முகப்பரு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் மங்கலான பார்வை கொஞ்சம் இருக்கு.",
+      "department": "Dermatology",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "முகப்பரு",
+      "distractor_symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "எனக்கு ஒவ்வாமை இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் மலச்சிக்கல் கொஞ்சம் இருக்கு.",
+      "department": "Dermatology",
+      "distractor_department": "Gastroenterology",
+      "symptom_ta": "ஒவ்வாமை",
+      "distractor_symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "எனக்கு ஒவ்வாமை இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் கண்ணில் அரிப்பு கொஞ்சம் இருக்கு.",
+      "department": "Dermatology",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "ஒவ்வாமை",
+      "distractor_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு தோல் வறட்சி இருக்கிறது. அதோடு லேசாக குரல் கம்மல்வும் இருக்கிறது.",
+      "department": "Dermatology",
+      "distractor_department": "ENT",
+      "symptom_ta": "தோல் வறட்சி",
+      "distractor_symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு தோல் வறட்சி இருக்கிறது. அதோடு லேசாக மங்கலான பார்வைவும் இருக்கிறது.",
+      "department": "Dermatology",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "தோல் வறட்சி",
+      "distractor_symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "எனக்கு வயிற்று வலி இருக்கிறது, மேலும் கொஞ்சம் முழங்கால் வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "distractor_department": "Orthopedics",
+      "symptom_ta": "வயிற்று வலி",
+      "distractor_symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு வயிற்று வலி இருக்கிறது. அதோடு லேசாக வயிற்றில் கீழ்வயிறு வலிவும் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "distractor_department": "Gynecology",
+      "symptom_ta": "வயிற்று வலி",
+      "distractor_symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு அமிலத்தன்மை இருக்கிறது. அதோடு லேசாக இதயத் துடிப்பு அதிகரிப்புவும் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "அமிலத்தன்மை",
+      "distractor_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "எனக்கு அமிலத்தன்மை இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் இதயத் துடிப்பு அதிகரிப்பு கொஞ்சம் இருக்கு.",
+      "department": "Gastroenterology",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "அமிலத்தன்மை",
+      "distractor_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "எனக்கு வயிற்றுப்போக்கு இருக்கிறது, மேலும் கொஞ்சம் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Gastroenterology",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "distractor_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு வயிற்றுப்போக்கு இருக்கிறது. அதோடு லேசாக குழந்தைக்கு இருமல்வும் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "distractor_department": "Pediatrics",
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "distractor_symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "எனக்கு மலச்சிக்கல் இருக்கிறது, மேலும் கொஞ்சம் முழங்கால் வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "distractor_department": "Orthopedics",
+      "symptom_ta": "மலச்சிக்கல்",
+      "distractor_symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு மலச்சிக்கல் இருக்கிறது. அதோடு லேசாக உயர் இரத்த அழுத்தம்வும் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "மலச்சிக்கல்",
+      "distractor_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு வாந்தி இருக்கிறது, மேலும் கொஞ்சம் முதுகு வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "distractor_department": "Orthopedics",
+      "symptom_ta": "வாந்தி",
+      "distractor_symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு வாந்தி இருக்கிறது. அதோடு லேசாக வயிற்றில் கீழ்வயிறு வலிவும் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "distractor_department": "Gynecology",
+      "symptom_ta": "வாந்தி",
+      "distractor_symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது. அதோடு லேசாக கர்ப்பப் பரிசோதனைவும் இருக்கிறது.",
+      "department": "Pediatrics",
+      "distractor_department": "Gynecology",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "distractor_symptom_ta": "கர்ப்பப் பரிசோதனை"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு காய்ச்சல் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் வயிற்று வலி கொஞ்சம் இருக்கு.",
+      "department": "Pediatrics",
+      "distractor_department": "Gastroenterology",
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "distractor_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு குழந்தைக்கு இருமல் இருக்கிறது. அதோடு லேசாக வயிற்று வலிவும் இருக்கிறது.",
+      "department": "Pediatrics",
+      "distractor_department": "Gastroenterology",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "distractor_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு குழந்தைக்கு இருமல் இருக்கிறது. அதோடு லேசாக கண்ணில் அரிப்புவும் இருக்கிறது.",
+      "department": "Pediatrics",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "distractor_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு தடுப்பூசி தேவை இருக்கிறது. அதோடு லேசாக சோர்வுவும் இருக்கிறது.",
+      "department": "Pediatrics",
+      "distractor_department": "General Medicine",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "distractor_symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "எனக்கு தடுப்பூசி தேவை இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் கண் சிவப்பு கொஞ்சம் இருக்கு.",
+      "department": "Pediatrics",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "தடுப்பூசி தேவை",
+      "distractor_symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது, மேலும் கொஞ்சம் மார்பு வலி இருக்கிறது.",
+      "department": "Pediatrics",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "distractor_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு குழந்தை சாப்பிடுவதில்லை இருக்கிறது. அதோடு லேசாக மார்பு வலிவும் இருக்கிறது.",
+      "department": "Pediatrics",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "குழந்தை சாப்பிடுவதில்லை",
+      "distractor_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது, மேலும் கொஞ்சம் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Pediatrics",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "distractor_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு குழந்தைக்கு வயிற்று வலி இருக்கிறது. அதோடு லேசாக அரிப்புவும் இருக்கிறது.",
+      "department": "Pediatrics",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "distractor_symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "எனக்கு மாதவிடாய் வலி இருக்கிறது, மேலும் கொஞ்சம் ஒவ்வாமை இருக்கிறது.",
+      "department": "Gynecology",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "distractor_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு மாதவிடாய் வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் கண்ணில் அரிப்பு கொஞ்சம் இருக்கு.",
+      "department": "Gynecology",
+      "distractor_department": "Ophthalmology",
+      "symptom_ta": "மாதவிடாய் வலி",
+      "distractor_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது. அதோடு லேசாக வயிற்று வலிவும் இருக்கிறது.",
+      "department": "Gynecology",
+      "distractor_department": "Gastroenterology",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "distractor_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு கர்ப்பப் பரிசோதனை இருக்கிறது, மேலும் கொஞ்சம் தும்மல் இருக்கிறது.",
+      "department": "Gynecology",
+      "distractor_department": "General Medicine",
+      "symptom_ta": "கர்ப்பப் பரிசோதனை",
+      "distractor_symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது. அதோடு லேசாக குழந்தைக்கு காய்ச்சல்வும் இருக்கிறது.",
+      "department": "Gynecology",
+      "distractor_department": "Pediatrics",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "distractor_symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் இருக்கிறது, மேலும் கொஞ்சம் தும்மல் இருக்கிறது.",
+      "department": "Gynecology",
+      "distractor_department": "General Medicine",
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "distractor_symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் தோல் அரிப்பு கொஞ்சம் இருக்கு.",
+      "department": "Gynecology",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "distractor_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு வயிற்றில் கீழ்வயிறு வலி இருக்கிறது. அதோடு லேசாக காது வலிவும் இருக்கிறது.",
+      "department": "Gynecology",
+      "distractor_department": "ENT",
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "distractor_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "எனக்கு தலைவலி இருக்கிறது, மேலும் கொஞ்சம் உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "department": "Neurology",
+      "distractor_department": "Cardiology",
+      "symptom_ta": "தலைவலி",
+      "distractor_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு தலைவலி இருக்கிறது. அதோடு லேசாக வாந்திவும் இருக்கிறது.",
+      "department": "Neurology",
+      "distractor_department": "Gastroenterology",
+      "symptom_ta": "தலைவலி",
+      "distractor_symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "எனக்கு தலைச்சுற்றல் இருக்கிறது, மேலும் கொஞ்சம் தோல் வறட்சி இருக்கிறது.",
+      "department": "Neurology",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "distractor_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு தலைச்சுற்றல் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குளிர் காய்ச்சல் கொஞ்சம் இருக்கு.",
+      "department": "Neurology",
+      "distractor_department": "General Medicine",
+      "symptom_ta": "தலைச்சுற்றல்",
+      "distractor_symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு உணர்வின்மை இருக்கிறது, மேலும் கொஞ்சம் காது வலி இருக்கிறது.",
+      "department": "Neurology",
+      "distractor_department": "ENT",
+      "symptom_ta": "உணர்வின்மை",
+      "distractor_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "எனக்கு உணர்வின்மை இருக்கிறது, மேலும் கொஞ்சம் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Neurology",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "உணர்வின்மை",
+      "distractor_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு வலிப்பு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் காது கேளாமை கொஞ்சம் இருக்கு.",
+      "department": "Neurology",
+      "distractor_department": "ENT",
+      "symptom_ta": "வலிப்பு",
+      "distractor_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "எனக்கு வலிப்பு இருக்கிறது, மேலும் கொஞ்சம் தோல் வறட்சி இருக்கிறது.",
+      "department": "Neurology",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "வலிப்பு",
+      "distractor_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் ஒவ்வாமை கொஞ்சம் இருக்கு.",
+      "department": "Neurology",
+      "distractor_department": "Dermatology",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "distractor_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு நினைவாற்றல் குறைபாடு இருக்கிறது. அதோடு லேசாக எலும்பு முறிவுவும் இருக்கிறது.",
+      "department": "Neurology",
+      "distractor_department": "Orthopedics",
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "distractor_symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "எனக்கு கண் வலி இருக்கிறது, மேலும் கொஞ்சம் உடல் வலி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "distractor_department": "General Medicine",
+      "symptom_ta": "கண் வலி",
+      "distractor_symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "எனக்கு கண் வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் காய்ச்சல் கொஞ்சம் இருக்கு.",
+      "department": "Ophthalmology",
+      "distractor_department": "General Medicine",
+      "symptom_ta": "கண் வலி",
+      "distractor_symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு மங்கலான பார்வை இருக்கிறது, மேலும் கொஞ்சம் நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "distractor_department": "Neurology",
+      "symptom_ta": "மங்கலான பார்வை",
+      "distractor_symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு மங்கலான பார்வை இருக்கிறது, மேலும் கொஞ்சம் வலிப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "distractor_department": "Neurology",
+      "symptom_ta": "மங்கலான பார்வை",
+      "distractor_symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "எனக்கு கண் சிவப்பு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் மாதவிடாய் வலி கொஞ்சம் இருக்கு.",
+      "department": "Ophthalmology",
+      "distractor_department": "Gynecology",
+      "symptom_ta": "கண் சிவப்பு",
+      "distractor_symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "எனக்கு கண் சிவப்பு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குழந்தை சாப்பிடுவதில்லை கொஞ்சம் இருக்கு.",
+      "department": "Ophthalmology",
+      "distractor_department": "Pediatrics",
+      "symptom_ta": "கண் சிவப்பு",
+      "distractor_symptom_ta": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு கண்ணில் அரிப்பு இருக்கிறது. அதோடு லேசாக குழந்தைக்கு வயிற்று வலிவும் இருக்கிறது.",
+      "department": "Ophthalmology",
+      "distractor_department": "Pediatrics",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "distractor_symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "முக்கியமாக எனக்கு கண்ணில் அரிப்பு இருக்கிறது. அதோடு லேசாக தொண்டை வலிவும் இருக்கிறது.",
+      "department": "Ophthalmology",
+      "distractor_department": "ENT",
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "distractor_symptom_ta": "தொண்டை வலி"
+    }
+  ],
+  "INV_WORDORDER": [
+    {
+      "text": "எனக்கு சளி மற்றும் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் மற்றும் சளி இருக்கிறது.",
+      "symptom_a": "காய்ச்சல்",
+      "symptom_b": "சளி"
+    },
+    {
+      "text": "எனக்கு உடல் வலி மற்றும் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் மற்றும் உடல் வலி இருக்கிறது.",
+      "symptom_a": "காய்ச்சல்",
+      "symptom_b": "உடல் வலி"
+    },
+    {
+      "text": "எனக்கு சோர்வு மற்றும் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் மற்றும் சோர்வு இருக்கிறது.",
+      "symptom_a": "காய்ச்சல்",
+      "symptom_b": "சோர்வு"
+    },
+    {
+      "text": "எனக்கு குளிர் காய்ச்சல் மற்றும் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் மற்றும் குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_a": "காய்ச்சல்",
+      "symptom_b": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு தும்மல் மற்றும் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு காய்ச்சல் மற்றும் தும்மல் இருக்கிறது.",
+      "symptom_a": "காய்ச்சல்",
+      "symptom_b": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு உடல் வலி மற்றும் சளி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி மற்றும் உடல் வலி இருக்கிறது.",
+      "symptom_a": "சளி",
+      "symptom_b": "உடல் வலி"
+    },
+    {
+      "text": "எனக்கு சோர்வு மற்றும் சளி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி மற்றும் சோர்வு இருக்கிறது.",
+      "symptom_a": "சளி",
+      "symptom_b": "சோர்வு"
+    },
+    {
+      "text": "எனக்கு குளிர் காய்ச்சல் மற்றும் சளி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி மற்றும் குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_a": "சளி",
+      "symptom_b": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு தும்மல் மற்றும் சளி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சளி மற்றும் தும்மல் இருக்கிறது.",
+      "symptom_a": "சளி",
+      "symptom_b": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு சோர்வு மற்றும் உடல் வலி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி மற்றும் சோர்வு இருக்கிறது.",
+      "symptom_a": "உடல் வலி",
+      "symptom_b": "சோர்வு"
+    },
+    {
+      "text": "எனக்கு குளிர் காய்ச்சல் மற்றும் உடல் வலி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி மற்றும் குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_a": "உடல் வலி",
+      "symptom_b": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு தும்மல் மற்றும் உடல் வலி இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு உடல் வலி மற்றும் தும்மல் இருக்கிறது.",
+      "symptom_a": "உடல் வலி",
+      "symptom_b": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு குளிர் காய்ச்சல் மற்றும் சோர்வு இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு மற்றும் குளிர் காய்ச்சல் இருக்கிறது.",
+      "symptom_a": "சோர்வு",
+      "symptom_b": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "எனக்கு தும்மல் மற்றும் சோர்வு இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு சோர்வு மற்றும் தும்மல் இருக்கிறது.",
+      "symptom_a": "சோர்வு",
+      "symptom_b": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு தும்மல் மற்றும் குளிர் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "base_text": "எனக்கு குளிர் காய்ச்சல் மற்றும் தும்மல் இருக்கிறது.",
+      "symptom_a": "குளிர் காய்ச்சல்",
+      "symptom_b": "தும்மல்"
+    },
+    {
+      "text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு மற்றும் மார்பு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி மற்றும் இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "symptom_a": "மார்பு வலி",
+      "symptom_b": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "எனக்கு மூச்சுத் திணறல் மற்றும் மார்பு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி மற்றும் மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_a": "மார்பு வலி",
+      "symptom_b": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "எனக்கு உயர் இரத்த அழுத்தம் மற்றும் மார்பு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி மற்றும் உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_a": "மார்பு வலி",
+      "symptom_b": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் மற்றும் மார்பு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மார்பு வலி மற்றும் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_a": "மார்பு வலி",
+      "symptom_b": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மூச்சுத் திணறல் மற்றும் இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு மற்றும் மூச்சுத் திணறல் இருக்கிறது.",
+      "symptom_a": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_b": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "எனக்கு உயர் இரத்த அழுத்தம் மற்றும் இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு மற்றும் உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_a": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_b": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் மற்றும் இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு மற்றும் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_a": "இதயத் துடிப்பு அதிகரிப்பு",
+      "symptom_b": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு உயர் இரத்த அழுத்தம் மற்றும் மூச்சுத் திணறல் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் மற்றும் உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "symptom_a": "மூச்சுத் திணறல்",
+      "symptom_b": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் மற்றும் மூச்சுத் திணறல் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு மூச்சுத் திணறல் மற்றும் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_a": "மூச்சுத் திணறல்",
+      "symptom_b": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் மற்றும் உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "base_text": "எனக்கு உயர் இரத்த அழுத்தம் மற்றும் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "symptom_a": "உயர் இரத்த அழுத்தம்",
+      "symptom_b": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "எனக்கு முதுகு வலி மற்றும் மூட்டு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி மற்றும் முதுகு வலி இருக்கிறது.",
+      "symptom_a": "மூட்டு வலி",
+      "symptom_b": "முதுகு வலி"
+    },
+    {
+      "text": "எனக்கு எலும்பு முறிவு மற்றும் மூட்டு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி மற்றும் எலும்பு முறிவு இருக்கிறது.",
+      "symptom_a": "மூட்டு வலி",
+      "symptom_b": "எலும்பு முறிவு"
+    },
+    {
+      "text": "எனக்கு முழங்கால் வலி மற்றும் மூட்டு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி மற்றும் முழங்கால் வலி இருக்கிறது.",
+      "symptom_a": "மூட்டு வலி",
+      "symptom_b": "முழங்கால் வலி"
+    },
+    {
+      "text": "எனக்கு தோள்பட்டை வலி மற்றும் மூட்டு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு மூட்டு வலி மற்றும் தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_a": "மூட்டு வலி",
+      "symptom_b": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "எனக்கு எலும்பு முறிவு மற்றும் முதுகு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி மற்றும் எலும்பு முறிவு இருக்கிறது.",
+      "symptom_a": "முதுகு வலி",
+      "symptom_b": "எலும்பு முறிவு"
+    },
+    {
+      "text": "எனக்கு முழங்கால் வலி மற்றும் முதுகு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி மற்றும் முழங்கால் வலி இருக்கிறது.",
+      "symptom_a": "முதுகு வலி",
+      "symptom_b": "முழங்கால் வலி"
+    },
+    {
+      "text": "எனக்கு தோள்பட்டை வலி மற்றும் முதுகு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முதுகு வலி மற்றும் தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_a": "முதுகு வலி",
+      "symptom_b": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "எனக்கு முழங்கால் வலி மற்றும் எலும்பு முறிவு இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு மற்றும் முழங்கால் வலி இருக்கிறது.",
+      "symptom_a": "எலும்பு முறிவு",
+      "symptom_b": "முழங்கால் வலி"
+    },
+    {
+      "text": "எனக்கு தோள்பட்டை வலி மற்றும் எலும்பு முறிவு இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு எலும்பு முறிவு மற்றும் தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_a": "எலும்பு முறிவு",
+      "symptom_b": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "எனக்கு தோள்பட்டை வலி மற்றும் முழங்கால் வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "base_text": "எனக்கு முழங்கால் வலி மற்றும் தோள்பட்டை வலி இருக்கிறது.",
+      "symptom_a": "முழங்கால் வலி",
+      "symptom_b": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "எனக்கு தொண்டை வலி மற்றும் காது வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி மற்றும் தொண்டை வலி இருக்கிறது.",
+      "symptom_a": "காது வலி",
+      "symptom_b": "தொண்டை வலி"
+    },
+    {
+      "text": "எனக்கு காது கேளாமை மற்றும் காது வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி மற்றும் காது கேளாமை இருக்கிறது.",
+      "symptom_a": "காது வலி",
+      "symptom_b": "காது கேளாமை"
+    },
+    {
+      "text": "எனக்கு மூக்கடைப்பு மற்றும் காது வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி மற்றும் மூக்கடைப்பு இருக்கிறது.",
+      "symptom_a": "காது வலி",
+      "symptom_b": "மூக்கடைப்பு"
+    },
+    {
+      "text": "எனக்கு குரல் கம்மல் மற்றும் காது வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது வலி மற்றும் குரல் கம்மல் இருக்கிறது.",
+      "symptom_a": "காது வலி",
+      "symptom_b": "குரல் கம்மல்"
+    },
+    {
+      "text": "எனக்கு காது கேளாமை மற்றும் தொண்டை வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி மற்றும் காது கேளாமை இருக்கிறது.",
+      "symptom_a": "தொண்டை வலி",
+      "symptom_b": "காது கேளாமை"
+    },
+    {
+      "text": "எனக்கு மூக்கடைப்பு மற்றும் தொண்டை வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி மற்றும் மூக்கடைப்பு இருக்கிறது.",
+      "symptom_a": "தொண்டை வலி",
+      "symptom_b": "மூக்கடைப்பு"
+    },
+    {
+      "text": "எனக்கு குரல் கம்மல் மற்றும் தொண்டை வலி இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு தொண்டை வலி மற்றும் குரல் கம்மல் இருக்கிறது.",
+      "symptom_a": "தொண்டை வலி",
+      "symptom_b": "குரல் கம்மல்"
+    },
+    {
+      "text": "எனக்கு மூக்கடைப்பு மற்றும் காது கேளாமை இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை மற்றும் மூக்கடைப்பு இருக்கிறது.",
+      "symptom_a": "காது கேளாமை",
+      "symptom_b": "மூக்கடைப்பு"
+    },
+    {
+      "text": "எனக்கு குரல் கம்மல் மற்றும் காது கேளாமை இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு காது கேளாமை மற்றும் குரல் கம்மல் இருக்கிறது.",
+      "symptom_a": "காது கேளாமை",
+      "symptom_b": "குரல் கம்மல்"
+    },
+    {
+      "text": "எனக்கு குரல் கம்மல் மற்றும் மூக்கடைப்பு இருக்கிறது.",
+      "department": "ENT",
+      "base_text": "எனக்கு மூக்கடைப்பு மற்றும் குரல் கம்மல் இருக்கிறது.",
+      "symptom_a": "மூக்கடைப்பு",
+      "symptom_b": "குரல் கம்மல்"
+    },
+    {
+      "text": "எனக்கு அரிப்பு மற்றும் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு மற்றும் அரிப்பு இருக்கிறது.",
+      "symptom_a": "தோல் அரிப்பு",
+      "symptom_b": "அரிப்பு"
+    },
+    {
+      "text": "எனக்கு முகப்பரு மற்றும் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு மற்றும் முகப்பரு இருக்கிறது.",
+      "symptom_a": "தோல் அரிப்பு",
+      "symptom_b": "முகப்பரு"
+    },
+    {
+      "text": "எனக்கு ஒவ்வாமை மற்றும் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு மற்றும் ஒவ்வாமை இருக்கிறது.",
+      "symptom_a": "தோல் அரிப்பு",
+      "symptom_b": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு தோல் வறட்சி மற்றும் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு தோல் அரிப்பு மற்றும் தோல் வறட்சி இருக்கிறது.",
+      "symptom_a": "தோல் அரிப்பு",
+      "symptom_b": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு முகப்பரு மற்றும் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு மற்றும் முகப்பரு இருக்கிறது.",
+      "symptom_a": "அரிப்பு",
+      "symptom_b": "முகப்பரு"
+    },
+    {
+      "text": "எனக்கு ஒவ்வாமை மற்றும் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு மற்றும் ஒவ்வாமை இருக்கிறது.",
+      "symptom_a": "அரிப்பு",
+      "symptom_b": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு தோல் வறட்சி மற்றும் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு அரிப்பு மற்றும் தோல் வறட்சி இருக்கிறது.",
+      "symptom_a": "அரிப்பு",
+      "symptom_b": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு ஒவ்வாமை மற்றும் முகப்பரு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு மற்றும் ஒவ்வாமை இருக்கிறது.",
+      "symptom_a": "முகப்பரு",
+      "symptom_b": "ஒவ்வாமை"
+    },
+    {
+      "text": "எனக்கு தோல் வறட்சி மற்றும் முகப்பரு இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு முகப்பரு மற்றும் தோல் வறட்சி இருக்கிறது.",
+      "symptom_a": "முகப்பரு",
+      "symptom_b": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு தோல் வறட்சி மற்றும் ஒவ்வாமை இருக்கிறது.",
+      "department": "Dermatology",
+      "base_text": "எனக்கு ஒவ்வாமை மற்றும் தோல் வறட்சி இருக்கிறது.",
+      "symptom_a": "ஒவ்வாமை",
+      "symptom_b": "தோல் வறட்சி"
+    },
+    {
+      "text": "எனக்கு அமிலத்தன்மை மற்றும் வயிற்று வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி மற்றும் அமிலத்தன்மை இருக்கிறது.",
+      "symptom_a": "வயிற்று வலி",
+      "symptom_b": "அமிலத்தன்மை"
+    },
+    {
+      "text": "எனக்கு வயிற்றுப்போக்கு மற்றும் வயிற்று வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி மற்றும் வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_a": "வயிற்று வலி",
+      "symptom_b": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "எனக்கு மலச்சிக்கல் மற்றும் வயிற்று வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி மற்றும் மலச்சிக்கல் இருக்கிறது.",
+      "symptom_a": "வயிற்று வலி",
+      "symptom_b": "மலச்சிக்கல்"
+    },
+    {
+      "text": "எனக்கு வாந்தி மற்றும் வயிற்று வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்று வலி மற்றும் வாந்தி இருக்கிறது.",
+      "symptom_a": "வயிற்று வலி",
+      "symptom_b": "வாந்தி"
+    },
+    {
+      "text": "எனக்கு வயிற்றுப்போக்கு மற்றும் அமிலத்தன்மை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை மற்றும் வயிற்றுப்போக்கு இருக்கிறது.",
+      "symptom_a": "அமிலத்தன்மை",
+      "symptom_b": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "எனக்கு மலச்சிக்கல் மற்றும் அமிலத்தன்மை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை மற்றும் மலச்சிக்கல் இருக்கிறது.",
+      "symptom_a": "அமிலத்தன்மை",
+      "symptom_b": "மலச்சிக்கல்"
+    },
+    {
+      "text": "எனக்கு வாந்தி மற்றும் அமிலத்தன்மை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு அமிலத்தன்மை மற்றும் வாந்தி இருக்கிறது.",
+      "symptom_a": "அமிலத்தன்மை",
+      "symptom_b": "வாந்தி"
+    },
+    {
+      "text": "எனக்கு மலச்சிக்கல் மற்றும் வயிற்றுப்போக்கு இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு மற்றும் மலச்சிக்கல் இருக்கிறது.",
+      "symptom_a": "வயிற்றுப்போக்கு",
+      "symptom_b": "மலச்சிக்கல்"
+    },
+    {
+      "text": "எனக்கு வாந்தி மற்றும் வயிற்றுப்போக்கு இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு வயிற்றுப்போக்கு மற்றும் வாந்தி இருக்கிறது.",
+      "symptom_a": "வயிற்றுப்போக்கு",
+      "symptom_b": "வாந்தி"
+    },
+    {
+      "text": "எனக்கு வாந்தி மற்றும் மலச்சிக்கல் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "base_text": "எனக்கு மலச்சிக்கல் மற்றும் வாந்தி இருக்கிறது.",
+      "symptom_a": "மலச்சிக்கல்",
+      "symptom_b": "வாந்தி"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு இருமல் மற்றும் குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் மற்றும் குழந்தைக்கு இருமல் இருக்கிறது.",
+      "symptom_a": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_b": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "எனக்கு தடுப்பூசி தேவை மற்றும் குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் மற்றும் தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_a": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_b": "தடுப்பூசி தேவை"
+    },
+    {
+      "text": "எனக்கு குழந்தை சாப்பிடுவதில்லை மற்றும் குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் மற்றும் குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_a": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_b": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு வயிற்று வலி மற்றும் குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு காய்ச்சல் மற்றும் குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_a": "குழந்தைக்கு காய்ச்சல்",
+      "symptom_b": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு தடுப்பூசி தேவை மற்றும் குழந்தைக்கு இருமல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் மற்றும் தடுப்பூசி தேவை இருக்கிறது.",
+      "symptom_a": "குழந்தைக்கு இருமல்",
+      "symptom_b": "தடுப்பூசி தேவை"
+    },
+    {
+      "text": "எனக்கு குழந்தை சாப்பிடுவதில்லை மற்றும் குழந்தைக்கு இருமல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் மற்றும் குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_a": "குழந்தைக்கு இருமல்",
+      "symptom_b": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு வயிற்று வலி மற்றும் குழந்தைக்கு இருமல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தைக்கு இருமல் மற்றும் குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_a": "குழந்தைக்கு இருமல்",
+      "symptom_b": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு குழந்தை சாப்பிடுவதில்லை மற்றும் தடுப்பூசி தேவை இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை மற்றும் குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "symptom_a": "தடுப்பூசி தேவை",
+      "symptom_b": "குழந்தை சாப்பிடுவதில்லை"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு வயிற்று வலி மற்றும் தடுப்பூசி தேவை இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு தடுப்பூசி தேவை மற்றும் குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_a": "தடுப்பூசி தேவை",
+      "symptom_b": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு குழந்தைக்கு வயிற்று வலி மற்றும் குழந்தை சாப்பிடுவதில்லை இருக்கிறது.",
+      "department": "Pediatrics",
+      "base_text": "எனக்கு குழந்தை சாப்பிடுவதில்லை மற்றும் குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "symptom_a": "குழந்தை சாப்பிடுவதில்லை",
+      "symptom_b": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "எனக்கு கர்ப்பப் பரிசோதனை மற்றும் மாதவிடாய் வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி மற்றும் கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "symptom_a": "மாதவிடாய் வலி",
+      "symptom_b": "கர்ப்பப் பரிசோதனை"
+    },
+    {
+      "text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் மற்றும் மாதவிடாய் வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி மற்றும் ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_a": "மாதவிடாய் வலி",
+      "symptom_b": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி மற்றும் மாதவிடாய் வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு மாதவிடாய் வலி மற்றும் வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_a": "மாதவிடாய் வலி",
+      "symptom_b": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் மற்றும் கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை மற்றும் ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "symptom_a": "கர்ப்பப் பரிசோதனை",
+      "symptom_b": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி மற்றும் கர்ப்பப் பரிசோதனை இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு கர்ப்பப் பரிசோதனை மற்றும் வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_a": "கர்ப்பப் பரிசோதனை",
+      "symptom_b": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு வயிற்றில் கீழ்வயிறு வலி மற்றும் ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "department": "Gynecology",
+      "base_text": "எனக்கு ஒழுங்கற்ற மாதவிடாய் மற்றும் வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "symptom_a": "ஒழுங்கற்ற மாதவிடாய்",
+      "symptom_b": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "எனக்கு தலைச்சுற்றல் மற்றும் தலைவலி இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி மற்றும் தலைச்சுற்றல் இருக்கிறது.",
+      "symptom_a": "தலைவலி",
+      "symptom_b": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "எனக்கு உணர்வின்மை மற்றும் தலைவலி இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி மற்றும் உணர்வின்மை இருக்கிறது.",
+      "symptom_a": "தலைவலி",
+      "symptom_b": "உணர்வின்மை"
+    },
+    {
+      "text": "எனக்கு வலிப்பு மற்றும் தலைவலி இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி மற்றும் வலிப்பு இருக்கிறது.",
+      "symptom_a": "தலைவலி",
+      "symptom_b": "வலிப்பு"
+    },
+    {
+      "text": "எனக்கு நினைவாற்றல் குறைபாடு மற்றும் தலைவலி இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைவலி மற்றும் நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_a": "தலைவலி",
+      "symptom_b": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு உணர்வின்மை மற்றும் தலைச்சுற்றல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் மற்றும் உணர்வின்மை இருக்கிறது.",
+      "symptom_a": "தலைச்சுற்றல்",
+      "symptom_b": "உணர்வின்மை"
+    },
+    {
+      "text": "எனக்கு வலிப்பு மற்றும் தலைச்சுற்றல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் மற்றும் வலிப்பு இருக்கிறது.",
+      "symptom_a": "தலைச்சுற்றல்",
+      "symptom_b": "வலிப்பு"
+    },
+    {
+      "text": "எனக்கு நினைவாற்றல் குறைபாடு மற்றும் தலைச்சுற்றல் இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு தலைச்சுற்றல் மற்றும் நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_a": "தலைச்சுற்றல்",
+      "symptom_b": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு வலிப்பு மற்றும் உணர்வின்மை இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை மற்றும் வலிப்பு இருக்கிறது.",
+      "symptom_a": "உணர்வின்மை",
+      "symptom_b": "வலிப்பு"
+    },
+    {
+      "text": "எனக்கு நினைவாற்றல் குறைபாடு மற்றும் உணர்வின்மை இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு உணர்வின்மை மற்றும் நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_a": "உணர்வின்மை",
+      "symptom_b": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு நினைவாற்றல் குறைபாடு மற்றும் வலிப்பு இருக்கிறது.",
+      "department": "Neurology",
+      "base_text": "எனக்கு வலிப்பு மற்றும் நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "symptom_a": "வலிப்பு",
+      "symptom_b": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "எனக்கு மங்கலான பார்வை மற்றும் கண் வலி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி மற்றும் மங்கலான பார்வை இருக்கிறது.",
+      "symptom_a": "கண் வலி",
+      "symptom_b": "மங்கலான பார்வை"
+    },
+    {
+      "text": "எனக்கு கண் சிவப்பு மற்றும் கண் வலி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி மற்றும் கண் சிவப்பு இருக்கிறது.",
+      "symptom_a": "கண் வலி",
+      "symptom_b": "கண் சிவப்பு"
+    },
+    {
+      "text": "எனக்கு கண்ணில் அரிப்பு மற்றும் கண் வலி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் வலி மற்றும் கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_a": "கண் வலி",
+      "symptom_b": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு கண் சிவப்பு மற்றும் மங்கலான பார்வை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை மற்றும் கண் சிவப்பு இருக்கிறது.",
+      "symptom_a": "மங்கலான பார்வை",
+      "symptom_b": "கண் சிவப்பு"
+    },
+    {
+      "text": "எனக்கு கண்ணில் அரிப்பு மற்றும் மங்கலான பார்வை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு மங்கலான பார்வை மற்றும் கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_a": "மங்கலான பார்வை",
+      "symptom_b": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "எனக்கு கண்ணில் அரிப்பு மற்றும் கண் சிவப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "base_text": "எனக்கு கண் சிவப்பு மற்றும் கண்ணில் அரிப்பு இருக்கிறது.",
+      "symptom_a": "கண் சிவப்பு",
+      "symptom_b": "கண்ணில் அரிப்பு"
+    }
+  ]
+}

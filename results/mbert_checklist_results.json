@@ -1,0 +1,623 @@
+{
+  "model_short_name": "mbert",
+  "results": {
+    "INV_SYNONYM": {
+      "category": "INV_SYNONYM",
+      "n_examples": 147,
+      "invariance_rate": 0.6259,
+      "base_accuracy": 1.0,
+      "failure_examples": [
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.8631,
+          "variant_text": "எனக்கு மேனி வலி இருக்கிறது.",
+          "variant_pred": "Orthopedics",
+          "variant_conf": 0.7276
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.8631,
+          "variant_text": "மேனி வலி அதிகமாக இருக்கிறது.",
+          "variant_pred": "Orthopedics",
+          "variant_conf": 0.757
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.8631,
+          "variant_text": "எனக்கு காலை முதல் மேனி வலி இருக்கிறது.",
+          "variant_pred": "Orthopedics",
+          "variant_conf": 0.7123
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.87,
+          "variant_text": "எனக்கு களைப்பு இருக்கிறது.",
+          "variant_pred": "Dermatology",
+          "variant_conf": 0.5083
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.87,
+          "variant_text": "களைப்பு மிதமாக இருக்கிறது.",
+          "variant_pred": "Neurology",
+          "variant_conf": 0.4201
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.87,
+          "variant_text": "எனக்கு இரண்டு நாட்களாக களைப்பு இருக்கிறது.",
+          "variant_pred": "Orthopedics",
+          "variant_conf": 0.3979
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.898,
+          "variant_text": "எனக்கு நெஞ்சு வலி இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.547
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.898,
+          "variant_text": "நெஞ்சு வலி மிதமாக இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.4098
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.898,
+          "variant_text": "எனக்கு மூன்று நாட்களாக நெஞ்சு வலி இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.6682
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8984,
+          "variant_text": "எனக்கு நெஞ்சில் கனம் இருக்கிறது.",
+          "variant_pred": "ENT",
+          "variant_conf": 0.5835
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8984,
+          "variant_text": "நெஞ்சில் கனம் லேசாக இருக்கிறது.",
+          "variant_pred": "ENT",
+          "variant_conf": 0.5128
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8984,
+          "variant_text": "எனக்கு மூன்று நாட்களாக நெஞ்சில் கனம் இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.57
+        },
+        {
+          "department_label": "Orthopedics",
+          "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+          "base_pred": "Orthopedics",
+          "base_conf": 0.8525,
+          "variant_text": "எனக்கு சந்து வலி இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.7281
+        },
+        {
+          "department_label": "Orthopedics",
+          "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+          "base_pred": "Orthopedics",
+          "base_conf": 0.8525,
+          "variant_text": "சந்து வலி அதிகமாக இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.5525
+        },
+        {
+          "department_label": "Orthopedics",
+          "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+          "base_pred": "Orthopedics",
+          "base_conf": 0.8525,
+          "variant_text": "எனக்கு இரண்டு நாட்களாக சந்து வலி இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.77
+        }
+      ]
+    },
+    "INV_CODEMIX": {
+      "category": "INV_CODEMIX",
+      "n_examples": 147,
+      "invariance_rate": 0.1633,
+      "base_accuracy": 1.0,
+      "failure_examples": [
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு காய்ச்சல் இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.8723,
+          "variant_text": "எனக்கு fever problem இருக்கிறது.",
+          "variant_pred": "Cardiology",
+          "variant_conf": 0.4268
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.8631,
+          "variant_text": "Doctor, எனக்கு body pain இருக்கு.",
+          "variant_pred": "Cardiology",
+          "variant_conf": 0.4567
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.8631,
+          "variant_text": "எனக்கு body pain problem இருக்கிறது.",
+          "variant_pred": "Cardiology",
+          "variant_conf": 0.6225
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.87,
+          "variant_text": "Doctor, எனக்கு weakness இருக்கு.",
+          "variant_pred": "Neurology",
+          "variant_conf": 0.3846
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.87,
+          "variant_text": "எனக்கு weakness problem இருக்கிறது.",
+          "variant_pred": "Neurology",
+          "variant_conf": 0.4532
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.87,
+          "variant_text": "Last 2 days weakness இருக்கு, என்ன பண்ணலாம்?",
+          "variant_pred": "Dermatology",
+          "variant_conf": 0.4573
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.898,
+          "variant_text": "Doctor, எனக்கு chest pain இருக்கு.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.4269
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.898,
+          "variant_text": "Last 2 days chest pain இருக்கு, என்ன பண்ணலாம்?",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.5365
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8973,
+          "variant_text": "Doctor, எனக்கு breathlessness இருக்கு.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.7618
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8973,
+          "variant_text": "எனக்கு breathlessness problem இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.5356
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8973,
+          "variant_text": "Last morning breathlessness இருக்கு, என்ன பண்ணலாம்?",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.7011
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8993,
+          "variant_text": "Doctor, எனக்கு high BP இருக்கு.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.3817
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8993,
+          "variant_text": "எனக்கு high BP problem இருக்கிறது.",
+          "variant_pred": "Neurology",
+          "variant_conf": 0.2941
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு உயர் இரத்த அழுத்தம் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8993,
+          "variant_text": "Last morning high BP இருக்கு, என்ன பண்ணலாம்?",
+          "variant_pred": "Gastroenterology",
+          "variant_conf": 0.4735
+        },
+        {
+          "department_label": "Orthopedics",
+          "base_text": "எனக்கு மூட்டு வலி இருக்கிறது.",
+          "base_pred": "Orthopedics",
+          "base_conf": 0.8525,
+          "variant_text": "Doctor, எனக்கு joint pain இருக்கு.",
+          "variant_pred": "Cardiology",
+          "variant_conf": 0.5273
+        }
+      ]
+    },
+    "MFT_NEGATION": {
+      "category": "MFT_NEGATION",
+      "n_examples": 147,
+      "pass_rate": 0.1769,
+      "confidence_threshold": 0.8,
+      "failure_examples": [
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு காய்ச்சல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+          "pred": "General Medicine",
+          "conf": 0.8679
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "காய்ச்சல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+          "pred": "General Medicine",
+          "conf": 0.8663
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு காய்ச்சல் கிடையாது.",
+          "pred": "General Medicine",
+          "conf": 0.8734
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு சளி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+          "pred": "General Medicine",
+          "conf": 0.8439
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "சளி இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+          "pred": "General Medicine",
+          "conf": 0.8581
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு சளி கிடையாது.",
+          "pred": "General Medicine",
+          "conf": 0.8681
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு உடல் வலி இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+          "pred": "General Medicine",
+          "conf": 0.829
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு உடல் வலி கிடையாது.",
+          "pred": "General Medicine",
+          "conf": 0.8619
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு சோர்வு இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+          "pred": "General Medicine",
+          "conf": 0.8643
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "சோர்வு இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+          "pred": "General Medicine",
+          "conf": 0.8592
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு சோர்வு கிடையாது.",
+          "pred": "General Medicine",
+          "conf": 0.8648
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு குளிர் காய்ச்சல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+          "pred": "General Medicine",
+          "conf": 0.8721
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "குளிர் காய்ச்சல் இப்போது இல்லை, ஆனால் முன்பு இருந்தது.",
+          "pred": "General Medicine",
+          "conf": 0.8707
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு குளிர் காய்ச்சல் கிடையாது.",
+          "pred": "General Medicine",
+          "conf": 0.8723
+        },
+        {
+          "department_label": "General Medicine",
+          "text": "எனக்கு தும்மல் இல்லை, வேறு ஒரு பிரச்சனை இருக்கிறது.",
+          "pred": "General Medicine",
+          "conf": 0.8663
+        }
+      ]
+    },
+    "DIR_INTENSIFIER": {
+      "category": "DIR_INTENSIFIER",
+      "n_examples": 98,
+      "invariance_rate": 1.0,
+      "base_accuracy": 1.0,
+      "failure_examples": []
+    },
+    "INV_TYPO": {
+      "category": "INV_TYPO",
+      "n_examples": 98,
+      "invariance_rate": 0.8878,
+      "base_accuracy": 1.0,
+      "failure_examples": [
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு உடல் வலி இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.8631,
+          "variant_text": "எனக்கு டஉல் வலி இருக்கிறது.",
+          "variant_pred": "Orthopedics",
+          "variant_conf": 0.4031
+        },
+        {
+          "department_label": "General Medicine",
+          "base_text": "எனக்கு சோர்வு இருக்கிறது.",
+          "base_pred": "General Medicine",
+          "base_conf": 0.87,
+          "variant_text": "எனக்கு ோசர்வு இருக்கிறது.",
+          "variant_pred": "Neurology",
+          "variant_conf": 0.4648
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மார்பு வலி இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.898,
+          "variant_text": "எனக்கு ாமர்பு வலி இருக்கிறது.",
+          "variant_pred": "Orthopedics",
+          "variant_conf": 0.4818
+        },
+        {
+          "department_label": "Cardiology",
+          "base_text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது.",
+          "base_pred": "Cardiology",
+          "base_conf": 0.8973,
+          "variant_text": "எனக்கு மசூ்சுத் திணறல் இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.3566
+        },
+        {
+          "department_label": "Dermatology",
+          "base_text": "எனக்கு முகப்பரு இருக்கிறது.",
+          "base_pred": "Dermatology",
+          "base_conf": 0.8357,
+          "variant_text": "எனக்கு மமுகப்பரு இருக்கிறது.",
+          "variant_pred": "ENT",
+          "variant_conf": 0.509
+        },
+        {
+          "department_label": "Gastroenterology",
+          "base_text": "எனக்கு வாந்தி இருக்கிறது.",
+          "base_pred": "Gastroenterology",
+          "base_conf": 0.8091,
+          "variant_text": "எனக்கு வநா்தி இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.2784
+        },
+        {
+          "department_label": "Gynecology",
+          "base_text": "எனக்கு மாதவிடாய் வலி இருக்கிறது.",
+          "base_pred": "Gynecology",
+          "base_conf": 0.8266,
+          "variant_text": "எனக்கு மதாவிடாய் வலி இருக்கிறது.",
+          "variant_pred": "ENT",
+          "variant_conf": 0.4316
+        },
+        {
+          "department_label": "Neurology",
+          "base_text": "எனக்கு தலைவலி இருக்கிறது.",
+          "base_pred": "Neurology",
+          "base_conf": 0.8607,
+          "variant_text": "எனக்கு லதைவலி இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.5405
+        },
+        {
+          "department_label": "Neurology",
+          "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+          "base_pred": "Neurology",
+          "base_conf": 0.8647,
+          "variant_text": "எனக்கு வலிபப்பு இருக்கிறது.",
+          "variant_pred": "Orthopedics",
+          "variant_conf": 0.4385
+        },
+        {
+          "department_label": "Neurology",
+          "base_text": "எனக்கு வலிப்பு இருக்கிறது.",
+          "base_pred": "Neurology",
+          "base_conf": 0.8647,
+          "variant_text": "எனக்கு லவிப்பு இருக்கிறது.",
+          "variant_pred": "Dermatology",
+          "variant_conf": 0.3689
+        },
+        {
+          "department_label": "Ophthalmology",
+          "base_text": "எனக்கு மங்கலான பார்வை இருக்கிறது.",
+          "base_pred": "Ophthalmology",
+          "base_conf": 0.6897,
+          "variant_text": "எனக்கு மஙக்லான பார்வை இருக்கிறது.",
+          "variant_pred": "General Medicine",
+          "variant_conf": 0.4427
+        }
+      ]
+    },
+    "MFT_DISTRACTOR": {
+      "category": "MFT_DISTRACTOR",
+      "n_examples": 98,
+      "pass_rate": 0.5306,
+      "fooled_by_distractor_rate": 0.398,
+      "failure_examples": [
+        {
+          "text": "எனக்கு காய்ச்சல் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் கண் சிவப்பு கொஞ்சம் இருக்கு.",
+          "department_label": "General Medicine",
+          "distractor_department": "Ophthalmology",
+          "pred": "Ophthalmology",
+          "conf": 0.7508
+        },
+        {
+          "text": "முக்கியமாக எனக்கு சோர்வு இருக்கிறது. அதோடு லேசாக மார்பு வலிவும் இருக்கிறது.",
+          "department_label": "General Medicine",
+          "distractor_department": "Cardiology",
+          "pred": "Cardiology",
+          "conf": 0.8732
+        },
+        {
+          "text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குழந்தை சாப்பிடுவதில்லை கொஞ்சம் இருக்கு.",
+          "department_label": "General Medicine",
+          "distractor_department": "Pediatrics",
+          "pred": "Pediatrics",
+          "conf": 0.8959
+        },
+        {
+          "text": "எனக்கு குளிர் காய்ச்சல் இருக்கிறது, மேலும் கொஞ்சம் தடுப்பூசி தேவை இருக்கிறது.",
+          "department_label": "General Medicine",
+          "distractor_department": "Pediatrics",
+          "pred": "Pediatrics",
+          "conf": 0.8189
+        },
+        {
+          "text": "முக்கியமாக எனக்கு தும்மல் இருக்கிறது. அதோடு லேசாக தலைச்சுற்றல்வும் இருக்கிறது.",
+          "department_label": "General Medicine",
+          "distractor_department": "Neurology",
+          "pred": "Neurology",
+          "conf": 0.8012
+        },
+        {
+          "text": "எனக்கு இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குழந்தைக்கு காய்ச்சல் கொஞ்சம் இருக்கு.",
+          "department_label": "Cardiology",
+          "distractor_department": "Pediatrics",
+          "pred": "Pediatrics",
+          "conf": 0.8927
+        },
+        {
+          "text": "எனக்கு மூச்சுத் திணறல் இருக்கிறது, மேலும் கொஞ்சம் ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+          "department_label": "Cardiology",
+          "distractor_department": "Gynecology",
+          "pred": "Gynecology",
+          "conf": 0.6458
+        },
+        {
+          "text": "எனக்கு மார்பு பகுதியில் அழுத்தம் இருக்கிறது, மேலும் கொஞ்சம் காது வலி இருக்கிறது.",
+          "department_label": "Cardiology",
+          "distractor_department": "ENT",
+          "pred": "General Medicine",
+          "conf": 0.4776
+        },
+        {
+          "text": "எனக்கு மூட்டு வலி இருக்கிறது, மேலும் கொஞ்சம் மங்கலான பார்வை இருக்கிறது.",
+          "department_label": "Orthopedics",
+          "distractor_department": "Ophthalmology",
+          "pred": "General Medicine",
+          "conf": 0.2622
+        },
+        {
+          "text": "எனக்கு முதுகு வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் மார்பு பகுதியில் அழுத்தம் கொஞ்சம் இருக்கு.",
+          "department_label": "Orthopedics",
+          "distractor_department": "Cardiology",
+          "pred": "Cardiology",
+          "conf": 0.6458
+        },
+        {
+          "text": "எனக்கு காது வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குழந்தை சாப்பிடுவதில்லை கொஞ்சம் இருக்கு.",
+          "department_label": "ENT",
+          "distractor_department": "Pediatrics",
+          "pred": "Pediatrics",
+          "conf": 0.8838
+        },
+        {
+          "text": "எனக்கு காது வலி இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் கண்ணில் அரிப்பு கொஞ்சம் இருக்கு.",
+          "department_label": "ENT",
+          "distractor_department": "Ophthalmology",
+          "pred": "Ophthalmology",
+          "conf": 0.731
+        },
+        {
+          "text": "முக்கியமாக எனக்கு தொண்டை வலி இருக்கிறது. அதோடு லேசாக கண் வலிவும் இருக்கிறது.",
+          "department_label": "ENT",
+          "distractor_department": "Ophthalmology",
+          "pred": "Ophthalmology",
+          "conf": 0.7596
+        },
+        {
+          "text": "எனக்கு மூக்கடைப்பு இருக்கிறது, மேலும் கொஞ்சம் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+          "department_label": "ENT",
+          "distractor_department": "Cardiology",
+          "pred": "General Medicine",
+          "conf": 0.4804
+        },
+        {
+          "text": "எனக்கு குரல் கம்மல் இருக்கிறது. வேறொன்றும் இல்லை, ஆனால் குழந்தைக்கு வயிற்று வலி கொஞ்சம் இருக்கு.",
+          "department_label": "ENT",
+          "distractor_department": "Pediatrics",
+          "pred": "Pediatrics",
+          "conf": 0.8817
+        }
+      ]
+    },
+    "INV_WORDORDER": {
+      "category": "INV_WORDORDER",
+      "n_examples": 97,
+      "invariance_rate": 1.0,
+      "base_accuracy": 1.0,
+      "failure_examples": []
+    }
+  }
+}

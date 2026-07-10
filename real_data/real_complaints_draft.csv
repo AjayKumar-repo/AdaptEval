@@ -1,0 +1,201 @@
+id,text,department,style,notes
+1,எனக்கு மூன்று நாட்களாக காய்ச்சல் இருக்கிறது மற்றும் உடல் முழுவதும் வலிக்கிறது,General Medicine,F,duration mentioned
+2,எனக்கு இருமல் மற்றும் சளி இரண்டு வாரமாக குணமாகவில்லை,General Medicine,F,chronic cold
+3,உடல் சோர்வாக இருக்கிறது மற்றும் சாப்பிட பசி இல்லை,General Medicine,F,fatigue and appetite loss
+4,காலை எழுந்திருக்கும்போது உடல் முழுவதும் தசை வலி உணர்கிறேன்,General Medicine,F,morning symptom
+5,எனக்கு நேற்று இரவிலிருந்து குளிர் காய்ச்சல் மற்றும் நடுக்கம் வருகிறது,General Medicine,F,chills and fever
+6,தலை கனமாக இருக்கிறது மற்றும் மூக்கு அடைத்துக்கொண்டது,General Medicine,F,cold symptoms
+7,உடல் வெப்பநிலை அதிகமாக இருக்கிறது மற்றும் வியர்வை அதிகமாக வருகிறது,General Medicine,F,high temperature
+8,ஜுரம் வருதுல்ல ஆனா மருந்து சாப்பிட்டாலும் குறையல,General Medicine,I,fever not responding to medicine
+9,உடம்பு எல்லாம் வலிக்குது நேத்து முதல் படுக்கவே முடியல,General Medicine,I,severe body pain
+10,சளி பிடிச்சிருக்கு தும்மலும் நிக்கல,General Medicine,I,cold and sneezing
+11,காய்ச்சல் வந்து போயிட்டே இருக்கு சரியே ஆகல,General Medicine,I,recurring fever
+12,கண்ணு எரியுது ஜுரம் மாதிரி feel ஆகுது,General Medicine,I,eye irritation with fever
+13,உடம்பு தளர்ஞ்சு போச்சு சாப்பிட முடியல,General Medicine,I,weakness
+14,தலை சுத்துது ஜுரமும் வருது மருத்துவர கிட்ட போகணும்,General Medicine,I,dizziness with fever
+15,fever iruku 3 days ah medicine potalum seriyagala,General Medicine,C,fever not cured
+16,cold and cough iruku body pain also there,General Medicine,C,cold with body pain
+17,weakness feel aaguren food sappida pidikala,General Medicine,C,weakness and loss of appetite
+18,temperature high ah iruku sweating also iruku,General Medicine,C,high temperature
+19,flu symptoms iruku rest eduthaalum better aagala,General Medicine,C,flu symptoms
+20,body pain and headache iruku since yesterday night,General Medicine,C,since yesterday
+21,எனக்கு நெஞ்சு பகுதியில் கடுமையான வலி இருக்கிறது மற்றும் மூச்சு விடுவதில் சிரமம் உள்ளது,Cardiology,F,chest pain with breathlessness
+22,இதயம் வேகமாக துடிக்கிறது மற்றும் தலை சுற்றுகிறது,Cardiology,F,palpitations and dizziness
+23,நடக்கும்போது மூச்சு வாங்குகிறது மற்றும் சோர்வாக உணர்கிறேன்,Cardiology,F,breathlessness on walking
+24,ரத்த அழுத்தம் அதிகமாக இருக்கிறது என்று வீட்டில் அளந்தேன்,Cardiology,F,high BP at home
+25,நெஞ்சில் அழுத்தம் மற்றும் இடது கையில் வலி பரவுகிறது,Cardiology,F,classic cardiac symptoms
+26,படுக்கும்போது மூச்சு திணறுகிறது சரியாக தூக்கம் வருவதில்லை,Cardiology,F,breathlessness while lying down
+27,மாடி ஏறும்போது நெஞ்சு வலி வருகிறது கீழே இறங்கியதும் சரியாகிவிடுகிறது,Cardiology,F,exertional chest pain
+28,நெஞ்சு ரொம்ப வலிக்குது இடது கைக்கும் வலி போகுது,Cardiology,I,radiating chest pain
+29,மூச்சு வாங்குது கொஞ்சம் நடந்தாலே களைப்பா போயிடுது,Cardiology,I,breathlessness on exertion
+30,படபடப்பா இருக்கு மனசு பயமா இருக்கு,Cardiology,I,palpitations with anxiety
+31,BP அதிகமா இருக்கு மருந்து சாப்பிட்டும் கட்டுக்குள்ள வரல,Cardiology,I,uncontrolled BP
+32,நேத்து ரெண்டு தடவை நெஞ்சு வலி வந்து போச்சு,Cardiology,I,episodic chest pain
+33,மாடி ஏறினா மூச்சு தடைபடுது,Cardiology,I,breathlessness climbing stairs
+34,தலை சுத்துது நெஞ்சு அழுத்துது மருத்துவர பாக்கணும்,Cardiology,I,dizziness and chest pressure
+35,chest pain iruku left hand ku also pain spread aaguthu,Cardiology,C,radiating pain
+36,BP high ah iruku home la check panninen 160 over 100 iruku,Cardiology,C,specific BP reading
+37,breathing problem iruku stairs erra kastama eruku,Cardiology,C,breathlessness
+38,heart beat fast ah iruku nervous ah feel aaguren,Cardiology,C,palpitations
+39,chest tightness iruku especially night time,Cardiology,C,nocturnal symptoms
+40,shortness of breath iruku walking pannum bothu,Cardiology,C,exertional breathlessness
+41,என் முழங்கால் மூட்டு வீங்கி வலிக்கிறது நடப்பதில் சிரமம் உள்ளது,Orthopedics,F,knee swelling
+42,முதுகு தண்டு பகுதியில் கடுமையான வலி இருக்கிறது குனிய முடியவில்லை,Orthopedics,F,back pain
+43,விபத்தில் கை எலும்பில் விரிசல் ஏற்பட்டது என்று சந்தேகிக்கிறேன்,Orthopedics,F,possible fracture
+44,தோள்பட்டை மூட்டில் வலி கை மேலே தூக்க முடியவில்லை,Orthopedics,F,shoulder pain
+45,காலில் கணுக்கால் வீங்கி நடக்கவே முடியவில்லை,Orthopedics,F,ankle swelling
+46,முதுகு வலி காலை எழுந்திருக்கும்போது மிகவும் அதிகமாக இருக்கிறது,Orthopedics,F,morning back pain
+47,கழுத்தில் வலி தோளுக்கும் கைக்கும் பரவுகிறது,Orthopedics,F,neck pain radiating
+48,முழங்கால் வலிக்குது வீங்கியிருக்கு நடக்கவே முடியல,Orthopedics,I,knee pain and swelling
+49,முதுகு ரொம்ப வலிக்குது குனிஞ்சா எழும்பவே முடியல,Orthopedics,I,severe back pain
+50,விழுந்தேன் கை வலிக்குது முறிஞ்சிருக்கான்னு தெரியல,Orthopedics,I,possible fracture after fall
+51,தோள் தூக்கவே முடியல மேலே எடுக்கவே பயமா இருக்கு,Orthopedics,I,shoulder immobility
+52,கால் கணுக்கால் நேத்து விழுந்தேன் வீங்கிருக்கு,Orthopedics,I,ankle injury
+53,கழுத்து வலிக்குது கம்ப்யூட்டர்ல வேலை பண்ணா அதிகமாகுது,Orthopedics,I,work-related neck pain
+54,முதுகு எலும்பு வலிக்குது நீண்ட நேரம் நின்னா தாங்கல,Orthopedics,I,prolonged standing pain
+55,knee pain iruku swelling also iruku walking pannuve kastam,Orthopedics,C,knee swelling
+56,back pain iruku morning time worst ah iruku,Orthopedics,C,morning back pain
+57,fell down hand pain iruku fracture ah irukka nu therila,Orthopedics,C,possible fracture
+58,shoulder pain iruku hand lift pannave mudiyala,Orthopedics,C,shoulder immobility
+59,neck pain iruku laptop work pannum pothu increase aaguthu,Orthopedics,C,work-related
+60,joint pain iruku especially knee and hip,Orthopedics,C,multiple joint pain
+61,என் காதில் கடுமையான வலி மற்றும் சீழ் வடிகிறது,ENT,F,ear discharge
+62,மூக்கு அடைத்துக்கொண்டு சுவாசிக்க சிரமம் படுகிறேன்,ENT,F,blocked nose
+63,தொண்டை வலி விழுங்குவதில் சிரமம் தொண்டை சிவந்திருக்கிறது,ENT,F,sore throat
+64,காதில் மணி சத்தம் கேட்கிறது மற்றும் கேட்கும் திறன் குறைந்திருக்கிறது,ENT,F,tinnitus and hearing loss
+65,குரல் கம்மி போய்விட்டது பேசுவதில் சிரமம் உள்ளது,ENT,F,voice hoarseness
+66,மூக்கிலிருந்து ரத்தம் வருகிறது திடீரென்று நின்றுவிட்டது,ENT,F,nosebleed
+67,தொண்டையில் ஏதோ கட்டி மாதிரி உணர்கிறேன் விழுங்குவதில் சிரமம்,ENT,F,throat lump sensation
+68,காது ரொம்ப வலிக்குது இரவு தூக்கமே வரல,ENT,I,ear pain affecting sleep
+69,மூக்கு அடைச்சிருக்கு சுவாசிக்கவே முடியல,ENT,I,severe blocked nose
+70,தொண்டை வலிக்குது சாப்பிட கஷ்டமா இருக்கு,ENT,I,sore throat affecting eating
+71,காது கேக்கல மத்தவங்க சொல்றதே புரியல,ENT,I,hearing loss
+72,குரல் போயிடுச்சு பேசவே முடியல,ENT,I,lost voice
+73,மூக்கு ஒழுகுது தும்மல் நிக்கல தலை கனமா இருக்கு,ENT,I,runny nose and sneezing
+74,காதில் நீர் புகுஞ்சிருக்கு நீச்சல் போனப்பறம் சரியே ஆகல,ENT,I,swimmer's ear
+75,ear pain iruku discharge also coming doctor,ENT,C,ear discharge
+76,nose blocked ah iruku breathe pannave kastam,ENT,C,blocked nose
+77,throat pain iruku swallowing time pain increase aaguthu,ENT,C,swallowing pain
+78,hearing problem iruku TV volume high pottaalum kekala,ENT,C,hearing loss
+79,voice gone hoarse ah iruku speaking kastam,ENT,C,hoarseness
+80,tonsils swelling iruku throat red ah iruku fever also iruku,ENT,C,tonsillitis
+81,என் தோலில் அரிப்பு மற்றும் சிவந்த திட்டுகள் தோன்றியுள்ளன,Dermatology,F,rash and itching
+82,முகத்தில் பருக்கள் அதிகமாக வருகின்றன வலியும் இருக்கிறது,Dermatology,F,acne
+83,கால் விரல்களுக்கு இடையில் பூஞ்சை தொற்று இருக்கிறது,Dermatology,F,fungal infection
+84,சூரிய ஒளியில் வெளியே போனதும் தோலில் அலர்ஜி வருகிறது,Dermatology,F,sun allergy
+85,தலை முடி அதிகமாக உதிர்கிறது குளிக்கும்போது கைகளில் நிறைகிறது,Dermatology,F,hair loss
+86,கை கால்களில் தோல் வறட்சியாக விரிசல் விட்டிருக்கிறது,Dermatology,F,dry cracked skin
+87,உடல் முழுவதும் அரிப்பு இருக்கிறது இரவில் அதிகமாகிறது,Dermatology,F,nocturnal itching
+88,உடம்பெல்லாம் சொறி வந்திருக்கு அரிக்குது தாங்கல,Dermatology,I,severe itching
+89,முகத்துல பரு அதிகமாச்சு கருப்பா மாறுது,Dermatology,I,acne with darkening
+90,கால் விரல்ல ஒரு மாதிரி பூஞ்சை மாதிரி இருக்கு,Dermatology,I,fungal infection
+91,வெயில்ல போனா தோல் எரியுது சிவக்குது,Dermatology,I,sun sensitivity
+92,முடி ரொம்ப கொட்டுது குளிச்சா கையிலயே நிறைஞ்சிடுது,Dermatology,I,hair fall
+93,கை வெடிச்சிருக்கு தோல் உரிஞ்சிட்டு இருக்கு,Dermatology,I,peeling skin
+94,அரிப்பு வருது சில இடத்துல சிவந்திருக்கு,Dermatology,I,rash and itching
+95,skin rash iruku itching ah iruku allergy mathiri theriyuthu,Dermatology,C,allergic rash
+96,pimples face la increase aachi painful ah iruku,Dermatology,C,painful acne
+97,fungal infection foot la iruku itching kastam,Dermatology,C,foot fungus
+98,hair fall increase aachi worried ah iruku,Dermatology,C,hair loss
+99,dry skin iruku hands cracking ah iruku,Dermatology,C,dry cracked skin
+100,sun exposure agum pothu skin burn ah feel aaguthu,Dermatology,C,sun sensitivity
+101,எனக்கு வயிற்றில் கடுமையான வலி மற்றும் எரிச்சல் உள்ளது,Gastroenterology,F,stomach pain and burning
+102,சாப்பிட்ட பிறகு புளிப்பு ஏப்பம் வருகிறது மற்றும் நெஞ்சு எரிகிறது,Gastroenterology,F,acid reflux
+103,மூன்று நாட்களாக மலம் கழிக்கவில்லை வயிறு உப்பிக்கொண்டிருக்கிறது,Gastroenterology,F,constipation
+104,வயிற்றுப்போக்கு மற்றும் வாந்தி இரண்டும் சேர்ந்து வருகின்றன,Gastroenterology,F,vomiting and diarrhea
+105,மலத்தில் ரத்தம் வருவது கவலையாக இருக்கிறது,Gastroenterology,F,blood in stool
+106,சாப்பிட்டதும் வயிறு பெரியதாக இருக்கிறது வாயு அதிகமாக வருகிறது,Gastroenterology,F,bloating and gas
+107,இரவில் வயிற்று வலி வந்து தூக்கம் கெடுகிறது,Gastroenterology,F,nocturnal abdominal pain
+108,வயிறு எரியுது சாப்பிட்டாலும் குறையல,Gastroenterology,I,persistent burning
+109,புளிப்பு ஏப்பம் வருது நெஞ்சு எரியுது,Gastroenterology,I,acid reflux
+110,மலம் கழிக்க முடியல வயிறு கல்லா இருக்கு,Gastroenterology,I,constipation
+111,வயிற்றுப்போக்கு நிக்கல ஒரு நாளைக்கு பத்து தடவை போகுறேன்,Gastroenterology,I,frequent diarrhea
+112,வாந்தி வருது சாப்பிட்டதும் திரும்ப வந்திடுது,Gastroenterology,I,vomiting after eating
+113,மலத்துல ரத்தம் வருது பயமா இருக்கு,Gastroenterology,I,blood in stool
+114,வயிறு புடிக்குது வாயு அதிகமா வருது,Gastroenterology,I,gas and bloating
+115,stomach burning iruku even after eating not reducing,Gastroenterology,C,persistent burning
+116,acidity problem iruku food eating pothu chest burning,Gastroenterology,C,acid reflux
+117,constipation iruku 3 days agave motion illai,Gastroenterology,C,constipation
+118,loose motion iruku vomiting also iruku,Gastroenterology,C,gastroenteritis
+119,blood in stool iruku worried ah iruku,Gastroenterology,C,blood in stool
+120,gas problem iruku stomach bloated ah feel aaguthu,Gastroenterology,C,bloating
+121,என் குழந்தைக்கு நான்கு நாட்களாக காய்ச்சல் குறையவில்லை,Pediatrics,F,child persistent fever
+122,பிள்ளைக்கு இருமல் மற்றும் சளி அதிகமாக இருக்கிறது சாப்பிட மறுக்கிறது,Pediatrics,F,child cold and not eating
+123,குழந்தைக்கு தடுப்பூசி போட வேண்டிய நேரம் வந்திருக்கிறது,Pediatrics,F,vaccination due
+124,என் மகன் வயிற்று வலி என்று அழுகிறான் காரணம் தெரியவில்லை,Pediatrics,F,child abdominal pain
+125,குழந்தைக்கு சொறி வந்திருக்கிறது உடல் முழுவதும் திட்டுகள் தெரிகின்றன,Pediatrics,F,child rash
+126,பிள்ளை இரவில் அழுதுகொண்டே இருக்கிறது தூங்குவதில்லை காரணம் புரியவில்லை,Pediatrics,F,child crying at night
+127,என் மகளுக்கு வாந்தி மற்றும் வயிற்றுப்போக்கு இரண்டும் இருக்கின்றன,Pediatrics,F,child gastroenteritis
+128,பொண்ணுக்கு ஜுரம் வருது மருந்து குடுத்தாலும் குறையல,Pediatrics,I,child fever not responding
+129,பசங்களுக்கு சாப்பிடவே மறுக்குது என்ன பண்றதுன்னு தெரியல,Pediatrics,I,child not eating
+130,குழந்தைக்கு இருமல் நிக்கல இரவு முழுக்க கஷ்டப்படுது,Pediatrics,I,child night cough
+131,வீட்டு பையனுக்கு வயிறு வலிக்குதுன்னு சொல்லி அழுதுட்டே இருக்கான்,Pediatrics,I,child abdominal pain
+132,குழந்தை உடம்பு முழுக்க சொறி வந்திருக்கு,Pediatrics,I,child rash
+133,needle போட வேண்டிய தேதி வந்திடுச்சு vaccination க்கு வரணும்,Pediatrics,I,vaccination
+134,பிள்ளை இரவு தூங்கல அழுதுட்டே இருக்கு பல் வலிக்குதான்னு தெரியல,Pediatrics,I,child not sleeping
+135,baby fever iruku 4 days agave medicine kuduthaalum sariyagala,Pediatrics,C,persistent child fever
+136,child not eating anything worried ah iruku,Pediatrics,C,child not eating
+137,baby cough iruku night time very bad,Pediatrics,C,child night cough
+138,son stomach pain ah iruku crying ah iruku,Pediatrics,C,child abdominal pain
+139,vaccination due ah iruku which injection nu therila,Pediatrics,C,vaccination query
+140,daughter vomiting and loose motion iruku,Pediatrics,C,child gastroenteritis
+141,எனக்கு மாதவிடாய் நேரத்தில் கடுமையான வலி மற்றும் அதிக ரத்தப்போக்கு உள்ளது,Gynecology,F,dysmenorrhea
+142,மாதவிடாய் ஒழுங்கற்று வருகிறது சில மாதங்களாக தவறி வருகிறது,Gynecology,F,irregular periods
+143,கர்ப்ப காலப் பரிசோதனை செய்ய வேண்டும் மூன்று மாதம் ஆகிறது,Gynecology,F,antenatal checkup
+144,கீழ் வயிற்றில் இடது புறம் வலி வருகிறது சில நாட்களாக,Gynecology,F,lower abdominal pain
+145,கர்ப்பப்பை சம்பந்தப்பட்ட பரிசோதனை செய்ய வேண்டும் என்று மருத்துவர் சொன்னார்,Gynecology,F,uterine investigation
+146,மாதவிடாய் போகும்போது கட்டி கட்டியாக வருகிறது வலி அதிகமாக உள்ளது,Gynecology,F,clots with periods
+147,வெள்ளைப்படுதல் அதிகமாக இருக்கிறது வாசனையும் உள்ளது,Gynecology,F,vaginal discharge
+148,பீரியட்ஸ் வலி தாங்கல படுக்கவே முடியல,Gynecology,I,severe period pain
+149,மாசம் தவறி வருது ஒழுங்கா இல்ல,Gynecology,I,irregular periods
+150,கர்ப்பம் ஆச்சு checkup க்கு வரணும்,Gynecology,I,pregnancy checkup
+151,கீழ் வயிறு இழுக்குது வலிக்குது,Gynecology,I,lower abdominal pain
+152,வெள்ளை படுதல் அதிகமா இருக்கு அசௌகரியமா இருக்கு,Gynecology,I,discharge
+153,PCOS இருக்குன்னு சொன்னாங்க treatment வேணும்,Gynecology,I,PCOS treatment
+154,periods time ரொம்ப heavy bleeding வருது கட்டி கட்டியா வருது,Gynecology,I,heavy bleeding
+155,periods pain iruku very severe lying down also pain,Gynecology,C,severe dysmenorrhea
+156,irregular periods iruku sometimes 2 months skip aaguthu,Gynecology,C,irregular cycles
+157,pregnant ah iruku first checkup ku varanthu irukken,Gynecology,C,first antenatal visit
+158,lower abdomen pain iruku left side more,Gynecology,C,left lower abdominal pain
+159,PCOS diagnosis aachi treatment start pannanum,Gynecology,C,PCOS
+160,white discharge iruku smell also iruku,Gynecology,C,vaginal discharge
+161,எனக்கு தொடர்ந்து தலைவலி வருகிறது குறிப்பாக ஒரு பக்கம் அதிகமாக இருக்கிறது,Neurology,F,unilateral headache
+162,கை கால்களில் மரத்துப்போதல் மற்றும் சிலிர்ப்பு உணர்கிறேன்,Neurology,F,numbness and tingling
+163,தலை சுற்றுகிறது திடீரென்று விழுந்துவிடுவேன் என்ற பயம் உள்ளது,Neurology,F,vertigo with fear of falling
+164,வலிப்பு வந்தது மயக்கம் வந்தது என்று வீட்டினர் சொல்கிறார்கள்,Neurology,F,seizure reported by family
+165,நினைவாற்றல் குறைந்திருக்கிறது சொன்னதை மறந்துவிடுகிறேன்,Neurology,F,memory loss
+166,தலை வலி ஒளியைப் பார்த்தால் அதிகமாகிறது வாந்தியும் வருகிறது,Neurology,F,migraine with photophobia
+167,கழுத்திலிருந்து தலைக்கு வலி பரவுகிறது கண்கள் இருட்டாகின்றன,Neurology,F,headache with visual symptoms
+168,தலை ஒரு பக்கம் ரொம்ப வலிக்குது கண்ணே தெரியல,Neurology,I,severe migraine
+169,கை மரத்துடுது ஊசி குத்துது மாதிரி,Neurology,I,hand numbness and tingling
+170,தலை சுத்துது நிக்கவே முடியல சுவத்த பிடிக்கணும்,Neurology,I,severe vertigo
+171,வலிப்பு வந்திருச்சு நேத்து டாக்டர் கிட்ட காட்டணும்,Neurology,I,seizure
+172,மறதி அதிகமாச்சு சொன்னது நினைவே இல்ல,Neurology,I,memory issues
+173,தலை வலிக்குது வெளிச்சம் பார்க்க முடியல,Neurology,I,migraine with light sensitivity
+174,கால் மரத்துடுது நடக்கும் போது தடுமாறுது,Neurology,I,leg numbness affecting walking
+175,migraine iruku one side head pain very severe,Neurology,C,migraine
+176,hands and legs numb ah feel aaguthu tingling iruku,Neurology,C,numbness
+177,dizziness iruku standing time fall aaguveno nu pom iruku,Neurology,C,vertigo with fear
+178,seizure came yesterday family members sonna,Neurology,C,seizure
+179,memory problem iruku forget panniten recently sonna visayangal,Neurology,C,memory loss
+180,headache iruku light pakum pothu worse aaguthu,Neurology,C,photophobic headache
+181,என் கண்களில் எரிச்சல் மற்றும் நீர் வடிகிறது,Ophthalmology,F,eye irritation and watering
+182,பார்வை மங்கலாக தெரிகிறது படிக்கும்போது சிரமம் உள்ளது,Ophthalmology,F,blurry vision while reading
+183,கண்கள் சிவந்திருக்கின்றன வலிக்கிறது,Ophthalmology,F,red painful eyes
+184,கண்ணில் ஏதோ விழுந்தது மாதிரி உணர்கிறேன் வலிக்கிறது,Ophthalmology,F,foreign body sensation
+185,இரவில் வாகனம் ஓட்டும்போது ஒளி மிகவும் கஷ்டமாக இருக்கிறது,Ophthalmology,F,night glare while driving
+186,கண் அருகில் வீக்கம் மற்றும் சீழ் வடிகிறது,Ophthalmology,F,eye swelling with discharge
+187,கண்ணாடி மாற்றணும் என்று நினைக்கிறேன் பார்வை முன்பைவிட குறைந்திருக்கிறது,Ophthalmology,F,vision deterioration
+188,கண் எரியுது நீரு வடியுது,Ophthalmology,I,eye irritation
+189,பார்வை மங்குது படிக்கவே முடியல,Ophthalmology,I,blurry vision
+190,கண் சிவக்குது வலிக்குது,Ophthalmology,I,red eye with pain
+191,கண்ணுல ஏதோ விழுந்திருக்கு எடுக்கவே முடியல,Ophthalmology,I,foreign body in eye
+192,இரவுல ஓட்டும்போது light ல கண் கூசுது,Ophthalmology,I,night driving difficulty
+193,கண் வீங்கிருக்கு சீழ் வருது காலையில அதிகமா ஒட்டிக்கிட்டு இருக்கு,Ophthalmology,I,eye discharge
+194,specs மாத்தணும் பார்வை மங்குது புது number வேணும்,Ophthalmology,I,needs new glasses
+195,eye burning iruku watering also iruku,Ophthalmology,C,eye irritation
+196,vision blurry ah iruku reading time kastam,Ophthalmology,C,blurry vision
+197,eyes red ah iruku pain also iruku,Ophthalmology,C,red painful eyes
+198,something fell in eye pain iruku remove pannave mudiyala,Ophthalmology,C,foreign body
+199,night driving time light glare problem iruku,Ophthalmology,C,night glare
+200,specs change pannanum vision reduced ah iruku,Ophthalmology,C,vision change
