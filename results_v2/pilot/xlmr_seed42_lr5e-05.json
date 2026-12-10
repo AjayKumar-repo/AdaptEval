@@ -1,0 +1,39 @@
+{
+ "model": "xlmr",
+ "seed": 42,
+ "lr": 5e-05,
+ "params": 278051338,
+ "best_val_loss": 0.00020900687377434224,
+ "val_history": [
+  {
+   "epoch": 1.0,
+   "eval_loss": 0.03651883825659752,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 2.0,
+   "eval_loss": 0.0010304006282240152,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 3.0,
+   "eval_loss": 0.0005286745727062225,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 4.0,
+   "eval_loss": 0.00034844124456867576,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 5.0,
+   "eval_loss": 0.00025820668088272214,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 6.0,
+   "eval_loss": 0.00020900687377434224,
+   "eval_f1_macro": 1.0
+  }
+ ]
+}

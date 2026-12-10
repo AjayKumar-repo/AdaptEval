@@ -5444,5 +5444,2707 @@
       "symptom_a": "கண் சிவப்பு",
       "symptom_b": "கண்ணில் அரிப்பு"
     }
+  ],
+  "MFT_NEGATION_CONTRAST": [
+    {
+      "text": "காய்ச்சல் இல்லை, ஆனால் முழங்கால் வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 0,
+      "symptom_ta": "முழங்கால் வலி",
+      "negated_symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "முழங்கால் வலி இருக்கிறது, ஆனால் காய்ச்சல் இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 0,
+      "symptom_ta": "முழங்கால் வலி",
+      "negated_symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "முழங்கால் வலி இல்லை, ஆனால் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 0,
+      "symptom_ta": "காய்ச்சல்",
+      "negated_symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "காய்ச்சல் இருக்கிறது, ஆனால் முழங்கால் வலி இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 0,
+      "symptom_ta": "காய்ச்சல்",
+      "negated_symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "காது கேளாமை இல்லை, ஆனால் மலச்சிக்கல் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 1,
+      "symptom_ta": "மலச்சிக்கல்",
+      "negated_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "மலச்சிக்கல் இருக்கிறது, ஆனால் காது கேளாமை இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 1,
+      "symptom_ta": "மலச்சிக்கல்",
+      "negated_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "மலச்சிக்கல் இல்லை, ஆனால் காது கேளாமை இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 1,
+      "symptom_ta": "காது கேளாமை",
+      "negated_symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "காது கேளாமை இருக்கிறது, ஆனால் மலச்சிக்கல் இல்லை.",
+      "department": "ENT",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 1,
+      "symptom_ta": "காது கேளாமை",
+      "negated_symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "மார்பு வலி இல்லை, ஆனால் மூக்கடைப்பு இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 2,
+      "symptom_ta": "மூக்கடைப்பு",
+      "negated_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "மூக்கடைப்பு இருக்கிறது, ஆனால் மார்பு வலி இல்லை.",
+      "department": "ENT",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 2,
+      "symptom_ta": "மூக்கடைப்பு",
+      "negated_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "மூக்கடைப்பு இல்லை, ஆனால் மார்பு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 2,
+      "symptom_ta": "மார்பு வலி",
+      "negated_symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "மார்பு வலி இருக்கிறது, ஆனால் மூக்கடைப்பு இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 2,
+      "symptom_ta": "மார்பு வலி",
+      "negated_symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "ஒழுங்கற்ற மாதவிடாய் இல்லை, ஆனால் கண்ணில் அரிப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 3,
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "negated_symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "கண்ணில் அரிப்பு இருக்கிறது, ஆனால் ஒழுங்கற்ற மாதவிடாய் இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 3,
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "negated_symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "கண்ணில் அரிப்பு இல்லை, ஆனால் ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 3,
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "negated_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "ஒழுங்கற்ற மாதவிடாய் இருக்கிறது, ஆனால் கண்ணில் அரிப்பு இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 3,
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "negated_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "குழந்தைக்கு இருமல் இல்லை, ஆனால் மங்கலான பார்வை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Pediatrics",
+      "order": "neg_first",
+      "group": 4,
+      "symptom_ta": "மங்கலான பார்வை",
+      "negated_symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "மங்கலான பார்வை இருக்கிறது, ஆனால் குழந்தைக்கு இருமல் இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Pediatrics",
+      "order": "pos_first",
+      "group": 4,
+      "symptom_ta": "மங்கலான பார்வை",
+      "negated_symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "மங்கலான பார்வை இல்லை, ஆனால் குழந்தைக்கு இருமல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 4,
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "negated_symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "குழந்தைக்கு இருமல் இருக்கிறது, ஆனால் மங்கலான பார்வை இல்லை.",
+      "department": "Pediatrics",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 4,
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "negated_symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "உடல் வலி இல்லை, ஆனால் காது வலி இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 5,
+      "symptom_ta": "காது வலி",
+      "negated_symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "காது வலி இருக்கிறது, ஆனால் உடல் வலி இல்லை.",
+      "department": "ENT",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 5,
+      "symptom_ta": "காது வலி",
+      "negated_symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "காது வலி இல்லை, ஆனால் உடல் வலி இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 5,
+      "symptom_ta": "உடல் வலி",
+      "negated_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "உடல் வலி இருக்கிறது, ஆனால் காது வலி இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 5,
+      "symptom_ta": "உடல் வலி",
+      "negated_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "மூட்டு வலி இல்லை, ஆனால் குரல் கம்மல் இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 6,
+      "symptom_ta": "குரல் கம்மல்",
+      "negated_symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "குரல் கம்மல் இருக்கிறது, ஆனால் மூட்டு வலி இல்லை.",
+      "department": "ENT",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 6,
+      "symptom_ta": "குரல் கம்மல்",
+      "negated_symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "குரல் கம்மல் இல்லை, ஆனால் மூட்டு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 6,
+      "symptom_ta": "மூட்டு வலி",
+      "negated_symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "மூட்டு வலி இருக்கிறது, ஆனால் குரல் கம்மல் இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 6,
+      "symptom_ta": "மூட்டு வலி",
+      "negated_symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "தோல் அரிப்பு இல்லை, ஆனால் தலைவலி இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 7,
+      "symptom_ta": "தலைவலி",
+      "negated_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "தலைவலி இருக்கிறது, ஆனால் தோல் அரிப்பு இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 7,
+      "symptom_ta": "தலைவலி",
+      "negated_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "தலைவலி இல்லை, ஆனால் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 7,
+      "symptom_ta": "தோல் அரிப்பு",
+      "negated_symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "தோல் அரிப்பு இருக்கிறது, ஆனால் தலைவலி இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 7,
+      "symptom_ta": "தோல் அரிப்பு",
+      "negated_symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "தொண்டை வலி இல்லை, ஆனால் உணர்வின்மை இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 8,
+      "symptom_ta": "உணர்வின்மை",
+      "negated_symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "உணர்வின்மை இருக்கிறது, ஆனால் தொண்டை வலி இல்லை.",
+      "department": "Neurology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 8,
+      "symptom_ta": "உணர்வின்மை",
+      "negated_symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "உணர்வின்மை இல்லை, ஆனால் தொண்டை வலி இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 8,
+      "symptom_ta": "தொண்டை வலி",
+      "negated_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "தொண்டை வலி இருக்கிறது, ஆனால் உணர்வின்மை இல்லை.",
+      "department": "ENT",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 8,
+      "symptom_ta": "தொண்டை வலி",
+      "negated_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் இல்லை, ஆனால் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 9,
+      "symptom_ta": "அரிப்பு",
+      "negated_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "அரிப்பு இருக்கிறது, ஆனால் மார்பு பகுதியில் அழுத்தம் இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 9,
+      "symptom_ta": "அரிப்பு",
+      "negated_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "அரிப்பு இல்லை, ஆனால் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 9,
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "negated_symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் இருக்கிறது, ஆனால் அரிப்பு இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 9,
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "negated_symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் இல்லை, ஆனால் எலும்பு முறிவு இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 10,
+      "symptom_ta": "எலும்பு முறிவு",
+      "negated_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "எலும்பு முறிவு இருக்கிறது, ஆனால் உயர் இரத்த அழுத்தம் இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 10,
+      "symptom_ta": "எலும்பு முறிவு",
+      "negated_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "எலும்பு முறிவு இல்லை, ஆனால் உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 10,
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "negated_symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் இருக்கிறது, ஆனால் எலும்பு முறிவு இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 10,
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "negated_symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "அமிலத்தன்மை இல்லை, ஆனால் வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 11,
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "negated_symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "வயிற்றில் கீழ்வயிறு வலி இருக்கிறது, ஆனால் அமிலத்தன்மை இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 11,
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "negated_symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "வயிற்றில் கீழ்வயிறு வலி இல்லை, ஆனால் அமிலத்தன்மை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 11,
+      "symptom_ta": "அமிலத்தன்மை",
+      "negated_symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "அமிலத்தன்மை இருக்கிறது, ஆனால் வயிற்றில் கீழ்வயிறு வலி இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 11,
+      "symptom_ta": "அமிலத்தன்மை",
+      "negated_symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "வாந்தி இல்லை, ஆனால் மாதவிடாய் வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 12,
+      "symptom_ta": "மாதவிடாய் வலி",
+      "negated_symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "மாதவிடாய் வலி இருக்கிறது, ஆனால் வாந்தி இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 12,
+      "symptom_ta": "மாதவிடாய் வலி",
+      "negated_symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "மாதவிடாய் வலி இல்லை, ஆனால் வாந்தி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 12,
+      "symptom_ta": "வாந்தி",
+      "negated_symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "வாந்தி இருக்கிறது, ஆனால் மாதவிடாய் வலி இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 12,
+      "symptom_ta": "வாந்தி",
+      "negated_symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "சளி இல்லை, ஆனால் இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 13,
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "negated_symptom_ta": "சளி"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது, ஆனால் சளி இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 13,
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "negated_symptom_ta": "சளி"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு இல்லை, ஆனால் சளி இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 13,
+      "symptom_ta": "சளி",
+      "negated_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "சளி இருக்கிறது, ஆனால் இதயத் துடிப்பு அதிகரிப்பு இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 13,
+      "symptom_ta": "சளி",
+      "negated_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "தோல் வறட்சி இல்லை, ஆனால் வலிப்பு இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 14,
+      "symptom_ta": "வலிப்பு",
+      "negated_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "வலிப்பு இருக்கிறது, ஆனால் தோல் வறட்சி இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 14,
+      "symptom_ta": "வலிப்பு",
+      "negated_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "வலிப்பு இல்லை, ஆனால் தோல் வறட்சி இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 14,
+      "symptom_ta": "தோல் வறட்சி",
+      "negated_symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "தோல் வறட்சி இருக்கிறது, ஆனால் வலிப்பு இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 14,
+      "symptom_ta": "தோல் வறட்சி",
+      "negated_symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "மூச்சுத் திணறல் இல்லை, ஆனால் கண் வலி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 15,
+      "symptom_ta": "கண் வலி",
+      "negated_symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "கண் வலி இருக்கிறது, ஆனால் மூச்சுத் திணறல் இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 15,
+      "symptom_ta": "கண் வலி",
+      "negated_symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "கண் வலி இல்லை, ஆனால் மூச்சுத் திணறல் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 15,
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "negated_symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "மூச்சுத் திணறல் இருக்கிறது, ஆனால் கண் வலி இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 15,
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "negated_symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "ஒவ்வாமை இல்லை, ஆனால் தலைச்சுற்றல் இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 16,
+      "symptom_ta": "தலைச்சுற்றல்",
+      "negated_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "தலைச்சுற்றல் இருக்கிறது, ஆனால் ஒவ்வாமை இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 16,
+      "symptom_ta": "தலைச்சுற்றல்",
+      "negated_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "தலைச்சுற்றல் இல்லை, ஆனால் ஒவ்வாமை இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 16,
+      "symptom_ta": "ஒவ்வாமை",
+      "negated_symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "ஒவ்வாமை இருக்கிறது, ஆனால் தலைச்சுற்றல் இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 16,
+      "symptom_ta": "ஒவ்வாமை",
+      "negated_symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "குழந்தைக்கு காய்ச்சல் இல்லை, ஆனால் நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Pediatrics",
+      "order": "neg_first",
+      "group": 17,
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "negated_symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "நினைவாற்றல் குறைபாடு இருக்கிறது, ஆனால் குழந்தைக்கு காய்ச்சல் இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Pediatrics",
+      "order": "pos_first",
+      "group": 17,
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "negated_symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "நினைவாற்றல் குறைபாடு இல்லை, ஆனால் குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 17,
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "negated_symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "குழந்தைக்கு காய்ச்சல் இருக்கிறது, ஆனால் நினைவாற்றல் குறைபாடு இல்லை.",
+      "department": "Pediatrics",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 17,
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "negated_symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "சோர்வு இல்லை, ஆனால் வயிற்று வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 18,
+      "symptom_ta": "வயிற்று வலி",
+      "negated_symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "வயிற்று வலி இருக்கிறது, ஆனால் சோர்வு இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 18,
+      "symptom_ta": "வயிற்று வலி",
+      "negated_symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "வயிற்று வலி இல்லை, ஆனால் சோர்வு இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 18,
+      "symptom_ta": "சோர்வு",
+      "negated_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "சோர்வு இருக்கிறது, ஆனால் வயிற்று வலி இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 18,
+      "symptom_ta": "சோர்வு",
+      "negated_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "குளிர் காய்ச்சல் இல்லை, ஆனால் கண் சிவப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 19,
+      "symptom_ta": "கண் சிவப்பு",
+      "negated_symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "கண் சிவப்பு இருக்கிறது, ஆனால் குளிர் காய்ச்சல் இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 19,
+      "symptom_ta": "கண் சிவப்பு",
+      "negated_symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "கண் சிவப்பு இல்லை, ஆனால் குளிர் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 19,
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "negated_symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "குளிர் காய்ச்சல் இருக்கிறது, ஆனால் கண் சிவப்பு இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 19,
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "negated_symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "முதுகு வலி இல்லை, ஆனால் வயிற்றுப்போக்கு இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 20,
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "negated_symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "வயிற்றுப்போக்கு இருக்கிறது, ஆனால் முதுகு வலி இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 20,
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "negated_symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "வயிற்றுப்போக்கு இல்லை, ஆனால் முதுகு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 20,
+      "symptom_ta": "முதுகு வலி",
+      "negated_symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "முதுகு வலி இருக்கிறது, ஆனால் வயிற்றுப்போக்கு இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 20,
+      "symptom_ta": "முதுகு வலி",
+      "negated_symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "தும்மல் இல்லை, ஆனால் தோள்பட்டை வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 21,
+      "symptom_ta": "தோள்பட்டை வலி",
+      "negated_symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "தோள்பட்டை வலி இருக்கிறது, ஆனால் தும்மல் இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 21,
+      "symptom_ta": "தோள்பட்டை வலி",
+      "negated_symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "தோள்பட்டை வலி இல்லை, ஆனால் தும்மல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 21,
+      "symptom_ta": "தும்மல்",
+      "negated_symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "தும்மல் இருக்கிறது, ஆனால் தோள்பட்டை வலி இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 21,
+      "symptom_ta": "தும்மல்",
+      "negated_symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "முகப்பரு இல்லை, ஆனால் குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "department": "Pediatrics",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 22,
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "negated_symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "குழந்தைக்கு வயிற்று வலி இருக்கிறது, ஆனால் முகப்பரு இல்லை.",
+      "department": "Pediatrics",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 22,
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "negated_symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "குழந்தைக்கு வயிற்று வலி இல்லை, ஆனால் முகப்பரு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Pediatrics",
+      "order": "neg_first",
+      "group": 22,
+      "symptom_ta": "முகப்பரு",
+      "negated_symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "முகப்பரு இருக்கிறது, ஆனால் குழந்தைக்கு வயிற்று வலி இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Pediatrics",
+      "order": "pos_first",
+      "group": 22,
+      "symptom_ta": "முகப்பரு",
+      "negated_symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "மூக்கடைப்பு இல்லை, ஆனால் மாதவிடாய் வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 23,
+      "symptom_ta": "மாதவிடாய் வலி",
+      "negated_symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "மாதவிடாய் வலி இருக்கிறது, ஆனால் மூக்கடைப்பு இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 23,
+      "symptom_ta": "மாதவிடாய் வலி",
+      "negated_symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "மாதவிடாய் வலி இல்லை, ஆனால் மூக்கடைப்பு இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 23,
+      "symptom_ta": "மூக்கடைப்பு",
+      "negated_symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "மூக்கடைப்பு இருக்கிறது, ஆனால் மாதவிடாய் வலி இல்லை.",
+      "department": "ENT",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 23,
+      "symptom_ta": "மூக்கடைப்பு",
+      "negated_symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "மலச்சிக்கல் இல்லை, ஆனால் கண் வலி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 24,
+      "symptom_ta": "கண் வலி",
+      "negated_symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "கண் வலி இருக்கிறது, ஆனால் மலச்சிக்கல் இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 24,
+      "symptom_ta": "கண் வலி",
+      "negated_symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "கண் வலி இல்லை, ஆனால் மலச்சிக்கல் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 24,
+      "symptom_ta": "மலச்சிக்கல்",
+      "negated_symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "மலச்சிக்கல் இருக்கிறது, ஆனால் கண் வலி இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 24,
+      "symptom_ta": "மலச்சிக்கல்",
+      "negated_symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "மார்பு வலி இல்லை, ஆனால் வயிற்றுப்போக்கு இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 25,
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "negated_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "வயிற்றுப்போக்கு இருக்கிறது, ஆனால் மார்பு வலி இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 25,
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "negated_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "வயிற்றுப்போக்கு இல்லை, ஆனால் மார்பு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 25,
+      "symptom_ta": "மார்பு வலி",
+      "negated_symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "மார்பு வலி இருக்கிறது, ஆனால் வயிற்றுப்போக்கு இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 25,
+      "symptom_ta": "மார்பு வலி",
+      "negated_symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "முழங்கால் வலி இல்லை, ஆனால் தலைச்சுற்றல் இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 26,
+      "symptom_ta": "தலைச்சுற்றல்",
+      "negated_symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "தலைச்சுற்றல் இருக்கிறது, ஆனால் முழங்கால் வலி இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 26,
+      "symptom_ta": "தலைச்சுற்றல்",
+      "negated_symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "தலைச்சுற்றல் இல்லை, ஆனால் முழங்கால் வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 26,
+      "symptom_ta": "முழங்கால் வலி",
+      "negated_symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "முழங்கால் வலி இருக்கிறது, ஆனால் தலைச்சுற்றல் இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 26,
+      "symptom_ta": "முழங்கால் வலி",
+      "negated_symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் இல்லை, ஆனால் தலைவலி இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 27,
+      "symptom_ta": "தலைவலி",
+      "negated_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "தலைவலி இருக்கிறது, ஆனால் உயர் இரத்த அழுத்தம் இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 27,
+      "symptom_ta": "தலைவலி",
+      "negated_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "தலைவலி இல்லை, ஆனால் உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 27,
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "negated_symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் இருக்கிறது, ஆனால் தலைவலி இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 27,
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "negated_symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "குழந்தைக்கு இருமல் இல்லை, ஆனால் உணர்வின்மை இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Pediatrics",
+      "order": "neg_first",
+      "group": 28,
+      "symptom_ta": "உணர்வின்மை",
+      "negated_symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "உணர்வின்மை இருக்கிறது, ஆனால் குழந்தைக்கு இருமல் இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Pediatrics",
+      "order": "pos_first",
+      "group": 28,
+      "symptom_ta": "உணர்வின்மை",
+      "negated_symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "உணர்வின்மை இல்லை, ஆனால் குழந்தைக்கு இருமல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 28,
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "negated_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "குழந்தைக்கு இருமல் இருக்கிறது, ஆனால் உணர்வின்மை இல்லை.",
+      "department": "Pediatrics",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 28,
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "negated_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "காய்ச்சல் இல்லை, ஆனால் மங்கலான பார்வை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 29,
+      "symptom_ta": "மங்கலான பார்வை",
+      "negated_symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "மங்கலான பார்வை இருக்கிறது, ஆனால் காய்ச்சல் இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 29,
+      "symptom_ta": "மங்கலான பார்வை",
+      "negated_symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "மங்கலான பார்வை இல்லை, ஆனால் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 29,
+      "symptom_ta": "காய்ச்சல்",
+      "negated_symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "காய்ச்சல் இருக்கிறது, ஆனால் மங்கலான பார்வை இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 29,
+      "symptom_ta": "காய்ச்சல்",
+      "negated_symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு இல்லை, ஆனால் வயிற்று வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 30,
+      "symptom_ta": "வயிற்று வலி",
+      "negated_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "வயிற்று வலி இருக்கிறது, ஆனால் இதயத் துடிப்பு அதிகரிப்பு இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 30,
+      "symptom_ta": "வயிற்று வலி",
+      "negated_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "வயிற்று வலி இல்லை, ஆனால் இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 30,
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "negated_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது, ஆனால் வயிற்று வலி இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 30,
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "negated_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "உடல் வலி இல்லை, ஆனால் குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 31,
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "negated_symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "குழந்தைக்கு காய்ச்சல் இருக்கிறது, ஆனால் உடல் வலி இல்லை.",
+      "department": "Pediatrics",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 31,
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "negated_symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "குழந்தைக்கு காய்ச்சல் இல்லை, ஆனால் உடல் வலி இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Pediatrics",
+      "order": "neg_first",
+      "group": 31,
+      "symptom_ta": "உடல் வலி",
+      "negated_symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "உடல் வலி இருக்கிறது, ஆனால் குழந்தைக்கு காய்ச்சல் இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Pediatrics",
+      "order": "pos_first",
+      "group": 31,
+      "symptom_ta": "உடல் வலி",
+      "negated_symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் இல்லை, ஆனால் அமிலத்தன்மை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 32,
+      "symptom_ta": "அமிலத்தன்மை",
+      "negated_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "அமிலத்தன்மை இருக்கிறது, ஆனால் மார்பு பகுதியில் அழுத்தம் இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 32,
+      "symptom_ta": "அமிலத்தன்மை",
+      "negated_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "அமிலத்தன்மை இல்லை, ஆனால் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 32,
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "negated_symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் இருக்கிறது, ஆனால் அமிலத்தன்மை இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 32,
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "negated_symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "முதுகு வலி இல்லை, ஆனால் தொண்டை வலி இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 33,
+      "symptom_ta": "தொண்டை வலி",
+      "negated_symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "தொண்டை வலி இருக்கிறது, ஆனால் முதுகு வலி இல்லை.",
+      "department": "ENT",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 33,
+      "symptom_ta": "தொண்டை வலி",
+      "negated_symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "தொண்டை வலி இல்லை, ஆனால் முதுகு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 33,
+      "symptom_ta": "முதுகு வலி",
+      "negated_symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "முதுகு வலி இருக்கிறது, ஆனால் தொண்டை வலி இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 33,
+      "symptom_ta": "முதுகு வலி",
+      "negated_symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "மூச்சுத் திணறல் இல்லை, ஆனால் கண்ணில் அரிப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 34,
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "negated_symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "கண்ணில் அரிப்பு இருக்கிறது, ஆனால் மூச்சுத் திணறல் இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 34,
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "negated_symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "கண்ணில் அரிப்பு இல்லை, ஆனால் மூச்சுத் திணறல் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 34,
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "negated_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "மூச்சுத் திணறல் இருக்கிறது, ஆனால் கண்ணில் அரிப்பு இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 34,
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "negated_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "மூட்டு வலி இல்லை, ஆனால் வாந்தி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 35,
+      "symptom_ta": "வாந்தி",
+      "negated_symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "வாந்தி இருக்கிறது, ஆனால் மூட்டு வலி இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 35,
+      "symptom_ta": "வாந்தி",
+      "negated_symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "வாந்தி இல்லை, ஆனால் மூட்டு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 35,
+      "symptom_ta": "மூட்டு வலி",
+      "negated_symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "மூட்டு வலி இருக்கிறது, ஆனால் வாந்தி இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 35,
+      "symptom_ta": "மூட்டு வலி",
+      "negated_symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "காது வலி இல்லை, ஆனால் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 36,
+      "symptom_ta": "தோல் அரிப்பு",
+      "negated_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "தோல் அரிப்பு இருக்கிறது, ஆனால் காது வலி இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 36,
+      "symptom_ta": "தோல் அரிப்பு",
+      "negated_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "தோல் அரிப்பு இல்லை, ஆனால் காது வலி இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 36,
+      "symptom_ta": "காது வலி",
+      "negated_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "காது வலி இருக்கிறது, ஆனால் தோல் அரிப்பு இல்லை.",
+      "department": "ENT",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 36,
+      "symptom_ta": "காது வலி",
+      "negated_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "குளிர் காய்ச்சல் இல்லை, ஆனால் காது கேளாமை இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 37,
+      "symptom_ta": "காது கேளாமை",
+      "negated_symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "காது கேளாமை இருக்கிறது, ஆனால் குளிர் காய்ச்சல் இல்லை.",
+      "department": "ENT",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 37,
+      "symptom_ta": "காது கேளாமை",
+      "negated_symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "காது கேளாமை இல்லை, ஆனால் குளிர் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 37,
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "negated_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "குளிர் காய்ச்சல் இருக்கிறது, ஆனால் காது கேளாமை இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 37,
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "negated_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "எலும்பு முறிவு இல்லை, ஆனால் ஒவ்வாமை இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 38,
+      "symptom_ta": "ஒவ்வாமை",
+      "negated_symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "ஒவ்வாமை இருக்கிறது, ஆனால் எலும்பு முறிவு இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 38,
+      "symptom_ta": "ஒவ்வாமை",
+      "negated_symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "ஒவ்வாமை இல்லை, ஆனால் எலும்பு முறிவு இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 38,
+      "symptom_ta": "எலும்பு முறிவு",
+      "negated_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "எலும்பு முறிவு இருக்கிறது, ஆனால் ஒவ்வாமை இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 38,
+      "symptom_ta": "எலும்பு முறிவு",
+      "negated_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "அரிப்பு இல்லை, ஆனால் குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "department": "Pediatrics",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 39,
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "negated_symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "குழந்தைக்கு வயிற்று வலி இருக்கிறது, ஆனால் அரிப்பு இல்லை.",
+      "department": "Pediatrics",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 39,
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "negated_symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "குழந்தைக்கு வயிற்று வலி இல்லை, ஆனால் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Pediatrics",
+      "order": "neg_first",
+      "group": 39,
+      "symptom_ta": "அரிப்பு",
+      "negated_symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "அரிப்பு இருக்கிறது, ஆனால் குழந்தைக்கு வயிற்று வலி இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Pediatrics",
+      "order": "pos_first",
+      "group": 39,
+      "symptom_ta": "அரிப்பு",
+      "negated_symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "குரல் கம்மல் இல்லை, ஆனால் ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 40,
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "negated_symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "ஒழுங்கற்ற மாதவிடாய் இருக்கிறது, ஆனால் குரல் கம்மல் இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 40,
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "negated_symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "ஒழுங்கற்ற மாதவிடாய் இல்லை, ஆனால் குரல் கம்மல் இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 40,
+      "symptom_ta": "குரல் கம்மல்",
+      "negated_symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "குரல் கம்மல் இருக்கிறது, ஆனால் ஒழுங்கற்ற மாதவிடாய் இல்லை.",
+      "department": "ENT",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 40,
+      "symptom_ta": "குரல் கம்மல்",
+      "negated_symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "தோள்பட்டை வலி இல்லை, ஆனால் முகப்பரு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 41,
+      "symptom_ta": "முகப்பரு",
+      "negated_symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "முகப்பரு இருக்கிறது, ஆனால் தோள்பட்டை வலி இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 41,
+      "symptom_ta": "முகப்பரு",
+      "negated_symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "முகப்பரு இல்லை, ஆனால் தோள்பட்டை வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 41,
+      "symptom_ta": "தோள்பட்டை வலி",
+      "negated_symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "தோள்பட்டை வலி இருக்கிறது, ஆனால் முகப்பரு இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 41,
+      "symptom_ta": "தோள்பட்டை வலி",
+      "negated_symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "சளி இல்லை, ஆனால் வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 42,
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "negated_symptom_ta": "சளி"
+    },
+    {
+      "text": "வயிற்றில் கீழ்வயிறு வலி இருக்கிறது, ஆனால் சளி இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 42,
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "negated_symptom_ta": "சளி"
+    },
+    {
+      "text": "வயிற்றில் கீழ்வயிறு வலி இல்லை, ஆனால் சளி இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 42,
+      "symptom_ta": "சளி",
+      "negated_symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "சளி இருக்கிறது, ஆனால் வயிற்றில் கீழ்வயிறு வலி இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 42,
+      "symptom_ta": "சளி",
+      "negated_symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "தும்மல் இல்லை, ஆனால் தோல் வறட்சி இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 43,
+      "symptom_ta": "தோல் வறட்சி",
+      "negated_symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "தோல் வறட்சி இருக்கிறது, ஆனால் தும்மல் இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 43,
+      "symptom_ta": "தோல் வறட்சி",
+      "negated_symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "தோல் வறட்சி இல்லை, ஆனால் தும்மல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 43,
+      "symptom_ta": "தும்மல்",
+      "negated_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "தும்மல் இருக்கிறது, ஆனால் தோல் வறட்சி இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 43,
+      "symptom_ta": "தும்மல்",
+      "negated_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "வலிப்பு இல்லை, ஆனால் கண் சிவப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 44,
+      "symptom_ta": "கண் சிவப்பு",
+      "negated_symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "கண் சிவப்பு இருக்கிறது, ஆனால் வலிப்பு இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 44,
+      "symptom_ta": "கண் சிவப்பு",
+      "negated_symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "கண் சிவப்பு இல்லை, ஆனால் வலிப்பு இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 44,
+      "symptom_ta": "வலிப்பு",
+      "negated_symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "வலிப்பு இருக்கிறது, ஆனால் கண் சிவப்பு இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 44,
+      "symptom_ta": "வலிப்பு",
+      "negated_symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "சோர்வு இல்லை, ஆனால் நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 45,
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "negated_symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "நினைவாற்றல் குறைபாடு இருக்கிறது, ஆனால் சோர்வு இல்லை.",
+      "department": "Neurology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 45,
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "negated_symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "நினைவாற்றல் குறைபாடு இல்லை, ஆனால் சோர்வு இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 45,
+      "symptom_ta": "சோர்வு",
+      "negated_symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "சோர்வு இருக்கிறது, ஆனால் நினைவாற்றல் குறைபாடு இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 45,
+      "symptom_ta": "சோர்வு",
+      "negated_symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "மலச்சிக்கல் இல்லை, ஆனால் வலிப்பு இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 46,
+      "symptom_ta": "வலிப்பு",
+      "negated_symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "வலிப்பு இருக்கிறது, ஆனால் மலச்சிக்கல் இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 46,
+      "symptom_ta": "வலிப்பு",
+      "negated_symptom_ta": "மலச்சிக்கல்"
+    },
+    {
+      "text": "வலிப்பு இல்லை, ஆனால் மலச்சிக்கல் இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 46,
+      "symptom_ta": "மலச்சிக்கல்",
+      "negated_symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "மலச்சிக்கல் இருக்கிறது, ஆனால் வலிப்பு இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 46,
+      "symptom_ta": "மலச்சிக்கல்",
+      "negated_symptom_ta": "வலிப்பு"
+    },
+    {
+      "text": "தோள்பட்டை வலி இல்லை, ஆனால் தலைவலி இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 47,
+      "symptom_ta": "தலைவலி",
+      "negated_symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "தலைவலி இருக்கிறது, ஆனால் தோள்பட்டை வலி இல்லை.",
+      "department": "Neurology",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 47,
+      "symptom_ta": "தலைவலி",
+      "negated_symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "தலைவலி இல்லை, ஆனால் தோள்பட்டை வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 47,
+      "symptom_ta": "தோள்பட்டை வலி",
+      "negated_symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "தோள்பட்டை வலி இருக்கிறது, ஆனால் தலைவலி இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 47,
+      "symptom_ta": "தோள்பட்டை வலி",
+      "negated_symptom_ta": "தலைவலி"
+    },
+    {
+      "text": "மூக்கடைப்பு இல்லை, ஆனால் தோல் வறட்சி இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 48,
+      "symptom_ta": "தோல் வறட்சி",
+      "negated_symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "தோல் வறட்சி இருக்கிறது, ஆனால் மூக்கடைப்பு இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 48,
+      "symptom_ta": "தோல் வறட்சி",
+      "negated_symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "தோல் வறட்சி இல்லை, ஆனால் மூக்கடைப்பு இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 48,
+      "symptom_ta": "மூக்கடைப்பு",
+      "negated_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "மூக்கடைப்பு இருக்கிறது, ஆனால் தோல் வறட்சி இல்லை.",
+      "department": "ENT",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 48,
+      "symptom_ta": "மூக்கடைப்பு",
+      "negated_symptom_ta": "தோல் வறட்சி"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் இல்லை, ஆனால் ஒவ்வாமை இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 49,
+      "symptom_ta": "ஒவ்வாமை",
+      "negated_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "ஒவ்வாமை இருக்கிறது, ஆனால் உயர் இரத்த அழுத்தம் இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 49,
+      "symptom_ta": "ஒவ்வாமை",
+      "negated_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "ஒவ்வாமை இல்லை, ஆனால் உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 49,
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "negated_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் இருக்கிறது, ஆனால் ஒவ்வாமை இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 49,
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "negated_symptom_ta": "ஒவ்வாமை"
+    },
+    {
+      "text": "ஒழுங்கற்ற மாதவிடாய் இல்லை, ஆனால் கண் வலி இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 50,
+      "symptom_ta": "கண் வலி",
+      "negated_symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "கண் வலி இருக்கிறது, ஆனால் ஒழுங்கற்ற மாதவிடாய் இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 50,
+      "symptom_ta": "கண் வலி",
+      "negated_symptom_ta": "ஒழுங்கற்ற மாதவிடாய்"
+    },
+    {
+      "text": "கண் வலி இல்லை, ஆனால் ஒழுங்கற்ற மாதவிடாய் இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 50,
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "negated_symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "ஒழுங்கற்ற மாதவிடாய் இருக்கிறது, ஆனால் கண் வலி இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 50,
+      "symptom_ta": "ஒழுங்கற்ற மாதவிடாய்",
+      "negated_symptom_ta": "கண் வலி"
+    },
+    {
+      "text": "குரல் கம்மல் இல்லை, ஆனால் மாதவிடாய் வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 51,
+      "symptom_ta": "மாதவிடாய் வலி",
+      "negated_symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "மாதவிடாய் வலி இருக்கிறது, ஆனால் குரல் கம்மல் இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 51,
+      "symptom_ta": "மாதவிடாய் வலி",
+      "negated_symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "மாதவிடாய் வலி இல்லை, ஆனால் குரல் கம்மல் இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 51,
+      "symptom_ta": "குரல் கம்மல்",
+      "negated_symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "குரல் கம்மல் இருக்கிறது, ஆனால் மாதவிடாய் வலி இல்லை.",
+      "department": "ENT",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 51,
+      "symptom_ta": "குரல் கம்மல்",
+      "negated_symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "காய்ச்சல் இல்லை, ஆனால் தலைச்சுற்றல் இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 52,
+      "symptom_ta": "தலைச்சுற்றல்",
+      "negated_symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "தலைச்சுற்றல் இருக்கிறது, ஆனால் காய்ச்சல் இல்லை.",
+      "department": "Neurology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 52,
+      "symptom_ta": "தலைச்சுற்றல்",
+      "negated_symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "தலைச்சுற்றல் இல்லை, ஆனால் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 52,
+      "symptom_ta": "காய்ச்சல்",
+      "negated_symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "காய்ச்சல் இருக்கிறது, ஆனால் தலைச்சுற்றல் இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 52,
+      "symptom_ta": "காய்ச்சல்",
+      "negated_symptom_ta": "தலைச்சுற்றல்"
+    },
+    {
+      "text": "மார்பு வலி இல்லை, ஆனால் தோல் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 53,
+      "symptom_ta": "தோல் அரிப்பு",
+      "negated_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "தோல் அரிப்பு இருக்கிறது, ஆனால் மார்பு வலி இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 53,
+      "symptom_ta": "தோல் அரிப்பு",
+      "negated_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "தோல் அரிப்பு இல்லை, ஆனால் மார்பு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 53,
+      "symptom_ta": "மார்பு வலி",
+      "negated_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "மார்பு வலி இருக்கிறது, ஆனால் தோல் அரிப்பு இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 53,
+      "symptom_ta": "மார்பு வலி",
+      "negated_symptom_ta": "தோல் அரிப்பு"
+    },
+    {
+      "text": "முழங்கால் வலி இல்லை, ஆனால் குழந்தைக்கு இருமல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 54,
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "negated_symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "குழந்தைக்கு இருமல் இருக்கிறது, ஆனால் முழங்கால் வலி இல்லை.",
+      "department": "Pediatrics",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 54,
+      "symptom_ta": "குழந்தைக்கு இருமல்",
+      "negated_symptom_ta": "முழங்கால் வலி"
+    },
+    {
+      "text": "குழந்தைக்கு இருமல் இல்லை, ஆனால் முழங்கால் வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Pediatrics",
+      "order": "neg_first",
+      "group": 54,
+      "symptom_ta": "முழங்கால் வலி",
+      "negated_symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "முழங்கால் வலி இருக்கிறது, ஆனால் குழந்தைக்கு இருமல் இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Pediatrics",
+      "order": "pos_first",
+      "group": 54,
+      "symptom_ta": "முழங்கால் வலி",
+      "negated_symptom_ta": "குழந்தைக்கு இருமல்"
+    },
+    {
+      "text": "முதுகு வலி இல்லை, ஆனால் வயிற்றில் கீழ்வயிறு வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 55,
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "negated_symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "வயிற்றில் கீழ்வயிறு வலி இருக்கிறது, ஆனால் முதுகு வலி இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 55,
+      "symptom_ta": "வயிற்றில் கீழ்வயிறு வலி",
+      "negated_symptom_ta": "முதுகு வலி"
+    },
+    {
+      "text": "வயிற்றில் கீழ்வயிறு வலி இல்லை, ஆனால் முதுகு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 55,
+      "symptom_ta": "முதுகு வலி",
+      "negated_symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "முதுகு வலி இருக்கிறது, ஆனால் வயிற்றில் கீழ்வயிறு வலி இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 55,
+      "symptom_ta": "முதுகு வலி",
+      "negated_symptom_ta": "வயிற்றில் கீழ்வயிறு வலி"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு இல்லை, ஆனால் அரிப்பு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 56,
+      "symptom_ta": "அரிப்பு",
+      "negated_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "அரிப்பு இருக்கிறது, ஆனால் இதயத் துடிப்பு அதிகரிப்பு இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 56,
+      "symptom_ta": "அரிப்பு",
+      "negated_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "அரிப்பு இல்லை, ஆனால் இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 56,
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "negated_symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது, ஆனால் அரிப்பு இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 56,
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "negated_symptom_ta": "அரிப்பு"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் இல்லை, ஆனால் குழந்தைக்கு வயிற்று வலி இருக்கிறது.",
+      "department": "Pediatrics",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 57,
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "negated_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "குழந்தைக்கு வயிற்று வலி இருக்கிறது, ஆனால் மார்பு பகுதியில் அழுத்தம் இல்லை.",
+      "department": "Pediatrics",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 57,
+      "symptom_ta": "குழந்தைக்கு வயிற்று வலி",
+      "negated_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "குழந்தைக்கு வயிற்று வலி இல்லை, ஆனால் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Pediatrics",
+      "order": "neg_first",
+      "group": 57,
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "negated_symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் இருக்கிறது, ஆனால் குழந்தைக்கு வயிற்று வலி இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Pediatrics",
+      "order": "pos_first",
+      "group": 57,
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "negated_symptom_ta": "குழந்தைக்கு வயிற்று வலி"
+    },
+    {
+      "text": "உடல் வலி இல்லை, ஆனால் நினைவாற்றல் குறைபாடு இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 58,
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "negated_symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "நினைவாற்றல் குறைபாடு இருக்கிறது, ஆனால் உடல் வலி இல்லை.",
+      "department": "Neurology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 58,
+      "symptom_ta": "நினைவாற்றல் குறைபாடு",
+      "negated_symptom_ta": "உடல் வலி"
+    },
+    {
+      "text": "நினைவாற்றல் குறைபாடு இல்லை, ஆனால் உடல் வலி இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 58,
+      "symptom_ta": "உடல் வலி",
+      "negated_symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "உடல் வலி இருக்கிறது, ஆனால் நினைவாற்றல் குறைபாடு இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 58,
+      "symptom_ta": "உடல் வலி",
+      "negated_symptom_ta": "நினைவாற்றல் குறைபாடு"
+    },
+    {
+      "text": "முகப்பரு இல்லை, ஆனால் அமிலத்தன்மை இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 59,
+      "symptom_ta": "அமிலத்தன்மை",
+      "negated_symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "அமிலத்தன்மை இருக்கிறது, ஆனால் முகப்பரு இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 59,
+      "symptom_ta": "அமிலத்தன்மை",
+      "negated_symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "அமிலத்தன்மை இல்லை, ஆனால் முகப்பரு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 59,
+      "symptom_ta": "முகப்பரு",
+      "negated_symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "முகப்பரு இருக்கிறது, ஆனால் அமிலத்தன்மை இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 59,
+      "symptom_ta": "முகப்பரு",
+      "negated_symptom_ta": "அமிலத்தன்மை"
+    },
+    {
+      "text": "காது கேளாமை இல்லை, ஆனால் உணர்வின்மை இருக்கிறது.",
+      "department": "Neurology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 60,
+      "symptom_ta": "உணர்வின்மை",
+      "negated_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "உணர்வின்மை இருக்கிறது, ஆனால் காது கேளாமை இல்லை.",
+      "department": "Neurology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 60,
+      "symptom_ta": "உணர்வின்மை",
+      "negated_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "உணர்வின்மை இல்லை, ஆனால் காது கேளாமை இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Neurology",
+      "order": "neg_first",
+      "group": 60,
+      "symptom_ta": "காது கேளாமை",
+      "negated_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "காது கேளாமை இருக்கிறது, ஆனால் உணர்வின்மை இல்லை.",
+      "department": "ENT",
+      "negated_department": "Neurology",
+      "order": "pos_first",
+      "group": 60,
+      "symptom_ta": "காது கேளாமை",
+      "negated_symptom_ta": "உணர்வின்மை"
+    },
+    {
+      "text": "எலும்பு முறிவு இல்லை, ஆனால் காது வலி இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 61,
+      "symptom_ta": "காது வலி",
+      "negated_symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "காது வலி இருக்கிறது, ஆனால் எலும்பு முறிவு இல்லை.",
+      "department": "ENT",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 61,
+      "symptom_ta": "காது வலி",
+      "negated_symptom_ta": "எலும்பு முறிவு"
+    },
+    {
+      "text": "காது வலி இல்லை, ஆனால் எலும்பு முறிவு இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 61,
+      "symptom_ta": "எலும்பு முறிவு",
+      "negated_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "எலும்பு முறிவு இருக்கிறது, ஆனால் காது வலி இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 61,
+      "symptom_ta": "எலும்பு முறிவு",
+      "negated_symptom_ta": "காது வலி"
+    },
+    {
+      "text": "சளி இல்லை, ஆனால் மூச்சுத் திணறல் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 62,
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "negated_symptom_ta": "சளி"
+    },
+    {
+      "text": "மூச்சுத் திணறல் இருக்கிறது, ஆனால் சளி இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 62,
+      "symptom_ta": "மூச்சுத் திணறல்",
+      "negated_symptom_ta": "சளி"
+    },
+    {
+      "text": "மூச்சுத் திணறல் இல்லை, ஆனால் சளி இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 62,
+      "symptom_ta": "சளி",
+      "negated_symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "சளி இருக்கிறது, ஆனால் மூச்சுத் திணறல் இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 62,
+      "symptom_ta": "சளி",
+      "negated_symptom_ta": "மூச்சுத் திணறல்"
+    },
+    {
+      "text": "வாந்தி இல்லை, ஆனால் கண் சிவப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 63,
+      "symptom_ta": "கண் சிவப்பு",
+      "negated_symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "கண் சிவப்பு இருக்கிறது, ஆனால் வாந்தி இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 63,
+      "symptom_ta": "கண் சிவப்பு",
+      "negated_symptom_ta": "வாந்தி"
+    },
+    {
+      "text": "கண் சிவப்பு இல்லை, ஆனால் வாந்தி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 63,
+      "symptom_ta": "வாந்தி",
+      "negated_symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "வாந்தி இருக்கிறது, ஆனால் கண் சிவப்பு இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 63,
+      "symptom_ta": "வாந்தி",
+      "negated_symptom_ta": "கண் சிவப்பு"
+    },
+    {
+      "text": "குழந்தைக்கு காய்ச்சல் இல்லை, ஆனால் மங்கலான பார்வை இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Pediatrics",
+      "order": "neg_first",
+      "group": 64,
+      "symptom_ta": "மங்கலான பார்வை",
+      "negated_symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "மங்கலான பார்வை இருக்கிறது, ஆனால் குழந்தைக்கு காய்ச்சல் இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Pediatrics",
+      "order": "pos_first",
+      "group": 64,
+      "symptom_ta": "மங்கலான பார்வை",
+      "negated_symptom_ta": "குழந்தைக்கு காய்ச்சல்"
+    },
+    {
+      "text": "மங்கலான பார்வை இல்லை, ஆனால் குழந்தைக்கு காய்ச்சல் இருக்கிறது.",
+      "department": "Pediatrics",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 64,
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "negated_symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "குழந்தைக்கு காய்ச்சல் இருக்கிறது, ஆனால் மங்கலான பார்வை இல்லை.",
+      "department": "Pediatrics",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 64,
+      "symptom_ta": "குழந்தைக்கு காய்ச்சல்",
+      "negated_symptom_ta": "மங்கலான பார்வை"
+    },
+    {
+      "text": "சோர்வு இல்லை, ஆனால் தொண்டை வலி இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 65,
+      "symptom_ta": "தொண்டை வலி",
+      "negated_symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "தொண்டை வலி இருக்கிறது, ஆனால் சோர்வு இல்லை.",
+      "department": "ENT",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 65,
+      "symptom_ta": "தொண்டை வலி",
+      "negated_symptom_ta": "சோர்வு"
+    },
+    {
+      "text": "தொண்டை வலி இல்லை, ஆனால் சோர்வு இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 65,
+      "symptom_ta": "சோர்வு",
+      "negated_symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "சோர்வு இருக்கிறது, ஆனால் தொண்டை வலி இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 65,
+      "symptom_ta": "சோர்வு",
+      "negated_symptom_ta": "தொண்டை வலி"
+    },
+    {
+      "text": "குளிர் காய்ச்சல் இல்லை, ஆனால் வயிற்று வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 66,
+      "symptom_ta": "வயிற்று வலி",
+      "negated_symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "வயிற்று வலி இருக்கிறது, ஆனால் குளிர் காய்ச்சல் இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 66,
+      "symptom_ta": "வயிற்று வலி",
+      "negated_symptom_ta": "குளிர் காய்ச்சல்"
+    },
+    {
+      "text": "வயிற்று வலி இல்லை, ஆனால் குளிர் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 66,
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "negated_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "குளிர் காய்ச்சல் இருக்கிறது, ஆனால் வயிற்று வலி இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 66,
+      "symptom_ta": "குளிர் காய்ச்சல்",
+      "negated_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "வயிற்றுப்போக்கு இல்லை, ஆனால் கண்ணில் அரிப்பு இருக்கிறது.",
+      "department": "Ophthalmology",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 67,
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "negated_symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "கண்ணில் அரிப்பு இருக்கிறது, ஆனால் வயிற்றுப்போக்கு இல்லை.",
+      "department": "Ophthalmology",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 67,
+      "symptom_ta": "கண்ணில் அரிப்பு",
+      "negated_symptom_ta": "வயிற்றுப்போக்கு"
+    },
+    {
+      "text": "கண்ணில் அரிப்பு இல்லை, ஆனால் வயிற்றுப்போக்கு இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "Ophthalmology",
+      "order": "neg_first",
+      "group": 67,
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "negated_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "வயிற்றுப்போக்கு இருக்கிறது, ஆனால் கண்ணில் அரிப்பு இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "Ophthalmology",
+      "order": "pos_first",
+      "group": 67,
+      "symptom_ta": "வயிற்றுப்போக்கு",
+      "negated_symptom_ta": "கண்ணில் அரிப்பு"
+    },
+    {
+      "text": "தும்மல் இல்லை, ஆனால் மூட்டு வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 68,
+      "symptom_ta": "மூட்டு வலி",
+      "negated_symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "மூட்டு வலி இருக்கிறது, ஆனால் தும்மல் இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 68,
+      "symptom_ta": "மூட்டு வலி",
+      "negated_symptom_ta": "தும்மல்"
+    },
+    {
+      "text": "மூட்டு வலி இல்லை, ஆனால் தும்மல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 68,
+      "symptom_ta": "தும்மல்",
+      "negated_symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "தும்மல் இருக்கிறது, ஆனால் மூட்டு வலி இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 68,
+      "symptom_ta": "தும்மல்",
+      "negated_symptom_ta": "மூட்டு வலி"
+    },
+    {
+      "text": "குரல் கம்மல் இல்லை, ஆனால் வயிற்று வலி இருக்கிறது.",
+      "department": "Gastroenterology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 69,
+      "symptom_ta": "வயிற்று வலி",
+      "negated_symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "வயிற்று வலி இருக்கிறது, ஆனால் குரல் கம்மல் இல்லை.",
+      "department": "Gastroenterology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 69,
+      "symptom_ta": "வயிற்று வலி",
+      "negated_symptom_ta": "குரல் கம்மல்"
+    },
+    {
+      "text": "வயிற்று வலி இல்லை, ஆனால் குரல் கம்மல் இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Gastroenterology",
+      "order": "neg_first",
+      "group": 69,
+      "symptom_ta": "குரல் கம்மல்",
+      "negated_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "குரல் கம்மல் இருக்கிறது, ஆனால் வயிற்று வலி இல்லை.",
+      "department": "ENT",
+      "negated_department": "Gastroenterology",
+      "order": "pos_first",
+      "group": 69,
+      "symptom_ta": "குரல் கம்மல்",
+      "negated_symptom_ta": "வயிற்று வலி"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் இல்லை, ஆனால் மாதவிடாய் வலி இருக்கிறது.",
+      "department": "Gynecology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 70,
+      "symptom_ta": "மாதவிடாய் வலி",
+      "negated_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "மாதவிடாய் வலி இருக்கிறது, ஆனால் உயர் இரத்த அழுத்தம் இல்லை.",
+      "department": "Gynecology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 70,
+      "symptom_ta": "மாதவிடாய் வலி",
+      "negated_symptom_ta": "உயர் இரத்த அழுத்தம்"
+    },
+    {
+      "text": "மாதவிடாய் வலி இல்லை, ஆனால் உயர் இரத்த அழுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Gynecology",
+      "order": "neg_first",
+      "group": 70,
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "negated_symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "உயர் இரத்த அழுத்தம் இருக்கிறது, ஆனால் மாதவிடாய் வலி இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Gynecology",
+      "order": "pos_first",
+      "group": 70,
+      "symptom_ta": "உயர் இரத்த அழுத்தம்",
+      "negated_symptom_ta": "மாதவிடாய் வலி"
+    },
+    {
+      "text": "காய்ச்சல் இல்லை, ஆனால் காது கேளாமை இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "General Medicine",
+      "order": "neg_first",
+      "group": 71,
+      "symptom_ta": "காது கேளாமை",
+      "negated_symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "காது கேளாமை இருக்கிறது, ஆனால் காய்ச்சல் இல்லை.",
+      "department": "ENT",
+      "negated_department": "General Medicine",
+      "order": "pos_first",
+      "group": 71,
+      "symptom_ta": "காது கேளாமை",
+      "negated_symptom_ta": "காய்ச்சல்"
+    },
+    {
+      "text": "காது கேளாமை இல்லை, ஆனால் காய்ச்சல் இருக்கிறது.",
+      "department": "General Medicine",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 71,
+      "symptom_ta": "காய்ச்சல்",
+      "negated_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "காய்ச்சல் இருக்கிறது, ஆனால் காது கேளாமை இல்லை.",
+      "department": "General Medicine",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 71,
+      "symptom_ta": "காய்ச்சல்",
+      "negated_symptom_ta": "காது கேளாமை"
+    },
+    {
+      "text": "மார்பு வலி இல்லை, ஆனால் முகப்பரு இருக்கிறது.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 72,
+      "symptom_ta": "முகப்பரு",
+      "negated_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "முகப்பரு இருக்கிறது, ஆனால் மார்பு வலி இல்லை.",
+      "department": "Dermatology",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 72,
+      "symptom_ta": "முகப்பரு",
+      "negated_symptom_ta": "மார்பு வலி"
+    },
+    {
+      "text": "முகப்பரு இல்லை, ஆனால் மார்பு வலி இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "neg_first",
+      "group": 72,
+      "symptom_ta": "மார்பு வலி",
+      "negated_symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "மார்பு வலி இருக்கிறது, ஆனால் முகப்பரு இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Dermatology",
+      "order": "pos_first",
+      "group": 72,
+      "symptom_ta": "மார்பு வலி",
+      "negated_symptom_ta": "முகப்பரு"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் இல்லை, ஆனால் மூக்கடைப்பு இருக்கிறது.",
+      "department": "ENT",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 73,
+      "symptom_ta": "மூக்கடைப்பு",
+      "negated_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "மூக்கடைப்பு இருக்கிறது, ஆனால் மார்பு பகுதியில் அழுத்தம் இல்லை.",
+      "department": "ENT",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 73,
+      "symptom_ta": "மூக்கடைப்பு",
+      "negated_symptom_ta": "மார்பு பகுதியில் அழுத்தம்"
+    },
+    {
+      "text": "மூக்கடைப்பு இல்லை, ஆனால் மார்பு பகுதியில் அழுத்தம் இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "ENT",
+      "order": "neg_first",
+      "group": 73,
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "negated_symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "மார்பு பகுதியில் அழுத்தம் இருக்கிறது, ஆனால் மூக்கடைப்பு இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "ENT",
+      "order": "pos_first",
+      "group": 73,
+      "symptom_ta": "மார்பு பகுதியில் அழுத்தம்",
+      "negated_symptom_ta": "மூக்கடைப்பு"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு இல்லை, ஆனால் தோள்பட்டை வலி இருக்கிறது.",
+      "department": "Orthopedics",
+      "negated_department": "Cardiology",
+      "order": "neg_first",
+      "group": 74,
+      "symptom_ta": "தோள்பட்டை வலி",
+      "negated_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "தோள்பட்டை வலி இருக்கிறது, ஆனால் இதயத் துடிப்பு அதிகரிப்பு இல்லை.",
+      "department": "Orthopedics",
+      "negated_department": "Cardiology",
+      "order": "pos_first",
+      "group": 74,
+      "symptom_ta": "தோள்பட்டை வலி",
+      "negated_symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு"
+    },
+    {
+      "text": "தோள்பட்டை வலி இல்லை, ஆனால் இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது.",
+      "department": "Cardiology",
+      "negated_department": "Orthopedics",
+      "order": "neg_first",
+      "group": 74,
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "negated_symptom_ta": "தோள்பட்டை வலி"
+    },
+    {
+      "text": "இதயத் துடிப்பு அதிகரிப்பு இருக்கிறது, ஆனால் தோள்பட்டை வலி இல்லை.",
+      "department": "Cardiology",
+      "negated_department": "Orthopedics",
+      "order": "pos_first",
+      "group": 74,
+      "symptom_ta": "இதயத் துடிப்பு அதிகரிப்பு",
+      "negated_symptom_ta": "தோள்பட்டை வலி"
+    }
   ]
 }
