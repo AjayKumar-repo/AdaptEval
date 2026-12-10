@@ -1,0 +1,101 @@
+text,label,department
+"எனக்கு சில மணி நேரமாக chills and fever இருக்கிறது, கூடவே sneezing இருக்கிறது.",0,General Medicine
+நேற்று முதல் எனக்கு chills and fever இருந்து வருகிறது.,0,General Medicine
+நேற்று முதல் sneezing தொந்தரவு இருக்கிறது.,0,General Medicine
+"எனக்கு சில மணி நேரமாக sneezing இருக்கிறது, கூடவே chills and fever இருக்கிறது.",0,General Medicine
+காலை முதல் எனக்கு fever இருந்து வருகிறது.,0,General Medicine
+"நேற்று முதல் fever இருக்கிறது, மருந்து வேண்டும்.",0,General Medicine
+"டாக்டர், காலை முதல் chills and fever இருக்கிறது. weakness கூட இருக்கிறது.",0,General Medicine
+"வணக்கம், சில மணி நேரமாக weakness இருக்கிறது.",0,General Medicine
+"டாக்டர், நேற்று முதல் sneezing இருக்கிறது. chills and fever கூட இருக்கிறது.",0,General Medicine
+"எனக்கு ஒரு வாரமாக chills and fever இருக்கிறது, கூடவே sneezing இருக்கிறது.",0,General Medicine
+"டாக்டர், காலை முதல் breathlessness இருக்கிறது. heart palpitations கூட இருக்கிறது.",1,Cardiology
+"வணக்கம், மூன்று நாட்களாக high BP இருக்கிறது.",1,Cardiology
+ஒரு வாரமாக எனக்கு breathlessness இருந்து வருகிறது.,1,Cardiology
+காலை முதல் எனக்கு breathlessness இருந்து வருகிறது.,1,Cardiology
+"டாக்டர், இரண்டு நாட்களாக high BP இருக்கிறது. heart palpitations கூட இருக்கிறது.",1,Cardiology
+ஒரு வாரமாக heart palpitations தொந்தரவு இருக்கிறது.,1,Cardiology
+மூன்று நாட்களாக breathlessness தொந்தரவு இருக்கிறது.,1,Cardiology
+"டாக்டர், சில மணி நேரமாக high BP இருக்கிறது. heart palpitations கூட இருக்கிறது.",1,Cardiology
+"எனக்கு நேற்று முதல் high BP இருக்கிறது, கூடவே breathlessness இருக்கிறது.",1,Cardiology
+காலை முதல் heart palpitations தொந்தரவு இருக்கிறது.,1,Cardiology
+"டாக்டர், மூன்று நாட்களாக shoulder pain இருக்கிறது. joint pain கூட இருக்கிறது.",2,Orthopedics
+"டாக்டர், சில மணி நேரமாக shoulder pain இருக்கிறது. joint pain கூட இருக்கிறது.",2,Orthopedics
+காலை முதல் joint pain தொந்தரவு இருக்கிறது.,2,Orthopedics
+"டாக்டர், நேற்று முதல் joint pain இருக்கிறது. shoulder pain கூட இருக்கிறது.",2,Orthopedics
+மூன்று நாட்களாக எனக்கு joint pain இருந்து வருகிறது.,2,Orthopedics
+"எனக்கு மூன்று நாட்களாக joint pain இருக்கிறது, கூடவே shoulder pain இருக்கிறது.",2,Orthopedics
+"எனக்கு இரண்டு நாட்களாக back pain இருக்கிறது, கூடவே shoulder pain இருக்கிறது.",2,Orthopedics
+நேற்று முதல் எனக்கு shoulder pain இருந்து வருகிறது.,2,Orthopedics
+"டாக்டர், நேற்று முதல் back pain இருக்கிறது. joint pain கூட இருக்கிறது.",2,Orthopedics
+"வணக்கம், மூன்று நாட்களாக back pain இருக்கிறது.",2,Orthopedics
+"எனக்கு சில மணி நேரமாக hearing problem இருக்கிறது, கூடவே ear pain இருக்கிறது.",3,ENT
+இரண்டு நாட்களாக voice loss தொந்தரவு இருக்கிறது.,3,ENT
+"ஒரு வாரமாக ear pain இருக்கிறது, மருந்து வேண்டும்.",3,ENT
+"டாக்டர், சில மணி நேரமாக hearing problem இருக்கிறது. ear pain கூட இருக்கிறது.",3,ENT
+"வணக்கம், நேற்று முதல் ear pain இருக்கிறது.",3,ENT
+"இரண்டு நாட்களாக ear pain இருக்கிறது, மருந்து வேண்டும்.",3,ENT
+"நேற்று முதல் ear pain இருக்கிறது, மருந்து வேண்டும்.",3,ENT
+"டாக்டர், மூன்று நாட்களாக ear pain இருக்கிறது. hearing problem கூட இருக்கிறது.",3,ENT
+"டாக்டர், ஒரு வாரமாக voice loss இருக்கிறது. ear pain கூட இருக்கிறது.",3,ENT
+"எனக்கு சில மணி நேரமாக hearing problem இருக்கிறது, கூடவே voice loss இருக்கிறது.",3,ENT
+"இரண்டு நாட்களாக itching இருக்கிறது, மருந்து வேண்டும்.",4,Dermatology
+"டாக்டர், மூன்று நாட்களாக dry skin இருக்கிறது. skin rash கூட இருக்கிறது.",4,Dermatology
+"எனக்கு நேற்று முதல் dry skin இருக்கிறது, கூடவே skin rash இருக்கிறது.",4,Dermatology
+"டாக்டர், மூன்று நாட்களாக dry skin இருக்கிறது. itching கூட இருக்கிறது.",4,Dermatology
+"எனக்கு நேற்று முதல் skin rash இருக்கிறது, கூடவே dry skin இருக்கிறது.",4,Dermatology
+"இரண்டு நாட்களாக dry skin இருக்கிறது, மருந்து வேண்டும்.",4,Dermatology
+"எனக்கு மூன்று நாட்களாக dry skin இருக்கிறது, கூடவே itching இருக்கிறது.",4,Dermatology
+இரண்டு நாட்களாக itching தொந்தரவு இருக்கிறது.,4,Dermatology
+"ஒரு வாரமாக dry skin இருக்கிறது, மருந்து வேண்டும்.",4,Dermatology
+"எனக்கு ஒரு வாரமாக skin rash இருக்கிறது, கூடவே dry skin இருக்கிறது.",4,Dermatology
+"ஒரு வாரமாக acidity இருக்கிறது, மருந்து வேண்டும்.",5,Gastroenterology
+"எனக்கு இரண்டு நாட்களாக constipation இருக்கிறது, கூடவே acidity இருக்கிறது.",5,Gastroenterology
+"டாக்டர், சில மணி நேரமாக stomach pain இருக்கிறது. constipation கூட இருக்கிறது.",5,Gastroenterology
+"எனக்கு காலை முதல் stomach pain இருக்கிறது, கூடவே acidity இருக்கிறது.",5,Gastroenterology
+"எனக்கு ஒரு வாரமாக constipation இருக்கிறது, கூடவே acidity இருக்கிறது.",5,Gastroenterology
+"டாக்டர், இரண்டு நாட்களாக stomach pain இருக்கிறது. acidity கூட இருக்கிறது.",5,Gastroenterology
+"எனக்கு மூன்று நாட்களாக constipation இருக்கிறது, கூடவே stomach pain இருக்கிறது.",5,Gastroenterology
+"காலை முதல் constipation இருக்கிறது, மருந்து வேண்டும்.",5,Gastroenterology
+"எனக்கு ஒரு வாரமாக stomach pain இருக்கிறது, கூடவே acidity இருக்கிறது.",5,Gastroenterology
+"டாக்டர், சில மணி நேரமாக constipation இருக்கிறது. acidity கூட இருக்கிறது.",5,Gastroenterology
+காலை முதல் எனக்கு baby fever இருந்து வருகிறது.,6,Pediatrics
+"வணக்கம், இரண்டு நாட்களாக baby fever இருக்கிறது.",6,Pediatrics
+நேற்று முதல் எனக்கு baby fever இருந்து வருகிறது.,6,Pediatrics
+"எனக்கு மூன்று நாட்களாக baby fever இருக்கிறது, கூடவே baby stomach pain இருக்கிறது.",6,Pediatrics
+மூன்று நாட்களாக baby fever தொந்தரவு இருக்கிறது.,6,Pediatrics
+"ஒரு வாரமாக baby fever இருக்கிறது, மருந்து வேண்டும்.",6,Pediatrics
+"எனக்கு காலை முதல் baby fever இருக்கிறது, கூடவே baby stomach pain இருக்கிறது.",6,Pediatrics
+"மூன்று நாட்களாக baby fever இருக்கிறது, மருந்து வேண்டும்.",6,Pediatrics
+"இரண்டு நாட்களாக baby stomach pain இருக்கிறது, மருந்து வேண்டும்.",6,Pediatrics
+"எனக்கு காலை முதல் baby stomach pain இருக்கிறது, கூடவே baby fever இருக்கிறது.",6,Pediatrics
+சில மணி நேரமாக periods pain தொந்தரவு இருக்கிறது.,7,Gynecology
+"வணக்கம், காலை முதல் irregular periods இருக்கிறது.",7,Gynecology
+ஒரு வாரமாக irregular periods தொந்தரவு இருக்கிறது.,7,Gynecology
+"சில மணி நேரமாக periods pain இருக்கிறது, மருந்து வேண்டும்.",7,Gynecology
+"டாக்டர், இரண்டு நாட்களாக periods pain இருக்கிறது. irregular periods கூட இருக்கிறது.",7,Gynecology
+நேற்று முதல் irregular periods தொந்தரவு இருக்கிறது.,7,Gynecology
+"வணக்கம், ஒரு வாரமாக periods pain இருக்கிறது.",7,Gynecology
+மூன்று நாட்களாக irregular periods தொந்தரவு இருக்கிறது.,7,Gynecology
+"வணக்கம், மூன்று நாட்களாக periods pain இருக்கிறது.",7,Gynecology
+"வணக்கம், இரண்டு நாட்களாக irregular periods இருக்கிறது.",7,Gynecology
+"டாக்டர், நேற்று முதல் giddiness இருக்கிறது. fits கூட இருக்கிறது.",8,Neurology
+"எனக்கு நேற்று முதல் numbness இருக்கிறது, கூடவே fits இருக்கிறது.",8,Neurology
+"எனக்கு நேற்று முதல் giddiness இருக்கிறது, கூடவே numbness இருக்கிறது.",8,Neurology
+ஒரு வாரமாக giddiness தொந்தரவு இருக்கிறது.,8,Neurology
+காலை முதல் fits தொந்தரவு இருக்கிறது.,8,Neurology
+"எனக்கு சில மணி நேரமாக fits இருக்கிறது, கூடவே giddiness இருக்கிறது.",8,Neurology
+காலை முதல் எனக்கு giddiness இருந்து வருகிறது.,8,Neurology
+"மூன்று நாட்களாக fits இருக்கிறது, மருந்து வேண்டும்.",8,Neurology
+"எனக்கு காலை முதல் fits இருக்கிறது, கூடவே giddiness இருக்கிறது.",8,Neurology
+"டாக்டர், மூன்று நாட்களாக fits இருக்கிறது. giddiness கூட இருக்கிறது.",8,Neurology
+"எனக்கு ஒரு வாரமாக blurry vision இருக்கிறது, கூடவே eye pain இருக்கிறது.",9,Ophthalmology
+"வணக்கம், ஒரு வாரமாக itchy eyes இருக்கிறது.",9,Ophthalmology
+"வணக்கம், நேற்று முதல் blurry vision இருக்கிறது.",9,Ophthalmology
+காலை முதல் எனக்கு blurry vision இருந்து வருகிறது.,9,Ophthalmology
+"டாக்டர், ஒரு வாரமாக itchy eyes இருக்கிறது. blurry vision கூட இருக்கிறது.",9,Ophthalmology
+"எனக்கு சில மணி நேரமாக blurry vision இருக்கிறது, கூடவே eye pain இருக்கிறது.",9,Ophthalmology
+"மூன்று நாட்களாக blurry vision இருக்கிறது, மருந்து வேண்டும்.",9,Ophthalmology
+"எனக்கு இரண்டு நாட்களாக itchy eyes இருக்கிறது, கூடவே blurry vision இருக்கிறது.",9,Ophthalmology
+"எனக்கு இரண்டு நாட்களாக blurry vision இருக்கிறது, கூடவே itchy eyes இருக்கிறது.",9,Ophthalmology
+"வணக்கம், காலை முதல் eye pain இருக்கிறது.",9,Ophthalmology

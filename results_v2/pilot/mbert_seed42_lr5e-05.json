@@ -1,0 +1,39 @@
+{
+ "model": "mbert",
+ "seed": 42,
+ "lr": 5e-05,
+ "params": 177861130,
+ "best_val_loss": 0.00044572909246198833,
+ "val_history": [
+  {
+   "epoch": 1.0,
+   "eval_loss": 0.012377887964248657,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 2.0,
+   "eval_loss": 0.001986960880458355,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 3.0,
+   "eval_loss": 0.0011097738752141595,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 4.0,
+   "eval_loss": 0.0007507650880143046,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 5.0,
+   "eval_loss": 0.0005610047955997288,
+   "eval_f1_macro": 1.0
+  },
+  {
+   "epoch": 6.0,
+   "eval_loss": 0.00044572909246198833,
+   "eval_f1_macro": 1.0
+  }
+ ]
+}

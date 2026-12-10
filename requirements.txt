@@ -1,5 +1,18 @@
-transformers
-datasets
-accelerate
-scikit-learn
-pandas
+# Versions used for the published v2 results (Python 3.11, CUDA 12.1).
+# Install torch first:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+transformers==5.11.0
+tokenizers==0.22.2
+datasets==5.0.0
+accelerate==1.13.0
+safetensors==0.8.0
+sentencepiece==0.2.1
+protobuf==7.35.1
+tiktoken==0.13.0
+scikit-learn==1.9.0
+scipy==1.17.1
+pandas==3.0.3
+numpy==2.4.6
+# Figures only (draw_confusion.py, assets/make_readme_figure.py):
+pillow==12.3.0

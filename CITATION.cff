@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "AdaptEval: Testing the Behavioral Adaptability of Multilingual Language Models in Low-Resource Tamil"
+type: software
+authors:
+  - family-names: "A"
+    given-names: "Ajay Kumar"
+  - family-names: "David"
+    given-names: "S. Alex"
+repository-code: "https://github.com/AjayKumar-repo/AdaptEval"
+license: MIT
+date-released: "2026-12-10"
+keywords:
+  - Tamil
+  - low-resource NLP
+  - behavioral testing
+  - CheckList
+  - negation
+  - code-mixing
+  - multilingual language models

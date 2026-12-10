@@ -1,0 +1,11 @@
+,General Medicine,Cardiology,Orthopedics,ENT,Dermatology,Gastroenterology,Pediatrics,Gynecology,Neurology,Ophthalmology
+General Medicine,49,9,13,8,3,4,1,1,7,5
+Cardiology,11,41,24,11,5,1,0,2,5,0
+Orthopedics,7,10,55,20,0,1,0,1,2,4
+ENT,8,14,13,54,1,0,2,3,4,1
+Dermatology,24,5,16,14,23,4,0,7,2,5
+Gastroenterology,10,8,9,12,1,47,1,6,6,0
+Pediatrics,11,6,15,9,1,13,30,2,1,12
+Gynecology,8,6,18,15,8,4,0,36,2,3
+Neurology,12,12,13,13,1,5,1,0,31,12
+Ophthalmology,8,6,11,7,1,2,0,1,4,60
