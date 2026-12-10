@@ -4,7 +4,7 @@
 
 AdaptEval tests whether a fine-tuned model still responds correctly when a Tamil input is reworded, code-mixed, misspelled or negated. It fine-tunes four multilingual encoders on synthetic data, runs a CheckList-style behavioral suite, evaluates on 200 separately authored Tamil sentences, and tests whether targeted training data repairs the failures. The example task routes short complaints to ten hospital departments, but the study is about language behavior, not clinical performance.
 
-The paper is [paper/adapteval_ieee_v5.docx](paper/adapteval_ieee_v5.docx).
+The paper is [paper/adapteval_ieee_v7.docx](paper/adapteval_ieee_v7.docx).
 
 > **v2 replaces the results published here in July 2026.** The earlier negation result (MuRIL 100%) was an artifact of the test. See [legacy_v1](legacy_v1/README.md) for what was wrong.
 
@@ -78,6 +78,9 @@ adapteval2/retraining/
   analyze.py          Planned analysis, writes RESULTS.md
   followup.py, repro_check.py  Post hoc checks
   results/            Per-example predictions for every run
+adapteval2/department_analysis/
+  departments.py      Per-label accuracy and confusion matrices (CSV)
+  draw_confusion.py   Confusion-matrix figures (Fig. 2 of the paper)
 paper/              The paper
 legacy_v1/          Superseded scripts and results
 ```
